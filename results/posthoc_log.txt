@@ -1,0 +1,12 @@
+                A+B adaptive (Lyapunov obser  A+B fully adaptive (coupling  A+B: transformer circuit + N  A1 adaptive (Lyapunov observ  A1: plasma circuit (+ NBI-de  ARX (ridge)
+protocol split                                                                                                                                                                   
+random   test                         0.0632                        0.0637                        0.0644                        0.0653                        0.0676       0.0907
+         val                          0.0625                        0.0622                        0.0642                        0.0653                        0.0677       0.0900
+temporal test                         0.1130                        0.1146                        0.1101                        0.0572                        0.0597       0.0880
+         val                          0.0790                        0.0787                        0.0794                        0.0687                        0.0700       0.1188
+temporal test: A+B fully adaptive (coupli - A+B: transformer circuit +: mean +0.0044, better in 26%, p=3.8e-08
+temporal test: A+B fully adaptive (coupli - ARX (ridge): mean +0.0265, better in 10%, p=2.5e-13
+          A+B adaptive (Lyapunov obser  A+B fully adaptive (coupling  A+B: transformer circuit + N  A1 adaptive (Lyapunov observ  A1: plasma circuit (+ NBI-de  ARX (ridge)
+campaign                                                                                                                                                                   
+M8                              0.1109                        0.1127                        0.1076                        0.0576                        0.0602       0.0889
+M9                              0.1179                        0.1190                        0.1160                        0.0563                        0.0586       0.0859

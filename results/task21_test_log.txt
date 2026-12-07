@@ -1,0 +1,464 @@
+/usr/local/lib/python3.13/site-packages/numpy/lib/_nanfunctions_impl.py:1215: RuntimeWarning: All-NaN slice encountered
+  return fnb._ureduce(a, func=_nanmedian, keepdims=keepdims,
+/home/user/meeen6610_final_project/src/ipctrl/models/equilibrium.py:163: RuntimeWarning: Mean of empty slice
+  Y.append(np.concatenate([np.nanmean(tg[k], 1) for k in EQ_OUTPUTS], 1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+
+=== random / test: 100 shots, 39460 windows
+signal                        scope      ip  sol_current  coil_current  currents (3)  equilibrium (15)  TASK (18 signals)
+model                                                                                                                    
+Mean                            all  0.9032       1.0381        1.0630        1.0014            0.9860             0.9885
+Persistence (currents only)     all  0.2833       0.1544        0.2413        0.2263               NaN                NaN
+ARX + ridge eq.                 all  0.2294       0.0711        0.2184        0.1729            0.4669             0.4179
+A+B + ridge eq. (ours)          all  0.2223       0.0275        0.2397        0.1632            0.4669             0.4163
+ARX + GBT eq.                   all  0.2294       0.0711        0.2184        0.1729            0.3475             0.3184
+A+B + GBT eq. (ours)            all  0.2223       0.0275        0.2397        0.1632            0.3475             0.3168
+Mean                         plasma  0.8992       0.9710        1.0537        0.9746            0.9203             0.9294
+Persistence (currents only)  plasma  0.1430       0.1553        0.1199        0.1394               NaN                NaN
+ARX + ridge eq.              plasma  0.0907       0.0658        0.1009        0.0858            0.4148             0.3599
+A+B + ridge eq. (ours)       plasma  0.0644       0.0113        0.0985        0.0581            0.4148             0.3553
+ARX + GBT eq.                plasma  0.0907       0.0658        0.1009        0.0858            0.3025             0.2663
+A+B + GBT eq. (ours)         plasma  0.0644       0.0113        0.0985        0.0581            0.3025             0.2617
+published TaskNRMSE: Mean 0.8174, CNN 0.2751, CNN+LSTM 0.2197;  Ip: {'Mean': 0.979, 'CNN': 0.282, 'CNN+LSTM': 0.143}
+ scope                   ours                      versus signal  n_shots  mean_diff  ci95_lo  ci95_hi  frac_shots_better  wilcoxon_p
+   all A+B + ridge eq. (ours)             ARX + ridge eq.     ip      100    -0.0071  -0.0121  -0.0019               0.69      0.0006
+   all A+B + ridge eq. (ours)             ARX + ridge eq.   TASK      100    -0.0016  -0.0021  -0.0012               0.81      0.0000
+   all   A+B + GBT eq. (ours)               ARX + GBT eq.     ip      100    -0.0071  -0.0121  -0.0019               0.69      0.0006
+   all   A+B + GBT eq. (ours)               ARX + GBT eq.   TASK      100    -0.0016  -0.0021  -0.0012               0.81      0.0000
+   all A+B + ridge eq. (ours) Persistence (currents only)     ip      100    -0.0611  -0.0668  -0.0547               0.98      0.0000
+plasma A+B + ridge eq. (ours)             ARX + ridge eq.     ip      100    -0.0262  -0.0305  -0.0218               0.94      0.0000
+plasma A+B + ridge eq. (ours)             ARX + ridge eq.   TASK      100    -0.0046  -0.0051  -0.0042               0.95      0.0000
+plasma   A+B + GBT eq. (ours)               ARX + GBT eq.     ip      100    -0.0262  -0.0305  -0.0218               0.94      0.0000
+plasma   A+B + GBT eq. (ours)               ARX + GBT eq.   TASK      100    -0.0046  -0.0051  -0.0042               0.95      0.0000
+plasma A+B + ridge eq. (ours) Persistence (currents only)     ip      100    -0.0786  -0.0844  -0.0726               0.99      0.0000
+/usr/local/lib/python3.13/site-packages/numpy/lib/_nanfunctions_impl.py:1215: RuntimeWarning: All-NaN slice encountered
+  return fnb._ureduce(a, func=_nanmedian, keepdims=keepdims,
+/home/user/meeen6610_final_project/src/ipctrl/models/equilibrium.py:163: RuntimeWarning: Mean of empty slice
+  Y.append(np.concatenate([np.nanmean(tg[k], 1) for k in EQ_OUTPUTS], 1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+/home/user/meeen6610_final_project/src/ipctrl/eval/metrics.py:30: RuntimeWarning: Mean of empty slice
+  return np.sqrt(np.nanmean(err ** 2, axis=1))
+
+=== temporal / test: 100 shots, 40590 windows
+signal                        scope      ip  sol_current  coil_current  currents (3)  equilibrium (15)  TASK (18 signals)
+model                                                                                                                    
+Mean                            all  0.7176       0.9649        0.9065        0.8630            1.1323             1.0874
+Persistence (currents only)     all  0.2577       0.1387        0.1835        0.1933               NaN                NaN
+ARX + ridge eq.                 all  0.1661       0.0273        0.1057        0.0997            1.0244             0.8703
+A+B + ridge eq. (ours)          all  0.2165       0.0247        0.2000        0.1471            1.0244             0.8782
+ARX + GBT eq.                   all  0.1661       0.0273        0.1057        0.0997            0.5705             0.4921
+A+B + GBT eq. (ours)            all  0.2165       0.0247        0.2000        0.1471            0.5705             0.5000
+Mean                         plasma  0.6851       0.9055        0.8970        0.8292            1.0816             1.0395
+Persistence (currents only)  plasma  0.1253       0.1400        0.0975        0.1210               NaN                NaN
+ARX + ridge eq.              plasma  0.0880       0.0250        0.0862        0.0664            0.9810             0.8286
+A+B + ridge eq. (ours)       plasma  0.1101       0.0164        0.1120        0.0795            0.9810             0.8308
+ARX + GBT eq.                plasma  0.0880       0.0250        0.0862        0.0664            0.5331             0.4553
+A+B + GBT eq. (ours)         plasma  0.1101       0.0164        0.1120        0.0795            0.5331             0.4575
+published TaskNRMSE: Mean 0.8966, CNN 1.757, CNN+LSTM 0.5597;  Ip: {'Mean': 0.773, 'CNN': 1.293, 'CNN+LSTM': 0.235}
+ scope                   ours                      versus signal  n_shots  mean_diff  ci95_lo  ci95_hi  frac_shots_better  wilcoxon_p
+   all A+B + ridge eq. (ours)             ARX + ridge eq.     ip      100     0.0505   0.0438   0.0570               0.10         0.0
+   all A+B + ridge eq. (ours)             ARX + ridge eq.   TASK      100     0.0079   0.0071   0.0087               0.01         0.0
+   all   A+B + GBT eq. (ours)               ARX + GBT eq.     ip      100     0.0505   0.0438   0.0570               0.10         0.0
+   all   A+B + GBT eq. (ours)               ARX + GBT eq.   TASK      100     0.0079   0.0071   0.0087               0.01         0.0
+   all A+B + ridge eq. (ours) Persistence (currents only)     ip      100    -0.0412  -0.0459  -0.0362               0.92         0.0
+plasma A+B + ridge eq. (ours)             ARX + ridge eq.     ip      100     0.0221   0.0161   0.0279               0.15         0.0
+plasma A+B + ridge eq. (ours)             ARX + ridge eq.   TASK      100     0.0022   0.0017   0.0026               0.12         0.0
+plasma   A+B + GBT eq. (ours)               ARX + GBT eq.     ip      100     0.0221   0.0161   0.0279               0.15         0.0
+plasma   A+B + GBT eq. (ours)               ARX + GBT eq.   TASK      100     0.0022   0.0017   0.0026               0.12         0.0
+plasma A+B + ridge eq. (ours) Persistence (currents only)     ip      100    -0.0152  -0.0212  -0.0092               0.69         0.0

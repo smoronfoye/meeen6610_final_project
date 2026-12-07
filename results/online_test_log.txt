@@ -1,0 +1,22 @@
+model                A+B adaptive (Lyapunov observer)  A+B: transformer circuit + NBI  A1 adaptive (Lyapunov observer), measured V_loop  A1: plasma circuit (+ NBI-dependent resistance), measured V_loop
+protocol horizon_ms                                                                                                                                                                                      
+random   25                                    0.0632                          0.0644                                            0.0653                                                            0.0676
+         100                                   0.1710                          0.1698                                            0.1624                                                            0.1619
+         200                                   0.2384                          0.2343                                            0.2173                                                            0.2119
+temporal 25                                    0.1130                          0.1101                                            0.0572                                                            0.0597
+         100                                   0.4180                          0.4062                                            0.1475                                                            0.1512
+         200                                   0.7445                          0.7321                                            0.2269                                                            0.2294
+random    25 ms A+B adaptive (Lyapunov: mean diff -0.0012, better in 52% of shots, Wilcoxon p=0.158
+random    25 ms A1 adaptive (Lyapunov : mean diff -0.0023, better in 61% of shots, Wilcoxon p=0.000608
+random   100 ms A+B adaptive (Lyapunov: mean diff +0.0012, better in 35% of shots, Wilcoxon p=0.0302
+random   100 ms A1 adaptive (Lyapunov : mean diff +0.0005, better in 44% of shots, Wilcoxon p=0.331
+random   200 ms A+B adaptive (Lyapunov: mean diff +0.0041, better in 41% of shots, Wilcoxon p=0.0547
+random   200 ms A1 adaptive (Lyapunov : mean diff +0.0054, better in 46% of shots, Wilcoxon p=0.551
+temporal  25 ms A+B adaptive (Lyapunov: mean diff +0.0029, better in 33% of shots, Wilcoxon p=1.98e-05
+temporal  25 ms A1 adaptive (Lyapunov : mean diff -0.0025, better in 72% of shots, Wilcoxon p=4.24e-08
+temporal 100 ms A+B adaptive (Lyapunov: mean diff +0.0118, better in 26% of shots, Wilcoxon p=5.19e-07
+temporal 100 ms A1 adaptive (Lyapunov : mean diff -0.0037, better in 55% of shots, Wilcoxon p=0.0706
+temporal 200 ms A+B adaptive (Lyapunov: mean diff +0.0125, better in 35% of shots, Wilcoxon p=0.00061
+temporal 200 ms A1 adaptive (Lyapunov : mean diff -0.0026, better in 54% of shots, Wilcoxon p=0.272
+
+adapted R_p: ohmic median 1.72 uOhm, NBI median 1.42 uOhm; lower with NBI in 60% of 82 shots (Wilcoxon p=0.018)

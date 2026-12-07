@@ -57,3 +57,29 @@
   (R ×2 ramp), step (R ×1.8).
 - Smoke test: adaptive ~2x lower RMS error than PID / fixed-parameter, but higher control
   activity → tune all controllers under an equal activity budget before comparing.
+
+## Held-out TEST results (run once, Day 3)
+Ip NRMSE (plasma phase / all windows), 100 test shots per protocol:
+- random:   A+B 0.064 / 0.222, ARX 0.091 / 0.229, persistence 0.143 / 0.283, A1 (meas. V) 0.068
+  A+B better than ARX on 94% of shots in plasma phase (p<1e-10), 69% on all windows (p=6e-4).
+- temporal (train/val = M5-M7, test = M8-M9): A+B 0.110 / 0.217, ARX 0.088 / 0.166,
+  persistence 0.125 / 0.258, **A1 (meas. V) 0.060**, A1 adaptive 0.057.
+- Solenoid (all windows): 0.028 / 0.025 vs published CNN+LSTM 0.088 / 0.200.
+- Full Task 2-1 (A+B currents + GBT equilibrium), all windows: random 0.317 (CNN 0.275,
+  CNN+LSTM 0.220); temporal 0.500 (CNN 1.757, CNN+LSTM 0.560). Ridge eq. collapses on the temporal
+  test (1.02, magnetics distribution shift); GBT 0.57.
+
+## Campaign shift (post-hoc, designed after seeing the temporal test result)
+- Temporal val shots come from the training campaigns, so validation could not reveal it.
+- Per-coil errors on M8-M9: P4/P5 3-4x worse than ARX (0.45-0.63 vs 0.14-0.16 kA) → the shift is
+  in the coil circuits (voltage → coil current; power-supply / connection / calibration change),
+  not in the plasma. Model A (plasma L_p, R_p with measured V_loop) transfers: 0.060 on M8-M9.
+- Adapting the coil-plasma coupling online (Γ_m=100 from val) does NOT fix it (0.115 vs 0.110):
+  the hypothesis "coupling m shifted" is rejected; the coil rows would need adaptation (future work).
+
+## Online adaptation, test
+- A1 adaptive vs fixed, 25 ms: better in 61% (random, p=6e-4) and 72% (temporal, p=4e-8) of shots.
+- A+B adaptive (r, c, θ only): no gain on test (random p=0.16; temporal worse, p=2e-5) — its error
+  is dominated by the coil-circuit shift, which this observer does not adapt.
+- Resistance with ohmic prior (Γ=100): lower with NBI in 60% of 82 test shots (p=0.018), but not on
+  val (41% of 44, p=0.36) → weak/inconclusive evidence; report as such.

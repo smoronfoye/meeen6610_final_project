@@ -1,0 +1,1801 @@
+model,signal,shot,rmse,nrmse,protocol,split,shot_id,campaign
+ARX (ridge),ip,12721,15689.325317634672,0.05201306187431427,random,val,12721,M5
+A+B: transformer circuit + NBI,ip,12721,5718.195421959304,0.01895689242656543,random,val,12721,M5
+A+B adaptive (Lyapunov observer),ip,12721,5848.126076564179,0.01938763696404643,random,val,12721,M5
+A+B fully adaptive (coupling + resistance),ip,12721,5973.890463797718,0.019804569542237718,random,val,12721,M5
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,12721,9098.613616572045,0.030163614013237063,random,val,12721,M5
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,12721,8817.451645105335,0.029231509239925693,random,val,12721,M5
+ARX (ridge),ip,13368,28793.18740249336,0.09545482725387171,random,val,13368,M5
+A+B: transformer circuit + NBI,ip,13368,21292.509127060766,0.07058866919155568,random,val,13368,M5
+A+B adaptive (Lyapunov observer),ip,13368,21099.869236606355,0.06995003175248082,random,val,13368,M5
+A+B fully adaptive (coupling + resistance),ip,13368,20925.739177342075,0.06937275788229656,random,val,13368,M5
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,13368,21360.884984514007,0.07081534800867648,random,val,13368,M5
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,13368,21442.05015627515,0.07108442580618421,random,val,13368,M5
+ARX (ridge),ip,14009,30570.53963026757,0.10134708390124725,random,val,14009,M5
+A+B: transformer circuit + NBI,ip,14009,21644.203752544858,0.07175460296791807,random,val,14009,M5
+A+B adaptive (Lyapunov observer),ip,14009,19916.456375608646,0.0660267957231566,random,val,14009,M5
+A+B fully adaptive (coupling + resistance),ip,14009,19809.595936922586,0.06567253328696075,random,val,14009,M5
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,14009,24396.019752876466,0.08087739014928262,random,val,14009,M5
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,14009,21603.480793245217,0.07161959870490003,random,val,14009,M5
+ARX (ridge),ip,14238,57048.897929404724,0.18912781765882314,random,val,14238,M5
+A+B: transformer circuit + NBI,ip,14238,38757.94438569527,0.12848986929912934,random,val,14238,M5
+A+B adaptive (Lyapunov observer),ip,14238,36629.66448826549,0.12143422147809457,random,val,14238,M5
+A+B fully adaptive (coupling + resistance),ip,14238,34556.26985296621,0.1145605286154399,random,val,14238,M5
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,14238,36730.51602860033,0.12176856328702246,random,val,14238,M5
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,14238,33694.56716414233,0.11170382226486904,random,val,14238,M5
+ARX (ridge),ip,14386,54189.215772034564,0.1796474338959227,random,val,14386,M5
+A+B: transformer circuit + NBI,ip,14386,42194.51346639099,0.1398827416254283,random,val,14386,M5
+A+B adaptive (Lyapunov observer),ip,14386,41756.23823403366,0.1384297768664556,random,val,14386,M5
+A+B fully adaptive (coupling + resistance),ip,14386,40776.16327196726,0.1351806441847508,random,val,14386,M5
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,14386,39016.37098475373,0.12934660204031917,random,val,14386,M5
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,14386,37907.34196380071,0.12566996241946796,random,val,14386,M5
+ARX (ridge),ip,14409,24886.532933223694,0.08250353352275774,random,val,14409,M5
+A+B: transformer circuit + NBI,ip,14409,17440.035049888764,0.057816993642198895,random,val,14409,M5
+A+B adaptive (Lyapunov observer),ip,14409,17790.923117210434,0.05898025352667888,random,val,14409,M5
+A+B fully adaptive (coupling + resistance),ip,14409,17932.671048323806,0.05945017455656975,random,val,14409,M5
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,14409,18158.579191932276,0.06019910250685017,random,val,14409,M5
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,14409,17958.522085643286,0.05953587560338927,random,val,14409,M5
+ARX (ridge),ip,14900,29424.38242485898,0.09754735737154102,random,val,14900,M6
+A+B: transformer circuit + NBI,ip,14900,19482.707305332577,0.06458883604207091,random,val,14900,M6
+A+B adaptive (Lyapunov observer),ip,14900,18466.27124133904,0.06121915947424827,random,val,14900,M6
+A+B fully adaptive (coupling + resistance),ip,14900,18716.399906463674,0.06204838300504242,random,val,14900,M6
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,14900,19389.848904560342,0.06428099299291906,random,val,14900,M6
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,14900,18252.879709932182,0.060511726445624386,random,val,14900,M6
+ARX (ridge),ip,14974,24920.825843928273,0.08261722096630401,random,val,14974,M6
+A+B: transformer circuit + NBI,ip,14974,31700.060457723615,0.10509165771161777,random,val,14974,M6
+A+B adaptive (Lyapunov observer),ip,14974,30838.751688846107,0.10223625727969728,random,val,14974,M6
+A+B fully adaptive (coupling + resistance),ip,14974,30358.051872466396,0.1006426470519696,random,val,14974,M6
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,14974,39407.15351696584,0.13064211957315428,random,val,14974,M6
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,14974,39923.214760215,0.1323529595763177,random,val,14974,M6
+ARX (ridge),ip,15018,29467.72358782605,0.0976910414717475,random,val,15018,M6
+A+B: transformer circuit + NBI,ip,15018,20611.924348227338,0.06833240274953149,random,val,15018,M6
+A+B adaptive (Lyapunov observer),ip,15018,20108.034889756764,0.06666191450031493,random,val,15018,M6
+A+B fully adaptive (coupling + resistance),ip,15018,19990.804998508065,0.0662732753801748,random,val,15018,M6
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,15018,20480.81261045871,0.06789774269940535,random,val,15018,M6
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,15018,19628.45865161275,0.06507202914558916,random,val,15018,M6
+ARX (ridge),ip,15129,29924.227524555517,0.09920443781137783,random,val,15129,M6
+A+B: transformer circuit + NBI,ip,15129,19239.75877086779,0.06378341599375388,random,val,15129,M6
+A+B adaptive (Lyapunov observer),ip,15129,19174.76323653907,0.06356794358304456,random,val,15129,M6
+A+B fully adaptive (coupling + resistance),ip,15129,19283.845767906114,0.06392957267406886,random,val,15129,M6
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,15129,18422.95049378825,0.06107554305498336,random,val,15129,M6
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,15129,18547.242863223524,0.061487595617541656,random,val,15129,M6
+ARX (ridge),ip,15210,26898.037506793986,0.08917204919997304,random,val,15210,M6
+A+B: transformer circuit + NBI,ip,15210,18199.860177777464,0.06033595673273489,random,val,15210,M6
+A+B adaptive (Lyapunov observer),ip,15210,18115.02937756357,0.06005472668803606,random,val,15210,M6
+A+B fully adaptive (coupling + resistance),ip,15210,17913.496913137962,0.05938660869509279,random,val,15210,M6
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,15210,15490.76507975272,0.051354797370924556,random,val,15210,M6
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,15210,15770.09191926426,0.05228081833693387,random,val,15210,M6
+ARX (ridge),ip,15293,26739.80800176298,0.08864748865521403,random,val,15293,M6
+A+B: transformer circuit + NBI,ip,15293,18088.81784446331,0.05996783052995639,random,val,15293,M6
+A+B adaptive (Lyapunov observer),ip,15293,17880.31877748278,0.05927661694033149,random,val,15293,M6
+A+B fully adaptive (coupling + resistance),ip,15293,17687.89267956294,0.05863868826368612,random,val,15293,M6
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,15293,16122.663929331336,0.05344966080807302,random,val,15293,M6
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,15293,16073.042019790897,0.053285154852654566,random,val,15293,M6
+ARX (ridge),ip,15632,35550.80360957009,0.11785759491823299,random,val,15632,M6
+A+B: transformer circuit + NBI,ip,15632,23896.920074207632,0.07922278092023732,random,val,15632,M6
+A+B adaptive (Lyapunov observer),ip,15632,23795.906081703193,0.07888790055183809,random,val,15632,M6
+A+B fully adaptive (coupling + resistance),ip,15632,23548.812963302946,0.07806874042889618,random,val,15632,M6
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,15632,25382.45482024509,0.08414760777529924,random,val,15632,M6
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,15632,24397.33229847117,0.08088174148459171,random,val,15632,M6
+ARX (ridge),ip,15694,29469.230322823685,0.0976960365814207,random,val,15694,M6
+A+B: transformer circuit + NBI,ip,15694,17389.26358980975,0.05764867671071359,random,val,15694,M6
+A+B adaptive (Lyapunov observer),ip,15694,17267.103405891958,0.05724369274384077,random,val,15694,M6
+A+B fully adaptive (coupling + resistance),ip,15694,17292.577218645176,0.05732814322033249,random,val,15694,M6
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,15694,17693.640143055494,0.05865774218526697,random,val,15694,M6
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,15694,17853.190062080535,0.05918668015055752,random,val,15694,M6
+ARX (ridge),ip,15826,27445.65717407073,0.09098751130946488,random,val,15826,M6
+A+B: transformer circuit + NBI,ip,15826,21046.097958783488,0.06977176986142819,random,val,15826,M6
+A+B adaptive (Lyapunov observer),ip,15826,21148.467457154264,0.07011114398651035,random,val,15826,M6
+A+B fully adaptive (coupling + resistance),ip,15826,21124.100256260066,0.07003036213629342,random,val,15826,M6
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,15826,20615.372457882666,0.06834383388103148,random,val,15826,M6
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,15826,20814.22860972072,0.06900307939479587,random,val,15826,M6
+ARX (ridge),ip,15900,36223.11711746673,0.1200864405427074,random,val,15900,M6
+A+B: transformer circuit + NBI,ip,15900,19732.035834702685,0.06541540697247179,random,val,15900,M6
+A+B adaptive (Lyapunov observer),ip,15900,19394.059756701834,0.06429495275910052,random,val,15900,M6
+A+B fully adaptive (coupling + resistance),ip,15900,18984.20269719992,0.06293619958368281,random,val,15900,M6
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,15900,20532.623170131097,0.06806950444131746,random,val,15900,M6
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,15900,18684.75073344829,0.06194346004876528,random,val,15900,M6
+ARX (ridge),ip,16013,36142.421809088126,0.11981892043061272,random,val,16013,M6
+A+B: transformer circuit + NBI,ip,16013,21171.667096817706,0.07018805515183114,random,val,16013,M6
+A+B adaptive (Lyapunov observer),ip,16013,20969.743568494523,0.06951864070857598,random,val,16013,M6
+A+B fully adaptive (coupling + resistance),ip,16013,20607.32865860308,0.06831716717477335,random,val,16013,M6
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,16013,21629.63453532549,0.07170630327488796,random,val,16013,M6
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,16013,20240.342586616756,0.06710053937958184,random,val,16013,M6
+ARX (ridge),ip,16195,29208.861118408244,0.09683286373840465,random,val,16195,M6
+A+B: transformer circuit + NBI,ip,16195,18540.122167120677,0.061463989171790336,random,val,16195,M6
+A+B adaptive (Lyapunov observer),ip,16195,19014.84924832376,0.06303779865996986,random,val,16195,M6
+A+B fully adaptive (coupling + resistance),ip,16195,19207.195518971155,0.06367546269420539,random,val,16195,M6
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,16195,16962.783161528492,0.0562348139438141,random,val,16195,M6
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,16195,17093.21436264681,0.05666721788705332,random,val,16195,M6
+ARX (ridge),ip,16239,32926.23968917575,0.10915667229595008,random,val,16239,M6
+A+B: transformer circuit + NBI,ip,16239,25631.372850284417,0.0849728178232747,random,val,16239,M6
+A+B adaptive (Lyapunov observer),ip,16239,24807.734100615897,0.08224230058424213,random,val,16239,M6
+A+B fully adaptive (coupling + resistance),ip,16239,23778.586854938567,0.07883048406036466,random,val,16239,M6
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,16239,22380.600648987405,0.07419589706841503,random,val,16239,M6
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,16239,22262.231990347802,0.07380348272036903,random,val,16239,M6
+ARX (ridge),ip,16295,26562.247298655566,0.0880588415559795,random,val,16295,M6
+A+B: transformer circuit + NBI,ip,16295,17232.12447573306,0.05712773101688193,random,val,16295,M6
+A+B adaptive (Lyapunov observer),ip,16295,17229.254412298505,0.05711821621723424,random,val,16295,M6
+A+B fully adaptive (coupling + resistance),ip,16295,17272.725910976435,0.05726233240481579,random,val,16295,M6
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,16295,16253.35883346143,0.05388293897635317,random,val,16295,M6
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,16295,16393.451817606474,0.05434737354603498,random,val,16295,M6
+ARX (ridge),ip,17791,27542.559923592446,0.09130876213476322,random,val,17791,M6
+A+B: transformer circuit + NBI,ip,17791,18453.751321202682,0.06117765358616639,random,val,17791,M6
+A+B adaptive (Lyapunov observer),ip,17791,18322.76260934171,0.060743401390044,random,val,17791,M6
+A+B fully adaptive (coupling + resistance),ip,17791,18525.89189568691,0.061416813147736525,random,val,17791,M6
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,17791,21599.24610097395,0.07160555990420817,random,val,17791,M6
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,17791,21770.45239867505,0.07217314095535704,random,val,17791,M6
+ARX (ridge),ip,17832,28671.153329616584,0.09505026136879952,random,val,17832,M6
+A+B: transformer circuit + NBI,ip,17832,18161.077464260725,0.06020738474911157,random,val,17832,M6
+A+B adaptive (Lyapunov observer),ip,17832,17444.192875897643,0.0578307776167857,random,val,17832,M6
+A+B fully adaptive (coupling + resistance),ip,17832,17211.249473274485,0.05705852646075714,random,val,17832,M6
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,17832,18885.303711200315,0.06260833085931373,random,val,17832,M6
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,17832,18161.72985234134,0.060209547538200084,random,val,17832,M6
+ARX (ridge),ip,17880,26963.254099922255,0.08938825446214578,random,val,17880,M6
+A+B: transformer circuit + NBI,ip,17880,19442.300688428877,0.06445488051354469,random,val,17880,M6
+A+B adaptive (Lyapunov observer),ip,17880,19464.635782440542,0.06452892554755846,random,val,17880,M6
+A+B fully adaptive (coupling + resistance),ip,17880,18983.275868388606,0.06293312697199724,random,val,17880,M6
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,17880,23090.845820570128,0.07655049328638897,random,val,17880,M6
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,17880,22936.24958278823,0.07603797770534941,random,val,17880,M6
+ARX (ridge),ip,18027,46187.27013519234,0.1531194803289097,random,val,18027,M6
+A+B: transformer circuit + NBI,ip,18027,23834.287237305947,0.07901514129551301,random,val,18027,M6
+A+B adaptive (Lyapunov observer),ip,18027,18744.131192206503,0.06214031742873462,random,val,18027,M6
+A+B fully adaptive (coupling + resistance),ip,18027,18821.069123251953,0.06239538112885758,random,val,18027,M6
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,18027,27537.682906888695,0.09129259390786762,random,val,18027,M6
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,18027,20825.532109007323,0.0690405526191626,random,val,18027,M6
+ARX (ridge),ip,18369,28822.816045913518,0.0955530517748288,random,val,18369,M6
+A+B: transformer circuit + NBI,ip,18369,19279.630414584604,0.06391559798562975,random,val,18369,M6
+A+B adaptive (Lyapunov observer),ip,18369,16692.003769215495,0.05533712937156326,random,val,18369,M6
+A+B fully adaptive (coupling + resistance),ip,18369,16720.36717806798,0.0554311594021569,random,val,18369,M6
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,18369,18625.381628556755,0.06174664030899769,random,val,18369,M6
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,18369,16628.33074718355,0.05512604133765337,random,val,18369,M6
+ARX (ridge),ip,18716,15302.309563900702,0.05073003192001321,random,val,18716,M6
+A+B: transformer circuit + NBI,ip,18716,12133.588698591393,0.04022512676360644,random,val,18716,M6
+A+B adaptive (Lyapunov observer),ip,18716,13387.56861206668,0.044382305833341636,random,val,18716,M6
+A+B fully adaptive (coupling + resistance),ip,18716,13472.50322979807,0.04466388005262107,random,val,18716,M6
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,18716,15208.735389555326,0.05041981594695328,random,val,18716,M6
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,18716,15769.282513376655,0.052278135004307315,random,val,18716,M6
+ARX (ridge),ip,20254,15057.895742927034,0.04991975417155248,random,val,20254,M7
+A+B: transformer circuit + NBI,ip,20254,13312.884605690182,0.04413471431706934,random,val,20254,M7
+A+B adaptive (Lyapunov observer),ip,20254,12722.09938591627,0.04217615028908069,random,val,20254,M7
+A+B fully adaptive (coupling + resistance),ip,20254,12665.54156857596,0.04198865049586197,random,val,20254,M7
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,20254,8971.350721527255,0.029741713600041537,random,val,20254,M7
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,20254,8887.759098528752,0.02946459166068647,random,val,20254,M7
+ARX (ridge),ip,20869,23535.66454923685,0.0780251509653263,random,val,20869,M7
+A+B: transformer circuit + NBI,ip,20869,16562.65008179689,0.054908297588732405,random,val,20869,M7
+A+B adaptive (Lyapunov observer),ip,20869,16415.32682913031,0.05441989332013972,random,val,20869,M7
+A+B fully adaptive (coupling + resistance),ip,20869,16485.371567729002,0.05465210479188535,random,val,20869,M7
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,20869,14631.514733742839,0.04850622099764328,random,val,20869,M7
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,20869,14643.397228596405,0.048545613701123334,random,val,20869,M7
+ARX (ridge),ip,21641,46735.64342424923,0.15493744083622854,random,val,21641,M7
+A+B: transformer circuit + NBI,ip,21641,40779.96584189315,0.1351932504186603,random,val,21641,M7
+A+B adaptive (Lyapunov observer),ip,21641,39977.94989649571,0.13253441683929304,random,val,21641,M7
+A+B fully adaptive (coupling + resistance),ip,21641,40303.82947935448,0.1336147688980114,random,val,21641,M7
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,21641,38833.86884268151,0.12874157314228699,random,val,21641,M7
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,21641,39330.15929644988,0.13038686926285828,random,val,21641,M7
+ARX (ridge),ip,21653,17886.319248906577,0.05929650963075141,random,val,21653,M7
+A+B: transformer circuit + NBI,ip,21653,13769.031384704975,0.045646926611755984,random,val,21653,M7
+A+B adaptive (Lyapunov observer),ip,21653,14199.371751785155,0.04707358580116025,random,val,21653,M7
+A+B fully adaptive (coupling + resistance),ip,21653,14527.246582882746,0.04816055248275115,random,val,21653,M7
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,21653,16084.100432459127,0.05332181556882302,random,val,21653,M7
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,21653,15828.878038768846,0.05247570537058509,random,val,21653,M7
+ARX (ridge),ip,21769,15384.729062079,0.05100326804531551,random,val,21769,M7
+A+B: transformer circuit + NBI,ip,21769,11777.556625969937,0.03904481353486067,random,val,21769,M7
+A+B adaptive (Lyapunov observer),ip,21769,11823.224700139068,0.039196211782991194,random,val,21769,M7
+A+B fully adaptive (coupling + resistance),ip,21769,12140.577201888182,0.04024829496536309,random,val,21769,M7
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,21769,12665.240522632921,0.041987652471986166,random,val,21769,M7
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,21769,12807.262322684925,0.04245848142887595,random,val,21769,M7
+ARX (ridge),ip,22280,13227.417829486592,0.04385137589244767,random,val,22280,M7
+A+B: transformer circuit + NBI,ip,22280,12272.632420319349,0.04068608283119096,random,val,22280,M7
+A+B adaptive (Lyapunov observer),ip,22280,11640.929696673787,0.03859186958836791,random,val,22280,M7
+A+B fully adaptive (coupling + resistance),ip,22280,11838.399654481513,0.03924651960841861,random,val,22280,M7
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,22280,14825.188389730636,0.049148285563733664,random,val,22280,M7
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,22280,14624.87947528855,0.048484223868923725,random,val,22280,M7
+ARX (ridge),ip,23141,22954.73928988052,0.07609927455907378,random,val,23141,M7
+A+B: transformer circuit + NBI,ip,23141,16863.23026828644,0.05590477739404954,random,val,23141,M7
+A+B adaptive (Lyapunov observer),ip,23141,16957.702456504525,0.05621797045185847,random,val,23141,M7
+A+B fully adaptive (coupling + resistance),ip,23141,17400.012529976677,0.05768431146738201,random,val,23141,M7
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,23141,25617.375361920134,0.08492641351884243,random,val,23141,M7
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,23141,25294.740783917612,0.08385681926104624,random,val,23141,M7
+ARX (ridge),ip,23891,32461.762742725532,0.10761684393075241,random,val,23891,M7
+A+B: transformer circuit + NBI,ip,23891,19912.889979552863,0.06601497245000991,random,val,23891,M7
+A+B adaptive (Lyapunov observer),ip,23891,19386.730926804303,0.06427065631070587,random,val,23891,M7
+A+B fully adaptive (coupling + resistance),ip,23891,19592.32653998413,0.06495224440534436,random,val,23891,M7
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,23891,23826.391212089547,0.07898896448804507,random,val,23891,M7
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,23891,21580.113443675138,0.07154213154972154,random,val,23891,M7
+ARX (ridge),ip,24550,23610.889101377525,0.07827453449238994,random,val,24550,M7
+A+B: transformer circuit + NBI,ip,24550,19784.990952228167,0.06559096313876013,random,val,24550,M7
+A+B adaptive (Lyapunov observer),ip,24550,17851.080358919855,0.05917968608810988,random,val,24550,M7
+A+B fully adaptive (coupling + resistance),ip,24550,17970.9318837665,0.05957701641630269,random,val,24550,M7
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,24550,18126.135290534756,0.0600915448766354,random,val,24550,M7
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,24550,18306.101438662277,0.06068816647815944,random,val,24550,M7
+ARX (ridge),ip,24759,23625.607438593805,0.07832332854623347,random,val,24759,M7
+A+B: transformer circuit + NBI,ip,24759,15808.588753437858,0.05240844257681026,random,val,24759,M7
+A+B adaptive (Lyapunov observer),ip,24759,17060.72708326146,0.056559516450657,random,val,24759,M7
+A+B fully adaptive (coupling + resistance),ip,24759,17314.542826476325,0.05740096333822146,random,val,24759,M7
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,24759,18450.47836819193,0.061166803131859813,random,val,24759,M7
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,24759,16768.408252279332,0.055590424591377946,random,val,24759,M7
+ARX (ridge),ip,25664,18405.358757681894,0.06101722314383027,random,val,25664,M8
+A+B: transformer circuit + NBI,ip,25664,8557.174504326795,0.028368641605167208,random,val,25664,M8
+A+B adaptive (Lyapunov observer),ip,25664,8759.746509460443,0.029040205870915305,random,val,25664,M8
+A+B fully adaptive (coupling + resistance),ip,25664,8952.728353225719,0.0296799769494779,random,val,25664,M8
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,25664,18783.124758058566,0.06226958842747437,random,val,25664,M8
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,25664,16829.747594655448,0.05579377603866756,random,val,25664,M8
+ARX (ridge),ip,26320,21189.28918421689,0.07024647568322379,random,val,26320,M8
+A+B: transformer circuit + NBI,ip,26320,14930.89861892605,0.049498734839312705,random,val,26320,M8
+A+B adaptive (Lyapunov observer),ip,26320,14366.030655567347,0.04762609138689027,random,val,26320,M8
+A+B fully adaptive (coupling + resistance),ip,26320,13948.929143451043,0.0462433214896283,random,val,26320,M8
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,26320,21412.560519530867,0.07098666211848075,random,val,26320,M8
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,26320,19890.427856125203,0.06594050628960987,random,val,26320,M8
+ARX (ridge),ip,26859,30483.96792179416,0.10106008241850463,random,val,26859,M8
+A+B: transformer circuit + NBI,ip,26859,22908.645875836344,0.07594646622932467,random,val,26859,M8
+A+B adaptive (Lyapunov observer),ip,26859,23004.47270229365,0.0762641501674696,random,val,26859,M8
+A+B fully adaptive (coupling + resistance),ip,26859,22969.743071208963,0.07614901491379177,random,val,26859,M8
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,26859,23340.065599526202,0.07737670368873018,random,val,26859,M8
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,26859,23323.579761731464,0.07732205003830814,random,val,26859,M8
+ARX (ridge),ip,27049,23068.31981259155,0.076475815336697,random,val,27049,M8
+A+B: transformer circuit + NBI,ip,27049,14715.020760816993,0.04878305917042335,random,val,27049,M8
+A+B adaptive (Lyapunov observer),ip,27049,14158.807527965278,0.046939107776088305,random,val,27049,M8
+A+B fully adaptive (coupling + resistance),ip,27049,14370.989554639315,0.0476425310692244,random,val,27049,M8
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,27049,15934.275525222625,0.05282511784520284,random,val,27049,M8
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,27049,15783.279564121196,0.0523245378579479,random,val,27049,M8
+ARX (ridge),ip,27132,19055.47598022738,0.06317248391108636,random,val,27132,M8
+A+B: transformer circuit + NBI,ip,27132,14451.038977190758,0.04790790994842269,random,val,27132,M8
+A+B adaptive (Lyapunov observer),ip,27132,13645.60515428435,0.045237745462802084,random,val,27132,M8
+A+B fully adaptive (coupling + resistance),ip,27132,13869.248109273278,0.04597916388711883,random,val,27132,M8
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,27132,14763.277514375575,0.048943039377212415,random,val,27132,M8
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,27132,14543.891358966015,0.04821573304346844,random,val,27132,M8
+ARX (ridge),ip,27166,24800.541465665283,0.08221845564769122,random,val,27166,M8
+A+B: transformer circuit + NBI,ip,27166,18406.635282311774,0.06102145506287165,random,val,27166,M8
+A+B adaptive (Lyapunov observer),ip,27166,14613.800437560816,0.04844749477680701,random,val,27166,M8
+A+B fully adaptive (coupling + resistance),ip,27166,14771.224292392693,0.048969384439752565,random,val,27166,M8
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,27166,23884.411281142566,0.07918131192048786,random,val,27166,M8
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,27166,18124.998563755402,0.060087776413740294,random,val,27166,M8
+ARX (ridge),ip,27519,34427.06003575551,0.11413217378938532,random,val,27519,M8
+A+B: transformer circuit + NBI,ip,27519,25610.02342201614,0.08490204045643338,random,val,27519,M8
+A+B adaptive (Lyapunov observer),ip,27519,25486.322524207506,0.08449194873347082,random,val,27519,M8
+A+B fully adaptive (coupling + resistance),ip,27519,24981.6803065177,0.0828189649459788,random,val,27519,M8
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,27519,26284.662772970227,0.08713859668773169,random,val,27519,M8
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,27519,26205.875340754425,0.08687740154365797,random,val,27519,M8
+ARX (ridge),ip,27615,16159.192376709221,0.053570759475808784,random,val,27615,M8
+A+B: transformer circuit + NBI,ip,27615,11089.405007665378,0.03676346159797696,random,val,27615,M8
+A+B adaptive (Lyapunov observer),ip,27615,10110.176087316182,0.03351713370355866,random,val,27615,M8
+A+B fully adaptive (coupling + resistance),ip,27615,10027.221264955153,0.033242122877988785,random,val,27615,M8
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,27615,11471.185477121044,0.03802913560104467,random,val,27615,M8
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,27615,11608.226325407883,0.03848345176677808,random,val,27615,M8
+ARX (ridge),ip,28215,49576.14835527698,0.16435424848988708,random,val,28215,M8
+A+B: transformer circuit + NBI,ip,28215,36110.29376616283,0.11971240993059168,random,val,28215,M8
+A+B adaptive (Lyapunov observer),ip,28215,36129.97220264905,0.11977764764565117,random,val,28215,M8
+A+B fully adaptive (coupling + resistance),ip,28215,35123.760100126194,0.11644186543146126,random,val,28215,M8
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,28215,36727.670507852505,0.1217591298509935,random,val,28215,M8
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,28215,36473.672262678345,0.12091707793513697,random,val,28215,M8
+ARX (ridge),ip,29159,10725.694723296408,0.03555769365434561,random,val,29159,M9
+A+B: transformer circuit + NBI,ip,29159,10911.308001745405,0.03617303655413306,random,val,29159,M9
+A+B adaptive (Lyapunov observer),ip,29159,10231.750675131616,0.033920176309302885,random,val,29159,M9
+A+B fully adaptive (coupling + resistance),ip,29159,10238.366973147695,0.0339421105806066,random,val,29159,M9
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,29159,12251.159066866841,0.040614894629075034,random,val,29159,M9
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,29159,11600.448555279727,0.03845766699715097,random,val,29159,M9
+ARX (ridge),ip,29361,15312.427433216357,0.05076357455821448,random,val,29361,M9
+A+B: transformer circuit + NBI,ip,29361,10790.116935938428,0.03577126539592096,random,val,29361,M9
+A+B adaptive (Lyapunov observer),ip,29361,10659.646040097876,0.03533872985721783,random,val,29361,M9
+A+B fully adaptive (coupling + resistance),ip,29361,10846.624013549814,0.03595859697740294,random,val,29361,M9
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,29361,11906.507842478888,0.039472311050990916,random,val,29361,M9
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,29361,12107.690044542707,0.040139267858381136,random,val,29361,M9
+ARX (ridge),ip,29640,10288.647061829724,0.034108798523569,random,val,29640,M9
+A+B: transformer circuit + NBI,ip,29640,16394.891555255992,0.05435214654690857,random,val,29640,M9
+A+B adaptive (Lyapunov observer),ip,29640,14691.579940604393,0.04870534844625778,random,val,29640,M9
+A+B fully adaptive (coupling + resistance),ip,29640,14717.721060917476,0.0487920111727155,random,val,29640,M9
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,29640,12075.680352932188,0.04003314971520998,random,val,29640,M9
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,29640,11702.362576908512,0.0387955311312371,random,val,29640,M9
+ARX (ridge),ip,29964,26891.667129124042,0.08915093020083181,random,val,29964,M9
+A+B: transformer circuit + NBI,ip,29964,22458.715662520943,0.07445486301819147,random,val,29964,M9
+A+B adaptive (Lyapunov observer),ip,29964,23266.25542933105,0.07713200910361637,random,val,29964,M9
+A+B fully adaptive (coupling + resistance),ip,29964,23232.9403697025,0.07702156342015168,random,val,29964,M9
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,29964,24316.161939260557,0.0806126464897141,random,val,29964,M9
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,29964,24687.27700549395,0.08184296267678376,random,val,29964,M9
+ARX (ridge),ip,30412,16992.982029594645,0.056334928866633216,random,val,30412,M9
+A+B: transformer circuit + NBI,ip,30412,9930.93276687421,0.032922908411650985,random,val,30412,M9
+A+B adaptive (Lyapunov observer),ip,30412,9521.611233291624,0.03156593060529558,random,val,30412,M9
+A+B fully adaptive (coupling + resistance),ip,30412,9843.262435790382,0.032632264788494084,random,val,30412,M9
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,30412,11700.22733352602,0.038788452398154455,random,val,30412,M9
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,30412,10746.016568655246,0.03562506439073167,random,val,30412,M9
+ARX (ridge),ip,12255,21906.71122289701,0.07262486456435202,random,test,12255,M5
+A+B: transformer circuit + NBI,ip,12255,13144.439859162443,0.043576288327029936,random,test,12255,M5
+A+B adaptive (Lyapunov observer),ip,12255,13406.619275661864,0.04444546236329193,random,test,12255,M5
+A+B fully adaptive (coupling + resistance),ip,12255,13385.595744837254,0.04437576540772126,random,test,12255,M5
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,12255,13008.621270667476,0.043126024182202086,random,test,12255,M5
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,12255,12728.025834680933,0.04219579758047473,random,test,12255,M5
+ARX (ridge),ip,12439,49301.69298462058,0.16344437735861264,random,test,12439,M5
+A+B: transformer circuit + NBI,ip,12439,37365.513016076075,0.12387369763352336,random,test,12439,M5
+A+B adaptive (Lyapunov observer),ip,12439,37705.807443887206,0.12500183761219602,random,test,12439,M5
+A+B fully adaptive (coupling + resistance),ip,12439,37413.10593088012,0.12403147709008798,random,test,12439,M5
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,12439,36554.70165636443,0.12118570560280954,random,test,12439,M5
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,12439,37138.736254811156,0.12312189005247519,random,test,12439,M5
+ARX (ridge),ip,12549,29598.81622273287,0.0981256381922968,random,test,12549,M5
+A+B: transformer circuit + NBI,ip,12549,21273.887124087352,0.07052693375212342,random,test,12549,M5
+A+B adaptive (Lyapunov observer),ip,12549,21073.184793095774,0.06986156780751836,random,test,12549,M5
+A+B fully adaptive (coupling + resistance),ip,12549,21037.405040726408,0.06974295120443577,random,test,12549,M5
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,12549,23505.70320093594,0.07792582346516531,random,test,12549,M5
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,12549,22795.742083363555,0.07557216893961706,random,test,12549,M5
+ARX (ridge),ip,12666,45735.222949929506,0.15162085895793476,random,test,12666,M5
+A+B: transformer circuit + NBI,ip,12666,32617.782007043665,0.10813407711218455,random,test,12666,M5
+A+B adaptive (Lyapunov observer),ip,12666,32398.229876978814,0.1074062205412672,random,test,12666,M5
+A+B fully adaptive (coupling + resistance),ip,12666,32477.618214201968,0.10766940779836649,random,test,12666,M5
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,12666,29134.814735396623,0.09658738606341351,random,test,12666,M5
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,12666,28921.498400266577,0.09588020232457867,random,test,12666,M5
+ARX (ridge),ip,12685,40281.46366600834,0.13354062202363087,random,test,12685,M5
+A+B: transformer circuit + NBI,ip,12685,30585.40981570627,0.10139638136048447,random,test,12685,M5
+A+B adaptive (Lyapunov observer),ip,12685,30879.05182589658,0.10236985980749963,random,test,12685,M5
+A+B fully adaptive (coupling + resistance),ip,12685,30793.612416051637,0.10208661210749975,random,test,12685,M5
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,12685,30139.5072072158,0.09991813041624123,random,test,12685,M5
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,12685,30530.517145994407,0.1012144018445801,random,test,12685,M5
+ARX (ridge),ip,12981,38270.760402142,0.12687476283867183,random,test,12981,M5
+A+B: transformer circuit + NBI,ip,12981,27033.067036590586,0.08961969746693045,random,test,12981,M5
+A+B adaptive (Lyapunov observer),ip,12981,27241.632913142817,0.09031113254284086,random,test,12981,M5
+A+B fully adaptive (coupling + resistance),ip,12981,26969.94853188751,0.08941044776217448,random,test,12981,M5
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,12981,27327.972134867174,0.09059736328831985,random,test,12981,M5
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,12981,27410.725312656825,0.09087170562424117,random,test,12981,M5
+ARX (ridge),ip,13024,28773.731405798317,0.09539032696852238,random,test,13024,M5
+A+B: transformer circuit + NBI,ip,13024,20379.60813510194,0.06756223084455378,random,test,13024,M5
+A+B adaptive (Lyapunov observer),ip,13024,20358.881046509803,0.06749351665069322,random,test,13024,M5
+A+B fully adaptive (coupling + resistance),ip,13024,20133.23483944343,0.06674545706927479,random,test,13024,M5
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,13024,20804.17871169075,0.06896976209418029,random,test,13024,M5
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,13024,20656.639583356242,0.06848064215717957,random,test,13024,M5
+ARX (ridge),ip,13424,12575.336213988016,0.0416896027933898,random,test,13424,M5
+A+B: transformer circuit + NBI,ip,13424,6523.361729942982,0.021626170049943938,random,test,13424,M5
+A+B adaptive (Lyapunov observer),ip,13424,6910.14358110733,0.022908424573270122,random,test,13424,M5
+A+B fully adaptive (coupling + resistance),ip,13424,7176.367367000801,0.023791006454119214,random,test,13424,M5
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,13424,10267.819845186144,0.03403975238640116,random,test,13424,M5
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,13424,9474.024469829877,0.0314081715415867,random,test,13424,M5
+ARX (ridge),ip,13771,28729.649808942046,0.09524418819082577,random,test,13771,M5
+A+B: transformer circuit + NBI,ip,13771,20146.86434115099,0.06679064142878544,random,test,13771,M5
+A+B adaptive (Lyapunov observer),ip,13771,20672.712648058736,0.06853392738722965,random,test,13771,M5
+A+B fully adaptive (coupling + resistance),ip,13771,20961.41777764784,0.06949103914727911,random,test,13771,M5
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,13771,22752.843071576248,0.0754299506536636,random,test,13771,M5
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,13771,23439.366163684535,0.07770590372016278,random,test,13771,M5
+ARX (ridge),ip,14057,32462.161387650332,0.10761816551359424,random,test,14057,M5
+A+B: transformer circuit + NBI,ip,14057,20178.87811037052,0.06689677308999674,random,test,14057,M5
+A+B adaptive (Lyapunov observer),ip,14057,17450.93911229462,0.057853142658241014,random,test,14057,M5
+A+B fully adaptive (coupling + resistance),ip,14057,17039.89390918025,0.056490450563463857,random,test,14057,M5
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,14057,21582.415987379656,0.07154976491481192,random,test,14057,M5
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,14057,15598.653182067656,0.05171246670517577,random,test,14057,M5
+ARX (ridge),ip,14557,22528.74747560862,0.07468703163943904,random,test,14557,M5
+A+B: transformer circuit + NBI,ip,14557,16423.653214922568,0.054447496853792965,random,test,14557,M5
+A+B adaptive (Lyapunov observer),ip,14557,17023.025117993126,0.056434527350578814,random,test,14557,M5
+A+B fully adaptive (coupling + resistance),ip,14557,17301.959683189747,0.05735924785351527,random,test,14557,M5
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,14557,17313.526395373076,0.057397593678099434,random,test,14557,M5
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,14557,17768.907605915512,0.0589072679694293,random,test,14557,M5
+ARX (ridge),ip,14798,24703.923951055993,0.08189815042973089,random,test,14798,M6
+A+B: transformer circuit + NBI,ip,14798,16658.635846742676,0.055226508437835456,random,test,14798,M6
+A+B adaptive (Lyapunov observer),ip,14798,16911.794906071857,0.05606577829491029,random,test,14798,M6
+A+B fully adaptive (coupling + resistance),ip,14798,17117.100083361052,0.05674640353999061,random,test,14798,M6
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,14798,17056.061299372395,0.05654404850023843,random,test,14798,M6
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,14798,16357.431300073029,0.05422795876118722,random,test,14798,M6
+ARX (ridge),ip,15118,26782.80838958406,0.08879004302177074,random,test,15118,M6
+A+B: transformer circuit + NBI,ip,15118,18247.54537017949,0.060494042106878254,random,test,15118,M6
+A+B adaptive (Lyapunov observer),ip,15118,18029.28853797804,0.05977047969179937,random,test,15118,M6
+A+B fully adaptive (coupling + resistance),ip,15118,17991.797450905575,0.05964618969257018,random,test,15118,M6
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,15118,15478.59842829736,0.05131446263490888,random,test,15118,M6
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,15118,15743.000106267596,0.05219100388556935,random,test,15118,M6
+ARX (ridge),ip,15120,26416.55954264228,0.0875758592661463,random,test,15120,M6
+A+B: transformer circuit + NBI,ip,15120,18468.35452008996,0.061226065934811696,random,test,15120,M6
+A+B adaptive (Lyapunov observer),ip,15120,18329.64534596687,0.0607662189554078,random,test,15120,M6
+A+B fully adaptive (coupling + resistance),ip,15120,18310.334831638058,0.06070220097144259,random,test,15120,M6
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,15120,14976.540823348932,0.049650047324372795,random,test,15120,M6
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,15120,15257.852028802032,0.05058264683639412,random,test,15120,M6
+ARX (ridge),ip,15327,28240.86726636983,0.09362378220680821,random,test,15327,M6
+A+B: transformer circuit + NBI,ip,15327,16764.69765285846,0.05557812325697629,random,test,15327,M6
+A+B adaptive (Lyapunov observer),ip,15327,16532.448474933146,0.05480817358628457,random,test,15327,M6
+A+B fully adaptive (coupling + resistance),ip,15327,15960.385465027333,0.05291167720241564,random,test,15327,M6
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,15327,11646.826489274968,0.038611418564006815,random,test,15327,M6
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,15327,11703.595004038474,0.03879961685877914,random,test,15327,M6
+ARX (ridge),ip,15572,26180.021757160517,0.08679169205546021,random,test,15572,M6
+A+B: transformer circuit + NBI,ip,15572,17166.698898691273,0.05691083293376217,random,test,15572,M6
+A+B adaptive (Lyapunov observer),ip,15572,17408.86605091949,0.05771366255312222,random,test,15572,M6
+A+B fully adaptive (coupling + resistance),ip,15572,17417.969599016367,0.057743842525865,random,test,15572,M6
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,15572,18483.693912985116,0.06127691890494377,random,test,15572,M6
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,15572,18982.28234657369,0.06292983326047132,random,test,15572,M6
+ARX (ridge),ip,15650,37983.869841395055,0.12592366671534042,random,test,15650,M6
+A+B: transformer circuit + NBI,ip,15650,22779.149498073413,0.07551716140118703,random,test,15650,M6
+A+B adaptive (Lyapunov observer),ip,15650,22021.957052260834,0.07300692614648516,random,test,15650,M6
+A+B fully adaptive (coupling + resistance),ip,15650,21789.19560954982,0.07223527822176053,random,test,15650,M6
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,15650,23843.563676901587,0.07904589443606515,random,test,15650,M6
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,15650,21466.272107230103,0.07116472612555617,random,test,15650,M6
+ARX (ridge),ip,15685,34782.652782178644,0.11531103056922246,random,test,15685,M6
+A+B: transformer circuit + NBI,ip,15685,18642.763579431656,0.06180426474268422,random,test,15685,M6
+A+B adaptive (Lyapunov observer),ip,15685,18842.763389827203,0.06246730169949091,random,test,15685,M6
+A+B fully adaptive (coupling + resistance),ip,15685,18749.98324472289,0.06215971808258456,random,test,15685,M6
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,15685,18839.7489075716,0.062457308124311266,random,test,15685,M6
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,15685,19073.67752155813,0.06323282544115713,random,test,15685,M6
+ARX (ridge),ip,15809,37481.79685663382,0.12425920041783459,random,test,15809,M6
+A+B: transformer circuit + NBI,ip,15809,20504.630684732605,0.0679767040916803,random,test,15809,M6
+A+B adaptive (Lyapunov observer),ip,15809,21105.998954620507,0.06997035291963669,random,test,15809,M6
+A+B fully adaptive (coupling + resistance),ip,15809,20941.522437172887,0.06942508235473488,random,test,15809,M6
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,15809,18454.554105932333,0.06118031496841003,random,test,15809,M6
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,15809,18923.011991593794,0.06273334089521855,random,test,15809,M6
+ARX (ridge),ip,15980,33941.7230391941,0.11252319043790439,random,test,15980,M6
+A+B: transformer circuit + NBI,ip,15980,20187.01819155053,0.06692375898884875,random,test,15980,M6
+A+B adaptive (Lyapunov observer),ip,15980,20070.769181172942,0.06653837167313026,random,test,15980,M6
+A+B fully adaptive (coupling + resistance),ip,15980,19795.543697326255,0.06562594747190502,random,test,15980,M6
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,15980,19906.77323986832,0.06599469430845568,random,test,15980,M6
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,15980,18160.52602178452,0.06020555661367207,random,test,15980,M6
+ARX (ridge),ip,16037,34414.37532874598,0.11409012160185099,random,test,16037,M6
+A+B: transformer circuit + NBI,ip,16037,18805.84259604241,0.0623449023296838,random,test,16037,M6
+A+B adaptive (Lyapunov observer),ip,16037,18161.773708301447,0.060209692928949544,random,test,16037,M6
+A+B fully adaptive (coupling + resistance),ip,16037,18105.772616461323,0.060024038785387646,random,test,16037,M6
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,16037,24753.866206665676,0.08206371839257054,random,test,16037,M6
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,16037,19390.052156032223,0.06428166680974477,random,test,16037,M6
+ARX (ridge),ip,16268,30250.272350374573,0.10028533768156314,random,test,16268,M6
+A+B: transformer circuit + NBI,ip,16268,20092.994969766478,0.06661205433914151,random,test,16268,M6
+A+B adaptive (Lyapunov observer),ip,16268,18889.80801615231,0.06262326347670968,random,test,16268,M6
+A+B fully adaptive (coupling + resistance),ip,16268,18981.77389049748,0.0629281476330261,random,test,16268,M6
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,16268,20874.329464683917,0.06920232502356656,random,test,16268,M6
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,16268,18845.748285260088,0.062477197188793084,random,test,16268,M6
+ARX (ridge),ip,16370,29638.54407365839,0.098257343484047,random,test,16370,M6
+A+B: transformer circuit + NBI,ip,16370,23587.566727058347,0.07819721643862022,random,test,16370,M6
+A+B adaptive (Lyapunov observer),ip,16370,22584.28038474099,0.0748711336693406,random,test,16370,M6
+A+B fully adaptive (coupling + resistance),ip,16370,22260.684728795983,0.07379835325755267,random,test,16370,M6
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,16370,20282.178795109012,0.06723923427288286,random,test,16370,M6
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,16370,19867.772683423278,0.06586540013458649,random,test,16370,M6
+ARX (ridge),ip,16698,17955.7410600717,0.05952665598098994,random,test,16698,M6
+A+B: transformer circuit + NBI,ip,16698,12959.8055505461,0.0429641908962125,random,test,16698,M6
+A+B adaptive (Lyapunov observer),ip,16698,13897.006331982946,0.04607118761191827,random,test,16698,M6
+A+B fully adaptive (coupling + resistance),ip,16698,14351.053809203035,0.047576440326640185,random,test,16698,M6
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,16698,16381.339899625558,0.054307220261772975,random,test,16698,M6
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,16698,16780.0405508106,0.055628987847030964,random,test,16698,M6
+ARX (ridge),ip,16804,21651.30981058405,0.07177816088573749,random,test,16804,M6
+A+B: transformer circuit + NBI,ip,16804,16481.87923857479,0.05464052706443653,random,test,16804,M6
+A+B adaptive (Lyapunov observer),ip,16804,16868.737220329833,0.055923033974977845,random,test,16804,M6
+A+B fully adaptive (coupling + resistance),ip,16804,17139.893056692843,0.05682196652999844,random,test,16804,M6
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,16804,21578.109413914157,0.07153548781445276,random,test,16804,M6
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,16804,21374.739941677304,0.07086127979539203,random,test,16804,M6
+ARX (ridge),ip,16943,19565.727366966785,0.0648640631480916,random,test,16943,M6
+A+B: transformer circuit + NBI,ip,16943,17849.175618871304,0.059173371516897035,random,test,16943,M6
+A+B adaptive (Lyapunov observer),ip,16943,17945.327075128094,0.059492131663833915,random,test,16943,M6
+A+B fully adaptive (coupling + resistance),ip,16943,18062.590803995572,0.05988088296203929,random,test,16943,M6
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,16943,18001.99325419207,0.059679990696530676,random,test,16943,M6
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,16943,17700.708405721314,0.05868117480432089,random,test,16943,M6
+ARX (ridge),ip,17062,27102.396583493144,0.08984953794379964,random,test,17062,M6
+A+B: transformer circuit + NBI,ip,17062,17403.036066862085,0.05769433506036107,random,test,17062,M6
+A+B adaptive (Lyapunov observer),ip,17062,17228.49455221347,0.057115697138254186,random,test,17062,M6
+A+B fully adaptive (coupling + resistance),ip,17062,17186.39377854897,0.056976125161688256,random,test,17062,M6
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,17062,16059.76336526283,0.053241133617477565,random,test,17062,M6
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,17062,15531.405850377248,0.05148952916303913,random,test,17062,M6
+ARX (ridge),ip,17129,29066.477855115656,0.09636083646294366,random,test,17129,M6
+A+B: transformer circuit + NBI,ip,17129,19028.771246888384,0.0630839527015297,random,test,17129,M6
+A+B adaptive (Lyapunov observer),ip,17129,19185.27961230151,0.06360280734500699,random,test,17129,M6
+A+B fully adaptive (coupling + resistance),ip,17129,19213.64290830807,0.06369683700149519,random,test,17129,M6
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,17129,17802.388142300293,0.05901826223943844,random,test,17129,M6
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,17129,17731.913750134918,0.05878462638537579,random,test,17129,M6
+ARX (ridge),ip,17178,27107.30567715253,0.08986581251183128,random,test,17178,M6
+A+B: transformer circuit + NBI,ip,17178,14661.847481648205,0.04860677975728902,random,test,17178,M6
+A+B adaptive (Lyapunov observer),ip,17178,14413.824134329994,0.04778453575066901,random,test,17178,M6
+A+B fully adaptive (coupling + resistance),ip,17178,14302.385441685738,0.047415095542224645,random,test,17178,M6
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,17178,11854.659190219852,0.03930042302499544,random,test,17178,M6
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,17178,11458.8526865761,0.037988250082725016,random,test,17178,M6
+ARX (ridge),ip,17200,32238.373500051133,0.1068762666104377,random,test,17200,M6
+A+B: transformer circuit + NBI,ip,17200,20197.858754067995,0.06695969749082752,random,test,17200,M6
+A+B adaptive (Lyapunov observer),ip,17200,19800.363680018232,0.06564192662033336,random,test,17200,M6
+A+B fully adaptive (coupling + resistance),ip,17200,19823.587152034437,0.0657189167943823,random,test,17200,M6
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,17200,19178.533978396794,0.06358044430092676,random,test,17200,M6
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,17200,18370.694481578208,0.060902304554196415,random,test,17200,M6
+ARX (ridge),ip,17445,20841.48303780533,0.06909343294573668,random,test,17445,M6
+A+B: transformer circuit + NBI,ip,17445,16419.47291122327,0.054433638361438254,random,test,17445,M6
+A+B adaptive (Lyapunov observer),ip,17445,16614.576104076772,0.05508044211088689,random,test,17445,M6
+A+B fully adaptive (coupling + resistance),ip,17445,16754.970933431054,0.05554587735416215,random,test,17445,M6
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,17445,19008.88731613861,0.06301803373436862,random,test,17445,M6
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,17445,19326.20088023742,0.06406998783111233,random,test,17445,M6
+ARX (ridge),ip,17463,30791.248290824715,0.10207877458808977,random,test,17463,M6
+A+B: transformer circuit + NBI,ip,17463,19349.442098417934,0.06414703683703094,random,test,17463,M6
+A+B adaptive (Lyapunov observer),ip,17463,19237.741914793125,0.06377672973684485,random,test,17463,M6
+A+B fully adaptive (coupling + resistance),ip,17463,19245.619841300904,0.06380284654369249,random,test,17463,M6
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,17463,18041.28420700074,0.059810247588918584,random,test,17463,M6
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,17463,17608.03855156804,0.05837395682264386,random,test,17463,M6
+ARX (ridge),ip,17491,28124.571868971743,0.0932382411093994,random,test,17491,M6
+A+B: transformer circuit + NBI,ip,17491,19482.685101147683,0.06458876243102524,random,test,17491,M6
+A+B adaptive (Lyapunov observer),ip,17491,18500.145016058075,0.06133145740323553,random,test,17491,M6
+A+B fully adaptive (coupling + resistance),ip,17491,18573.615382355074,0.061575025474568654,random,test,17491,M6
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,17491,19594.56028658096,0.06495964969509394,random,test,17491,M6
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,17491,19057.330337219548,0.06317863145299897,random,test,17491,M6
+ARX (ridge),ip,17523,22723.04182019086,0.0753311539048641,random,test,17523,M6
+A+B: transformer circuit + NBI,ip,17523,14416.010727841012,0.04779178471907779,random,test,17523,M6
+A+B adaptive (Lyapunov observer),ip,17523,14709.937853881045,0.04876620837871572,random,test,17523,M6
+A+B fully adaptive (coupling + resistance),ip,17523,14685.892293226832,0.048686492826339196,random,test,17523,M6
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,17523,15266.049207273441,0.05060982202349723,random,test,17523,M6
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,17523,15613.900801437536,0.051763015428824846,random,test,17523,M6
+ARX (ridge),ip,17558,27860.035730001895,0.09236125409525639,random,test,17558,M6
+A+B: transformer circuit + NBI,ip,17558,17743.9629538414,0.05882457176003235,random,test,17558,M6
+A+B adaptive (Lyapunov observer),ip,17558,18288.14793146385,0.060628647227849594,random,test,17558,M6
+A+B fully adaptive (coupling + resistance),ip,17558,18432.99902029759,0.06110885580875032,random,test,17558,M6
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,17558,17651.09683785597,0.05851670313349885,random,test,17558,M6
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,17558,18294.34392715581,0.060649188117962737,random,test,17558,M6
+ARX (ridge),ip,17618,27013.82050369429,0.08955589159343787,random,test,17618,M6
+A+B: transformer circuit + NBI,ip,17618,24436.36266327701,0.08101113447877874,random,test,17618,M6
+A+B adaptive (Lyapunov observer),ip,17618,25079.07508996888,0.08314184695621972,random,test,17618,M6
+A+B fully adaptive (coupling + resistance),ip,17618,25480.29559373384,0.08447196832632824,random,test,17618,M6
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,17618,30748.674406818835,0.101937634161832,random,test,17618,M6
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,17618,31629.951305988616,0.10485923269822033,random,test,17618,M6
+ARX (ridge),ip,17938,29671.29051421869,0.09836590408844162,random,test,17938,M6
+A+B: transformer circuit + NBI,ip,17938,19763.61571522897,0.06552010021112564,random,test,17938,M6
+A+B adaptive (Lyapunov observer),ip,17938,20138.112937148428,0.06676162887989266,random,test,17938,M6
+A+B fully adaptive (coupling + resistance),ip,17938,20011.547594260053,0.06634204098318447,random,test,17938,M6
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,17938,20987.883383534343,0.0695787776043923,random,test,17938,M6
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,17938,21738.119917684995,0.07206595270473191,random,test,17938,M6
+ARX (ridge),ip,18008,53982.787319652954,0.1789630847828174,random,test,18008,M6
+A+B: transformer circuit + NBI,ip,18008,19196.67281967136,0.06364057796852825,random,test,18008,M6
+A+B adaptive (Lyapunov observer),ip,18008,19297.090683828985,0.06397348205942924,random,test,18008,M6
+A+B fully adaptive (coupling + resistance),ip,18008,19326.413338440914,0.06407069216998353,random,test,18008,M6
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,18008,27474.243178449346,0.09108227928605933,random,test,18008,M6
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,18008,27150.961391986326,0.0900105394105887,random,test,18008,M6
+ARX (ridge),ip,18291,26307.683799933027,0.08721491571838373,random,test,18291,M6
+A+B: transformer circuit + NBI,ip,18291,18745.65786565848,0.06214537863813093,random,test,18291,M6
+A+B adaptive (Lyapunov observer),ip,18291,16928.03052822421,0.056119602433455575,random,test,18291,M6
+A+B fully adaptive (coupling + resistance),ip,18291,16855.186625347706,0.05587811120609071,random,test,18291,M6
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,18291,18246.352007121557,0.06049008588407618,random,test,18291,M6
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,18291,15848.42419441754,0.052540504549809054,random,test,18291,M6
+ARX (ridge),ip,18462,26930.96853391518,0.08928122174350582,random,test,18462,M6
+A+B: transformer circuit + NBI,ip,18462,17479.01089442565,0.05794620589144852,random,test,18462,M6
+A+B adaptive (Lyapunov observer),ip,18462,17825.06007764965,0.05909342396578821,random,test,18462,M6
+A+B fully adaptive (coupling + resistance),ip,18462,17860.70705930206,0.059211600408992905,random,test,18462,M6
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,18462,17207.615230850417,0.057046478264149415,random,test,18462,M6
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,18462,17466.479254774018,0.0579046611509711,random,test,18462,M6
+ARX (ridge),ip,18586,24919.362883600854,0.08261237097788901,random,test,18586,M6
+A+B: transformer circuit + NBI,ip,18586,16664.63531473021,0.05524639780167558,random,test,18586,M6
+A+B adaptive (Lyapunov observer),ip,18586,16954.877647829268,0.05620860568024244,random,test,18586,M6
+A+B fully adaptive (coupling + resistance),ip,18586,17029.822917470105,0.05645706333333442,random,test,18586,M6
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,18586,16297.797472327984,0.05403026141541168,random,test,18586,M6
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,18586,16037.457374365304,0.05316718506575643,random,test,18586,M6
+ARX (ridge),ip,18592,33088.67622314038,0.10969517993223797,random,test,18592,M6
+A+B: transformer circuit + NBI,ip,18592,27822.938964185232,0.09223827134509376,random,test,18592,M6
+A+B adaptive (Lyapunov observer),ip,18592,27658.292431903323,0.09169243714906591,random,test,18592,M6
+A+B fully adaptive (coupling + resistance),ip,18592,28641.28924392608,0.0949512563124703,random,test,18592,M6
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,18592,28776.792427452576,0.09540047483055458,random,test,18592,M6
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,18592,29153.29099211908,0.0966486383266342,random,test,18592,M6
+ARX (ridge),ip,18698,26967.385057168685,0.08940194936173572,random,test,18698,M6
+A+B: transformer circuit + NBI,ip,18698,21473.836099428547,0.07118980218117166,random,test,18698,M6
+A+B adaptive (Lyapunov observer),ip,18698,23498.829367232265,0.07790303541465934,random,test,18698,M6
+A+B fully adaptive (coupling + resistance),ip,18698,23719.276674307293,0.07863385966559329,random,test,18698,M6
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,18698,24881.476331736456,0.08248676993855608,random,test,18698,M6
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,18698,26603.129201324376,0.08819437274613606,random,test,18698,M6
+ARX (ridge),ip,18778,31919.52922971953,0.1058192379348714,random,test,18778,M6
+A+B: transformer circuit + NBI,ip,18778,20446.753858796932,0.06778483153709075,random,test,18778,M6
+A+B adaptive (Lyapunov observer),ip,18778,17133.23800171166,0.05679990377207193,random,test,18778,M6
+A+B fully adaptive (coupling + resistance),ip,18778,17261.323834323706,0.057224532377955016,random,test,18778,M6
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,18778,18600.9676754808,0.061665703466512234,random,test,18778,M6
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,18778,18007.409017191392,0.059697944968641004,random,test,18778,M6
+ARX (ridge),ip,18811,24943.73267544575,0.0826931614175944,random,test,18811,M6
+A+B: transformer circuit + NBI,ip,18811,18054.497950231256,0.05985405363094562,random,test,18811,M6
+A+B adaptive (Lyapunov observer),ip,18811,17649.782540826815,0.058512345991855425,random,test,18811,M6
+A+B fully adaptive (coupling + resistance),ip,18811,17865.488283781116,0.0592274510666617,random,test,18811,M6
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,18811,16715.57695272279,0.05541527890492537,random,test,18811,M6
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,18811,16518.3581407554,0.05476146148053245,random,test,18811,M6
+ARX (ridge),ip,19298,62462.10018354621,0.20707360041765027,random,test,19298,M7
+A+B: transformer circuit + NBI,ip,19298,92202.64201286066,0.30566908562981965,random,test,19298,M7
+A+B adaptive (Lyapunov observer),ip,19298,92288.6378768779,0.30595417807997344,random,test,19298,M7
+A+B fully adaptive (coupling + resistance),ip,19298,105010.311682591,0.3481289174907026,random,test,19298,M7
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,19298,86479.03567877505,0.2866942550126996,random,test,19298,M7
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,19298,86601.35669797673,0.28709977217876376,random,test,19298,M7
+ARX (ridge),ip,19492,21724.506084258872,0.07202082028851872,random,test,19492,M7
+A+B: transformer circuit + NBI,ip,19492,13329.287783216429,0.044189093933167244,random,test,19492,M7
+A+B adaptive (Lyapunov observer),ip,19492,13069.135507752531,0.04332664025039235,random,test,19492,M7
+A+B fully adaptive (coupling + resistance),ip,19492,12944.23958592139,0.04291258679821803,random,test,19492,M7
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,19492,14216.780261034848,0.047131298280850255,random,test,19492,M7
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,19492,13850.449962416134,0.045916844497609834,random,test,19492,M7
+ARX (ridge),ip,19495,25381.072833382706,0.08414302622913793,random,test,19495,M7
+A+B: transformer circuit + NBI,ip,19495,15180.1767712357,0.050325138760290954,random,test,19495,M7
+A+B adaptive (Lyapunov observer),ip,19495,14318.350896813487,0.04746802402631171,random,test,19495,M7
+A+B fully adaptive (coupling + resistance),ip,19495,14070.865342466124,0.04664756290445583,random,test,19495,M7
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,19495,17368.935145379808,0.057581284097166674,random,test,19495,M7
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,19495,16391.856072195125,0.05434208335011286,random,test,19495,M7
+ARX (ridge),ip,20329,29697.585909889152,0.09845307826670154,random,test,20329,M7
+A+B: transformer circuit + NBI,ip,20329,19067.158605506265,0.06321121400936548,random,test,20329,M7
+A+B adaptive (Lyapunov observer),ip,20329,18710.764839364718,0.06202970169862866,random,test,20329,M7
+A+B fully adaptive (coupling + resistance),ip,20329,18672.28645395762,0.06190213861988023,random,test,20329,M7
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,20329,20730.971208039162,0.06872706546191565,random,test,20329,M7
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,20329,20447.08454307038,0.0677859278176017,random,test,20329,M7
+ARX (ridge),ip,20505,22744.767555398328,0.07540317879992703,random,test,20505,M7
+A+B: transformer circuit + NBI,ip,20505,14152.700152198167,0.046918860677680106,random,test,20505,M7
+A+B adaptive (Lyapunov observer),ip,20505,14385.893655393154,0.04769194096410491,random,test,20505,M7
+A+B fully adaptive (coupling + resistance),ip,20505,14234.254401097276,0.04718922833901827,random,test,20505,M7
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,20505,15433.6285455118,0.05116537902242384,random,test,20505,M7
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,20505,15621.275337906614,0.05178746340309366,random,test,20505,M7
+ARX (ridge),ip,20553,28397.228812349756,0.09414215011627314,random,test,20553,M7
+A+B: transformer circuit + NBI,ip,20553,16278.710735898425,0.05396698529723638,random,test,20553,M7
+A+B adaptive (Lyapunov observer),ip,20553,16625.450894956863,0.05511649408632018,random,test,20553,M7
+A+B fully adaptive (coupling + resistance),ip,20553,16797.895568199976,0.055688180585114905,random,test,20553,M7
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,20553,18374.1652080108,0.060913810664563334,random,test,20553,M7
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,20553,18589.53952737645,0.061627817007889815,random,test,20553,M7
+ARX (ridge),ip,20644,27310.348926764793,0.0905389390415855,random,test,20644,M7
+A+B: transformer circuit + NBI,ip,20644,19265.64769312559,0.06386924263626353,random,test,20644,M7
+A+B adaptive (Lyapunov observer),ip,20644,18293.84026445353,0.060647518381452915,random,test,20644,M7
+A+B fully adaptive (coupling + resistance),ip,20644,18328.315723184176,0.060761811006011274,random,test,20644,M7
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,20644,17236.254951070405,0.05714142431885267,random,test,20644,M7
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,20644,16055.079213229077,0.05322560477320748,random,test,20644,M7
+ARX (ridge),ip,20649,30560.914569364057,0.1013151750155442,random,test,20649,M7
+A+B: transformer circuit + NBI,ip,20649,20720.827221104755,0.06869343623890002,random,test,20649,M7
+A+B adaptive (Lyapunov observer),ip,20649,20513.813664828354,0.06800714739642674,random,test,20649,M7
+A+B fully adaptive (coupling + resistance),ip,20649,20638.401169935027,0.06842017838919964,random,test,20649,M7
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,20649,20050.868926042924,0.06647239858758089,random,test,20649,M7
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,20649,19465.38094252356,0.06453139589326928,random,test,20649,M7
+ARX (ridge),ip,20659,22521.131006282278,0.07466178161228271,random,test,20659,M7
+A+B: transformer circuit + NBI,ip,20659,17367.02693523121,0.057574958021920045,random,test,20659,M7
+A+B adaptive (Lyapunov observer),ip,20659,16816.973655668236,0.05575142803035813,random,test,20659,M7
+A+B fully adaptive (coupling + resistance),ip,20659,16871.33459413426,0.05593164475725594,random,test,20659,M7
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,20659,16517.09675292538,0.054757279742827215,random,test,20659,M7
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,20659,15760.920796053697,0.052250414339990045,random,test,20659,M7
+ARX (ridge),ip,20737,29672.141904728294,0.09836872660798014,random,test,20737,M7
+A+B: transformer circuit + NBI,ip,20737,19928.50991670731,0.06606675547708335,random,test,20737,M7
+A+B adaptive (Lyapunov observer),ip,20737,20279.432604096266,0.06723013013359243,random,test,20737,M7
+A+B fully adaptive (coupling + resistance),ip,20737,20826.137623256287,0.06904256001269034,random,test,20737,M7
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,20737,22270.017249559347,0.07382929231771497,random,test,20737,M7
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,20737,22598.746478403962,0.07491909148840158,random,test,20737,M7
+ARX (ridge),ip,20818,27681.904043637383,0.09177071407922145,random,test,20818,M7
+A+B: transformer circuit + NBI,ip,20818,20497.606056050627,0.0679534161274828,random,test,20818,M7
+A+B adaptive (Lyapunov observer),ip,20818,20396.65012482743,0.06761872824314216,random,test,20818,M7
+A+B fully adaptive (coupling + resistance),ip,20818,20381.362188899206,0.06756804586252561,random,test,20818,M7
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,20818,21024.390997836246,0.06969980720656607,random,test,20818,M7
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,20818,20942.021250923488,0.06942673601605864,random,test,20818,M7
+ARX (ridge),ip,21697,16201.57348889533,0.053711260827257,random,test,21697,M7
+A+B: transformer circuit + NBI,ip,21697,11847.518304108287,0.03927674964557097,random,test,21697,M7
+A+B adaptive (Lyapunov observer),ip,21697,12066.777322301039,0.04000363449554872,random,test,21697,M7
+A+B fully adaptive (coupling + resistance),ip,21697,12125.219019866556,0.04019737970574578,random,test,21697,M7
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,21697,12337.96186823243,0.040902662228183805,random,test,21697,M7
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,21697,11576.293028905598,0.038377586887747416,random,test,21697,M7
+ARX (ridge),ip,21799,17208.999289189254,0.057051066677644466,random,test,21799,M7
+A+B: transformer circuit + NBI,ip,21799,14238.469892607762,0.047203203485579805,random,test,21799,M7
+A+B adaptive (Lyapunov observer),ip,21799,12167.723690437846,0.04033829067646082,random,test,21799,M7
+A+B fully adaptive (coupling + resistance),ip,21799,12404.67506267891,0.041123829004978074,random,test,21799,M7
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,21799,15454.36175754041,0.05123411351662706,random,test,21799,M7
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,21799,14386.482279816795,0.04769389236468765,random,test,21799,M7
+ARX (ridge),ip,21999,23202.895053821918,0.07692195755168431,random,test,21999,M7
+A+B: transformer circuit + NBI,ip,21999,15347.56163122049,0.05088005102725928,random,test,21999,M7
+A+B adaptive (Lyapunov observer),ip,21999,16000.577568516184,0.05304492157865881,random,test,21999,M7
+A+B fully adaptive (coupling + resistance),ip,21999,16006.4329297469,0.05306433320151854,random,test,21999,M7
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,21999,15818.711426449836,0.05244200114016758,random,test,21999,M7
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,21999,16923.250948937097,0.05610375722990724,random,test,21999,M7
+ARX (ridge),ip,22004,17961.823563303602,0.0595468206222697,random,test,22004,M7
+A+B: transformer circuit + NBI,ip,22004,12829.476096509832,0.04253212426367129,random,test,22004,M7
+A+B adaptive (Lyapunov observer),ip,22004,13734.068057544822,0.0455310166116702,random,test,22004,M7
+A+B fully adaptive (coupling + resistance),ip,22004,13978.049548166973,0.04633986110376915,random,test,22004,M7
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,22004,15791.493247814333,0.052351767762962804,random,test,22004,M7
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,22004,16358.319352613535,0.054230902822247955,random,test,22004,M7
+ARX (ridge),ip,22139,39195.79262579508,0.12994141849852503,random,test,22139,M7
+A+B: transformer circuit + NBI,ip,22139,38070.84949076995,0.12621202059883455,random,test,22139,M7
+A+B adaptive (Lyapunov observer),ip,22139,36118.9553084683,0.11974112457107115,random,test,22139,M7
+A+B fully adaptive (coupling + resistance),ip,22139,35262.82693244991,0.11690289811501384,random,test,22139,M7
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,22139,45012.84085551004,0.1492260265599027,random,test,22139,M7
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,22139,41649.31473489778,0.13807530537301785,random,test,22139,M7
+ARX (ridge),ip,22216,19363.884050594468,0.06419491462252754,random,test,22216,M7
+A+B: transformer circuit + NBI,ip,22216,16382.267301574904,0.054310294773518834,random,test,22216,M7
+A+B adaptive (Lyapunov observer),ip,22216,15489.195110313405,0.051349592627193734,random,test,22216,M7
+A+B fully adaptive (coupling + resistance),ip,22216,15569.824252276236,0.05161689338518565,random,test,22216,M7
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,22216,14721.882967027681,0.04880580867360496,random,test,22216,M7
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,22216,14834.343394758285,0.04917863612587208,random,test,22216,M7
+ARX (ridge),ip,23406,16374.397289307737,0.05428420420386613,random,test,23406,M7
+A+B: transformer circuit + NBI,ip,23406,12907.242035694106,0.04278993296637946,random,test,23406,M7
+A+B adaptive (Lyapunov observer),ip,23406,13082.44130868037,0.04337075148098613,random,test,23406,M7
+A+B fully adaptive (coupling + resistance),ip,23406,13015.296791739855,0.043148154789067035,random,test,23406,M7
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,23406,13867.765981766472,0.045974250355902135,random,test,23406,M7
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,23406,13794.14911972588,0.0457301966236485,random,test,23406,M7
+ARX (ridge),ip,23444,31974.881997275497,0.10600274276159374,random,test,23444,M7
+A+B: transformer circuit + NBI,ip,23444,23797.749541246038,0.07889401196665827,random,test,23444,M7
+A+B adaptive (Lyapunov observer),ip,23444,24114.339463802957,0.0799435670556989,random,test,23444,M7
+A+B fully adaptive (coupling + resistance),ip,23444,24097.01919936984,0.07988614712415941,random,test,23444,M7
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,23444,24473.745788230925,0.08113506656329596,random,test,23444,M7
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,23444,24759.503903617566,0.082082408417441,random,test,23444,M7
+ARX (ridge),ip,23472,38646.997245433005,0.12812205867920717,random,test,23472,M7
+A+B: transformer circuit + NBI,ip,23472,24175.749681999772,0.0801471534696536,random,test,23472,M7
+A+B adaptive (Lyapunov observer),ip,23472,24114.328297337815,0.07994353003676848,random,test,23472,M7
+A+B fully adaptive (coupling + resistance),ip,23472,24047.95327360228,0.07972348435943237,random,test,23472,M7
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,23472,17058.141738495244,0.056550945546901155,random,test,23472,M7
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,23472,17040.4611406953,0.056492331042534316,random,test,23472,M7
+ARX (ridge),ip,23492,15165.568218168342,0.05027670866153249,random,test,23492,M7
+A+B: transformer circuit + NBI,ip,23492,11074.219012134725,0.036713117168935695,random,test,23492,M7
+A+B adaptive (Lyapunov observer),ip,23492,10981.274021745037,0.036404987058929465,random,test,23492,M7
+A+B fully adaptive (coupling + resistance),ip,23492,11054.340289552132,0.03664721546782758,random,test,23492,M7
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,23492,9721.34897795735,0.03222809876495872,random,test,23492,M7
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,23492,9380.743109893117,0.03109892630331903,random,test,23492,M7
+ARX (ridge),ip,23496,23143.260741567166,0.07672425859966804,random,test,23496,M7
+A+B: transformer circuit + NBI,ip,23496,17745.409081003196,0.0588293659433399,random,test,23496,M7
+A+B adaptive (Lyapunov observer),ip,23496,17807.532567770457,0.059035316976647996,random,test,23496,M7
+A+B fully adaptive (coupling + resistance),ip,23496,17860.195925451306,0.05920990590422185,random,test,23496,M7
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,23496,20736.050725689416,0.06874390501750428,random,test,23496,M7
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,23496,20354.916795507852,0.06748037441363233,random,test,23496,M7
+ARX (ridge),ip,23534,30576.427277190192,0.10136660255724302,random,test,23534,M7
+A+B: transformer circuit + NBI,ip,23534,16258.848588052406,0.053901138544494846,random,test,23534,M7
+A+B adaptive (Lyapunov observer),ip,23534,16377.357809775522,0.054294018885578284,random,test,23534,M7
+A+B fully adaptive (coupling + resistance),ip,23534,16074.407729366996,0.0532896824365529,random,test,23534,M7
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,23534,18318.560215592912,0.060729469665023884,random,test,23534,M7
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,23534,16891.5170770255,0.05599855348087195,random,test,23534,M7
+ARX (ridge),ip,23698,25534.01585164292,0.08465006107677865,random,test,23698,M7
+A+B: transformer circuit + NBI,ip,23698,18349.13549521777,0.06083083246289798,random,test,23698,M7
+A+B adaptive (Lyapunov observer),ip,23698,18303.33265916663,0.0606789874538032,random,test,23698,M7
+A+B fully adaptive (coupling + resistance),ip,23698,17929.318929634494,0.05943906165316139,random,test,23698,M7
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,23698,20412.47120363849,0.06767117809260723,random,test,23698,M7
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,23698,20903.773565522726,0.06929993775118597,random,test,23698,M7
+ARX (ridge),ip,23820,26954.003861594745,0.08935758818372143,random,test,23820,M7
+A+B: transformer circuit + NBI,ip,23820,18086.292382907795,0.05995945815029769,random,test,23820,M7
+A+B adaptive (Lyapunov observer),ip,23820,18228.88012166032,0.06043216330033481,random,test,23820,M7
+A+B fully adaptive (coupling + resistance),ip,23820,18498.136637269083,0.0613247992501216,random,test,23820,M7
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,23820,20529.90875364649,0.0680605056405591,random,test,23820,M7
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,23820,20528.05084515731,0.06805434632476648,random,test,23820,M7
+ARX (ridge),ip,23936,27006.98572493743,0.08953323301742006,random,test,23936,M7
+A+B: transformer circuit + NBI,ip,23936,23408.619135832178,0.07760397154463843,random,test,23936,M7
+A+B adaptive (Lyapunov observer),ip,23936,22144.62198072156,0.07341358343637289,random,test,23936,M7
+A+B fully adaptive (coupling + resistance),ip,23936,22121.027511873275,0.07333536333810531,random,test,23936,M7
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,23936,21450.80715498413,0.07111345690258015,random,test,23936,M7
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,23936,21023.182897341216,0.06969580212639047,random,test,23936,M7
+ARX (ridge),ip,24046,37253.64091280789,0.12350282058741116,random,test,24046,M7
+A+B: transformer circuit + NBI,ip,24046,23450.681581047684,0.07774341645519299,random,test,24046,M7
+A+B adaptive (Lyapunov observer),ip,24046,24003.54532252739,0.07957626365617028,random,test,24046,M7
+A+B fully adaptive (coupling + resistance),ip,24046,24429.630215558616,0.08098881514938419,random,test,24046,M7
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,24046,23216.113437044234,0.07696577897615614,random,test,24046,M7
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,24046,23633.474214484395,0.07834940838668962,random,test,24046,M7
+ARX (ridge),ip,24213,34910.88380817341,0.11573614051845499,random,test,24213,M7
+A+B: transformer circuit + NBI,ip,24213,30130.368227617848,0.09988783298141386,random,test,24213,M7
+A+B adaptive (Lyapunov observer),ip,24213,27981.59965758484,0.09276426136032657,random,test,24213,M7
+A+B fully adaptive (coupling + resistance),ip,24213,28038.85144342575,0.09295406178954013,random,test,24213,M7
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,24213,26808.60066931906,0.08887554927615557,random,test,24213,M7
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,24213,23302.920323952374,0.07725356011960625,random,test,24213,M7
+ARX (ridge),ip,24679,32135.74859939839,0.10653604577879386,random,test,24679,M7
+A+B: transformer circuit + NBI,ip,24679,24989.36567479421,0.08284444338610292,random,test,24679,M7
+A+B adaptive (Lyapunov observer),ip,24679,25060.076957057176,0.0830788645753571,random,test,24679,M7
+A+B fully adaptive (coupling + resistance),ip,24679,25417.35802596977,0.084263318461528,random,test,24679,M7
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,24679,27054.968300472752,0.08969230427253658,random,test,24679,M7
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,24679,27198.51011374558,0.09016817235890477,random,test,24679,M7
+ARX (ridge),ip,24692,22520.327899630345,0.0746591191628062,random,test,24692,M7
+A+B: transformer circuit + NBI,ip,24692,24050.97524258377,0.07973350275451528,random,test,24692,M7
+A+B adaptive (Lyapunov observer),ip,24692,23016.010974448214,0.07630240170801376,random,test,24692,M7
+A+B fully adaptive (coupling + resistance),ip,24692,23153.172383836783,0.07675711755645609,random,test,24692,M7
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,24692,32026.076177351726,0.10617246108931028,random,test,24692,M7
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,24692,29945.36447062161,0.09927451075978778,random,test,24692,M7
+ARX (ridge),ip,25859,15582.784713791556,0.051659859750728364,random,test,25859,M8
+A+B: transformer circuit + NBI,ip,25859,12348.151349593281,0.04093644227377272,random,test,25859,M8
+A+B adaptive (Lyapunov observer),ip,25859,12575.02170269086,0.04168856012933459,random,test,25859,M8
+A+B fully adaptive (coupling + resistance),ip,25859,12601.977272162809,0.041777922907810856,random,test,25859,M8
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,25859,12572.043727330882,0.04167868758137457,random,test,25859,M8
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,25859,11821.108221527698,0.03918919525865123,random,test,25859,M8
+ARX (ridge),ip,25956,14961.847820658573,0.049601337259243726,random,test,25956,M8
+A+B: transformer circuit + NBI,ip,25956,10061.519194308754,0.0333558269592997,random,test,25956,M8
+A+B adaptive (Lyapunov observer),ip,25956,10353.490088598845,0.03432376534305799,random,test,25956,M8
+A+B fully adaptive (coupling + resistance),ip,25956,10506.844087052925,0.03483216266727564,random,test,25956,M8
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,25956,13329.077456067222,0.04418839665914149,random,test,25956,M8
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,25956,12430.452914109987,0.041209287426823935,random,test,25956,M8
+ARX (ridge),ip,26068,32992.29707324477,0.10937566493809865,random,test,26068,M8
+A+B: transformer circuit + NBI,ip,26068,35538.619499720815,0.11781720230436059,random,test,26068,M8
+A+B adaptive (Lyapunov observer),ip,26068,25410.793672718748,0.08424155639688226,random,test,26068,M8
+A+B fully adaptive (coupling + resistance),ip,26068,26098.431111851998,0.08652120373318499,random,test,26068,M8
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,26068,38907.38327432516,0.12898528729852532,random,test,26068,M8
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,26068,26876.78579342029,0.08910159577637052,random,test,26068,M8
+ARX (ridge),ip,26109,14066.565326400147,0.046633307543108404,random,test,26109,M8
+A+B: transformer circuit + NBI,ip,26109,10891.85491277745,0.03610854590844547,random,test,26109,M8
+A+B adaptive (Lyapunov observer),ip,26109,11214.605901509958,0.03717852608968828,random,test,26109,M8
+A+B fully adaptive (coupling + resistance),ip,26109,11281.931560034398,0.03740172329999946,random,test,26109,M8
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,26109,14883.41925887819,0.049341331838104845,random,test,26109,M8
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,26109,13955.377268060163,0.046264698234483634,random,test,26109,M8
+ARX (ridge),ip,26127,31560.10391928129,0.1046276754850823,random,test,26127,M8
+A+B: transformer circuit + NBI,ip,26127,29054.17644144138,0.09632005496484684,random,test,26127,M8
+A+B adaptive (Lyapunov observer),ip,26127,27965.235132453778,0.09271000988418253,random,test,26127,M8
+A+B fully adaptive (coupling + resistance),ip,26127,27360.471561004404,0.09070510499348136,random,test,26127,M8
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,26127,26057.404563913904,0.08638519301677801,random,test,26127,M8
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,26127,26086.851850113093,0.08648281630446569,random,test,26127,M8
+ARX (ridge),ip,26405,31802.223121388655,0.10543034614078062,random,test,26405,M8
+A+B: transformer circuit + NBI,ip,26405,14526.105474555674,0.048156769494201945,random,test,26405,M8
+A+B adaptive (Lyapunov observer),ip,26405,12347.512943622578,0.040934325838006186,random,test,26405,M8
+A+B fully adaptive (coupling + resistance),ip,26405,12661.057554394161,0.041973785146182406,random,test,26405,M8
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,26405,17470.569107230756,0.0579182197804585,random,test,26405,M8
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,26405,12664.599795606635,0.04198552834148418,random,test,26405,M8
+ARX (ridge),ip,26411,20043.536801322654,0.06644809121622969,random,test,26411,M8
+A+B: transformer circuit + NBI,ip,26411,24739.527368780462,0.08201618245032763,random,test,26411,M8
+A+B adaptive (Lyapunov observer),ip,26411,23507.293242763208,0.07793109475263435,random,test,26411,M8
+A+B fully adaptive (coupling + resistance),ip,26411,22549.937670294003,0.0747572811170288,random,test,26411,M8
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,26411,26358.41707429886,0.08738310605705371,random,test,26411,M8
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,26411,25774.403024239975,0.08544698972915535,random,test,26411,M8
+ARX (ridge),ip,26478,20814.923263421406,0.06900538230235777,random,test,26478,M8
+A+B: transformer circuit + NBI,ip,26478,14998.041197350252,0.04972132510468592,random,test,26478,M8
+A+B adaptive (Lyapunov observer),ip,26478,14599.569869426257,0.04840031776913432,random,test,26478,M8
+A+B fully adaptive (coupling + resistance),ip,26478,14445.073427915884,0.047888133031489276,random,test,26478,M8
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,26478,21851.063302272858,0.07244038124974143,random,test,26478,M8
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,26478,20263.944471237202,0.06717878406252775,random,test,26478,M8
+ARX (ridge),ip,26550,16365.839524829717,0.05425583360638729,random,test,26550,M8
+A+B: transformer circuit + NBI,ip,26550,21172.50528380263,0.07019083389920405,random,test,26550,M8
+A+B adaptive (Lyapunov observer),ip,26550,17682.444654296913,0.05862062703609871,random,test,26550,M8
+A+B fully adaptive (coupling + resistance),ip,26550,17176.311522056072,0.056942700586687045,random,test,26550,M8
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,26550,24586.194856266127,0.08150785635603802,random,test,26550,M8
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,26550,21251.96129819713,0.07045424551884473,random,test,26550,M8
+ARX (ridge),ip,26623,26055.794258741447,0.08637985455251165,random,test,26623,M8
+A+B: transformer circuit + NBI,ip,26623,16851.534763312273,0.05586600459716012,random,test,26623,M8
+A+B adaptive (Lyapunov observer),ip,26623,16789.951889557065,0.05566184579758272,random,test,26623,M8
+A+B fully adaptive (coupling + resistance),ip,26623,16893.16966572171,0.05600403212296577,random,test,26623,M8
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,26623,18852.35297274904,0.06249909296901744,random,test,26623,M8
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,26623,19035.176051293343,0.0631051858317672,random,test,26623,M8
+ARX (ridge),ip,26646,23967.25484864742,0.07945595391530172,random,test,26646,M8
+A+B: transformer circuit + NBI,ip,26646,14453.317364024915,0.047915463228948116,random,test,26646,M8
+A+B adaptive (Lyapunov observer),ip,26646,14399.70844279157,0.047737739580500906,random,test,26646,M8
+A+B fully adaptive (coupling + resistance),ip,26646,14526.197260604158,0.048157073782201736,random,test,26646,M8
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,26646,16001.907798410473,0.053049331540744364,random,test,26646,M8
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,26646,16143.937078647692,0.05352018529585386,random,test,26646,M8
+ARX (ridge),ip,26808,33913.880543065214,0.11243088733088301,random,test,26808,M8
+A+B: transformer circuit + NBI,ip,26808,14959.5168676675,0.049593609712029536,random,test,26808,M8
+A+B adaptive (Lyapunov observer),ip,26808,14511.328025824894,0.0481077794745792,random,test,26808,M8
+A+B fully adaptive (coupling + resistance),ip,26808,14946.319604737435,0.04954985830529559,random,test,26808,M8
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,26808,14037.578523482065,0.046537210844034796,random,test,26808,M8
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,26808,12311.363541211354,0.04081448377556765,random,test,26808,M8
+ARX (ridge),ip,26950,20960.33425384366,0.06948744706224498,random,test,26950,M8
+A+B: transformer circuit + NBI,ip,26950,16203.700262336579,0.05371831148089269,random,test,26950,M8
+A+B adaptive (Lyapunov observer),ip,26950,16506.26364876884,0.05472136596671655,random,test,26950,M8
+A+B fully adaptive (coupling + resistance),ip,26950,17261.882749439006,0.057226385286597424,random,test,26950,M8
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,26950,20702.435637366387,0.06863246468253391,random,test,26950,M8
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,26950,21442.46157538715,0.07108578973785722,random,test,26950,M8
+ARX (ridge),ip,27276,23193.60150075887,0.07689114767677163,random,test,27276,M8
+A+B: transformer circuit + NBI,ip,27276,15865.551215392545,0.05259728384296925,random,test,27276,M8
+A+B adaptive (Lyapunov observer),ip,27276,14770.187881583974,0.048965948543152185,random,test,27276,M8
+A+B fully adaptive (coupling + resistance),ip,27276,14858.235348148633,0.049257842441301956,random,test,27276,M8
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,27276,17412.09487199726,0.057724366701777385,random,test,27276,M8
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,27276,17244.51395853933,0.05716880448070187,random,test,27276,M8
+ARX (ridge),ip,27335,31059.841042417047,0.10296921003542298,random,test,27335,M8
+A+B: transformer circuit + NBI,ip,27335,13516.899755539222,0.04481106287875468,random,test,27335,M8
+A+B adaptive (Lyapunov observer),ip,27335,11753.178089808775,0.03896399410610356,random,test,27335,M8
+A+B fully adaptive (coupling + resistance),ip,27335,12092.282766588367,0.04008818983652043,random,test,27335,M8
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,27335,16222.317398611773,0.05378003078630576,random,test,27335,M8
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,27335,12256.219015538576,0.04063166930982233,random,test,27335,M8
+ARX (ridge),ip,27408,20701.587630523325,0.06862965338048586,random,test,27408,M8
+A+B: transformer circuit + NBI,ip,27408,13125.778789286442,0.04351442337347387,random,test,27408,M8
+A+B adaptive (Lyapunov observer),ip,27408,14909.490671520041,0.04942776347053248,random,test,27408,M8
+A+B fully adaptive (coupling + resistance),ip,27408,15032.652986049807,0.049836069688711286,random,test,27408,M8
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,27408,15833.107155509993,0.05248972568734682,random,test,27408,M8
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,27408,16554.92278736024,0.05488268015550837,random,test,27408,M8
+ARX (ridge),ip,27530,26704.610865883373,0.08853080353528431,random,test,27530,M8
+A+B: transformer circuit + NBI,ip,27530,18846.800926703774,0.06248068689299856,random,test,27530,M8
+A+B adaptive (Lyapunov observer),ip,27530,20466.47618536555,0.06785021475602152,random,test,27530,M8
+A+B fully adaptive (coupling + resistance),ip,27530,20583.146374431042,0.06823699835824121,random,test,27530,M8
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,27530,20764.224496539588,0.06883730636248217,random,test,27530,M8
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,27530,22543.28820232999,0.07473523688111415,random,test,27530,M8
+ARX (ridge),ip,28153,23836.18277847997,0.0790214253707281,random,test,28153,M8
+A+B: transformer circuit + NBI,ip,28153,13909.166784298553,0.046111501796620685,random,test,28153,M8
+A+B adaptive (Lyapunov observer),ip,28153,13926.212060786522,0.04616801009144436,random,test,28153,M8
+A+B fully adaptive (coupling + resistance),ip,28153,14117.7506035804,0.04680299635605169,random,test,28153,M8
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,28153,16381.089042558637,0.05430638862345334,random,test,28153,M8
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,28153,16238.074770477957,0.053832269435276296,random,test,28153,M8
+ARX (ridge),ip,28816,17144.923394416764,0.056838643044889045,random,test,28816,M9
+A+B: transformer circuit + NBI,ip,28816,9863.09259880295,0.03269800550550191,random,test,28816,M9
+A+B adaptive (Lyapunov observer),ip,28816,10007.994150655462,0.03317838138079322,random,test,28816,M9
+A+B fully adaptive (coupling + resistance),ip,28816,10303.686480269902,0.034158657022009556,random,test,28816,M9
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,28816,13112.167692786505,0.04346930003068534,random,test,28816,M9
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,28816,12179.373326428155,0.040376911409048734,random,test,28816,M9
+ARX (ridge),ip,29266,14974.911566233714,0.0496446460308546,random,test,29266,M9
+A+B: transformer circuit + NBI,ip,29266,15635.979059627829,0.05183620900382441,random,test,29266,M9
+A+B adaptive (Lyapunov observer),ip,29266,15496.290802626914,0.05137311618068451,random,test,29266,M9
+A+B fully adaptive (coupling + resistance),ip,29266,15220.74188824739,0.05045961974646161,random,test,29266,M9
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,29266,16353.620654813061,0.05421532575602765,random,test,29266,M9
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,29266,16013.745743578735,0.05308857655364555,random,test,29266,M9
+ARX (ridge),ip,29517,15090.541950505994,0.0500279824847775,random,test,29517,M9
+A+B: transformer circuit + NBI,ip,29517,14481.944857674665,0.04801036875027333,random,test,29517,M9
+A+B adaptive (Lyapunov observer),ip,29517,13960.996878965905,0.04628332830071226,random,test,29517,M9
+A+B fully adaptive (coupling + resistance),ip,29517,13065.883628383235,0.04331585965916751,random,test,29517,M9
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,29517,19939.738705283824,0.06610398102140598,random,test,29517,M9
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,29517,18869.37691804437,0.06255553054692882,random,test,29517,M9
+ARX (ridge),ip,29552,32060.018198113696,0.10628498526675513,random,test,29552,M9
+A+B: transformer circuit + NBI,ip,29552,14871.762777532667,0.049302688411877967,random,test,29552,M9
+A+B adaptive (Lyapunov observer),ip,29552,12032.610874170792,0.03989036629920209,random,test,29552,M9
+A+B fully adaptive (coupling + resistance),ip,29552,12306.177140717313,0.04079728988326571,random,test,29552,M9
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,29552,16715.612061194763,0.05541539529610778,random,test,29552,M9
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,29552,12101.69558364112,0.04011939509397189,random,test,29552,M9
+ARX (ridge),ip,30013,31412.345683716998,0.10413782916643871,random,test,30013,M9
+A+B: transformer circuit + NBI,ip,30013,14535.097452936407,0.048186579592368745,random,test,30013,M9
+A+B adaptive (Lyapunov observer),ip,30013,12202.157029469587,0.040452443666301886,random,test,30013,M9
+A+B fully adaptive (coupling + resistance),ip,30013,12421.703111656241,0.04118028018736647,random,test,30013,M9
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,30013,16277.473602038559,0.053962883966000186,random,test,30013,M9
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,30013,12074.40366859978,0.04002891726672471,random,test,30013,M9
+ARX (ridge),ip,30052,24374.98945576561,0.08080767076220148,random,test,30052,M9
+A+B: transformer circuit + NBI,ip,30052,20142.787841618883,0.06677712706675255,random,test,30052,M9
+A+B adaptive (Lyapunov observer),ip,30052,20446.094478753046,0.06778264556833001,random,test,30052,M9
+A+B fully adaptive (coupling + resistance),ip,30052,20288.041044812388,0.067258668732324,random,test,30052,M9
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,30052,21771.017856296075,0.07217501555363544,random,test,30052,M9
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,30052,22121.02065740616,0.07333534061425867,random,test,30052,M9
+ARX (ridge),ip,30095,15657.093345830299,0.05190620683052806,random,test,30095,M9
+A+B: transformer circuit + NBI,ip,30095,9422.591948149537,0.031237663066661727,random,test,30095,M9
+A+B adaptive (Lyapunov observer),ip,30095,10309.260810531485,0.03417713697439334,random,test,30095,M9
+A+B fully adaptive (coupling + resistance),ip,30095,10494.86813452289,0.03479246013403487,random,test,30095,M9
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,30095,11124.335848711586,0.03687926390049,random,test,30095,M9
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,30095,11348.049812271918,0.037620917731565374,random,test,30095,M9
+ARX (ridge),ip,12753,43004.777010128455,0.1420519921253957,temporal,val,12753,M5
+A+B: transformer circuit + NBI,ip,12753,20916.671663849753,0.06909127508748353,temporal,val,12753,M5
+A+B adaptive (Lyapunov observer),ip,12753,21402.745344026378,0.07069685798755414,temporal,val,12753,M5
+A+B fully adaptive (coupling + resistance),ip,12753,21061.60392648101,0.06957001066202592,temporal,val,12753,M5
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,12753,18390.53957289367,0.060747037055329835,temporal,val,12753,M5
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,12753,19453.783498577603,0.06425911009138015,temporal,val,12753,M5
+ARX (ridge),ip,12778,26373.732414540736,0.087116862119417,temporal,val,12778,M5
+A+B: transformer circuit + NBI,ip,12778,23540.374075853997,0.07775780425659491,temporal,val,12778,M5
+A+B adaptive (Lyapunov observer),ip,12778,23696.08600864523,0.0782721468898675,temporal,val,12778,M5
+A+B fully adaptive (coupling + resistance),ip,12778,23843.264197223438,0.07875830113454636,temporal,val,12778,M5
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,12778,21436.975448606292,0.0708099257647709,temporal,val,12778,M5
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,12778,21255.747632729603,0.07021129988960928,temporal,val,12778,M5
+ARX (ridge),ip,13263,370760.2548232344,1.2246833133480879,temporal,val,13263,M5
+A+B: transformer circuit + NBI,ip,13263,179903.85582711836,0.5942526130356002,temporal,val,13263,M5
+A+B adaptive (Lyapunov observer),ip,13263,178904.9597322595,0.5909530916785296,temporal,val,13263,M5
+A+B fully adaptive (coupling + resistance),ip,13263,170314.00052373123,0.5625757123573432,temporal,val,13263,M5
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,13263,46236.42063188537,0.15272665308693914,temporal,val,13263,M5
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,13263,46667.363466297014,0.1541501295557491,temporal,val,13263,M5
+ARX (ridge),ip,13437,33656.40100447786,0.11117273807352242,temporal,val,13437,M5
+A+B: transformer circuit + NBI,ip,13437,21493.632126952067,0.07099707227699045,temporal,val,13437,M5
+A+B adaptive (Lyapunov observer),ip,13437,20369.005473104004,0.0672822417934186,temporal,val,13437,M5
+A+B fully adaptive (coupling + resistance),ip,13437,20427.374059758862,0.06747504302594012,temporal,val,13437,M5
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,13437,22136.71257391611,0.07312127486421971,temporal,val,13437,M5
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,13437,20263.297961259897,0.06693307215032203,temporal,val,13437,M5
+ARX (ridge),ip,13439,24985.325856032894,0.0825307223640695,temporal,val,13439,M5
+A+B: transformer circuit + NBI,ip,13439,20908.757634414156,0.06906513372075115,temporal,val,13439,M5
+A+B adaptive (Lyapunov observer),ip,13439,20709.99349177319,0.06840858241672752,temporal,val,13439,M5
+A+B fully adaptive (coupling + resistance),ip,13439,20801.579748185723,0.06871110718442121,temporal,val,13439,M5
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,13439,19529.748386551015,0.06451003485877667,temporal,val,13439,M5
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,13439,19365.403133822227,0.06396717492158928,temporal,val,13439,M5
+ARX (ridge),ip,13909,24367.96832735077,0.08049148689071144,temporal,val,13909,M5
+A+B: transformer circuit + NBI,ip,13909,18908.91395907479,0.0624593146054835,temporal,val,13909,M5
+A+B adaptive (Lyapunov observer),ip,13909,19275.72504147548,0.0636709531398821,temporal,val,13909,M5
+A+B fully adaptive (coupling + resistance),ip,13909,19407.360751947548,0.06410576797226676,temporal,val,13909,M5
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,13909,20891.51813413914,0.06900818875957311,temporal,val,13909,M5
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,13909,21547.898494595567,0.07117632319200747,temporal,val,13909,M5
+ARX (ridge),ip,14024,26530.64743081114,0.08763517873922762,temporal,val,14024,M5
+A+B: transformer circuit + NBI,ip,14024,24991.49332760575,0.082551094557212,temporal,val,14024,M5
+A+B adaptive (Lyapunov observer),ip,14024,23929.860142136662,0.07904434206627838,temporal,val,14024,M5
+A+B fully adaptive (coupling + resistance),ip,14024,23937.793561601724,0.07907054748153057,temporal,val,14024,M5
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,14024,26798.874867240724,0.088521178954472,temporal,val,14024,M5
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,14024,25132.338202049905,0.08301632880295014,temporal,val,14024,M5
+ARX (ridge),ip,14202,23865.63191340354,0.07883218545307057,temporal,val,14202,M5
+A+B: transformer circuit + NBI,ip,14202,28098.455472693382,0.09281391168713096,temporal,val,14202,M5
+A+B adaptive (Lyapunov observer),ip,14202,26969.984040680036,0.08908638125635254,temporal,val,14202,M5
+A+B fully adaptive (coupling + resistance),ip,14202,25742.384160894635,0.08503141293468582,temporal,val,14202,M5
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,14202,18963.778436956934,0.06264054117894631,temporal,val,14202,M5
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,14202,17957.292505695317,0.059315949319111216,temporal,val,14202,M5
+ARX (ridge),ip,14351,28420.727326824708,0.09387842967950463,temporal,val,14351,M5
+A+B: transformer circuit + NBI,ip,14351,18975.017547820207,0.06267766584738653,temporal,val,14351,M5
+A+B adaptive (Lyapunov observer),ip,14351,19478.3731446482,0.06434033381704124,temporal,val,14351,M5
+A+B fully adaptive (coupling + resistance),ip,14351,19530.17822460595,0.06451145468597355,temporal,val,14351,M5
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,14351,22396.67523280976,0.0739799751329215,temporal,val,14351,M5
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,14351,22362.754976634416,0.07386793083695929,temporal,val,14351,M5
+ARX (ridge),ip,14590,29009.776227071794,0.09582415700462633,temporal,val,14590,M5
+A+B: transformer circuit + NBI,ip,14590,18713.391491401806,0.06181347109764065,temporal,val,14590,M5
+A+B adaptive (Lyapunov observer),ip,14590,18563.859493061824,0.061319541824488434,temporal,val,14590,M5
+A+B fully adaptive (coupling + resistance),ip,14590,18214.42882164562,0.06016531370297775,temporal,val,14590,M5
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,14590,11082.192654726705,0.03660634127577479,temporal,val,14590,M5
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,14590,10669.515091015595,0.035243198059922015,temporal,val,14590,M5
+ARX (ridge),ip,14611,23233.69873004051,0.07674480414736773,temporal,val,14611,M5
+A+B: transformer circuit + NBI,ip,14611,18395.868306634035,0.060764638756720966,temporal,val,14611,M5
+A+B adaptive (Lyapunov observer),ip,14611,18700.575656522815,0.061771138245295384,temporal,val,14611,M5
+A+B fully adaptive (coupling + resistance),ip,14611,19096.911358687612,0.06308030155126176,temporal,val,14611,M5
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,14611,15990.844574814082,0.05282044194962172,temporal,val,14611,M5
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,14611,16124.543227366297,0.05326207102573692,temporal,val,14611,M5
+ARX (ridge),ip,14640,27619.468364387532,0.09123173692265761,temporal,val,14640,M5
+A+B: transformer circuit + NBI,ip,14640,25865.966104615964,0.08543962482454653,temporal,val,14640,M5
+A+B adaptive (Lyapunov observer),ip,14640,26110.950722129837,0.08624885011014044,temporal,val,14640,M5
+A+B fully adaptive (coupling + resistance),ip,14640,26490.83460226908,0.08750367028831263,temporal,val,14640,M5
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,14640,18648.08145045986,0.061597741077242925,temporal,val,14640,M5
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,14640,18908.42074224976,0.06245768542757778,temporal,val,14640,M5
+ARX (ridge),ip,14911,21449.74061231415,0.07085209124173829,temporal,val,14911,M6
+A+B: transformer circuit + NBI,ip,14911,19236.695235061263,0.06354203114240023,temporal,val,14911,M6
+A+B adaptive (Lyapunov observer),ip,14911,19315.277465713192,0.06380160143169936,temporal,val,14911,M6
+A+B fully adaptive (coupling + resistance),ip,14911,19597.631285667536,0.06473426346129862,temporal,val,14911,M6
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,14911,17623.052273953203,0.0582118977679024,temporal,val,14911,M6
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,14911,17779.447114390834,0.05872849615968261,temporal,val,14911,M6
+ARX (ridge),ip,14912,34591.43105869837,0.11426129918541605,temporal,val,14912,M6
+A+B: transformer circuit + NBI,ip,14912,20444.25398884673,0.06753080026317222,temporal,val,14912,M6
+A+B adaptive (Lyapunov observer),ip,14912,20090.586602339656,0.0663625775610459,temporal,val,14912,M6
+A+B fully adaptive (coupling + resistance),ip,14912,20338.24556931844,0.06718063667152026,temporal,val,14912,M6
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,14912,22640.26939560381,0.07478460751333967,temporal,val,14912,M6
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,14912,21753.26049754175,0.0718546683353504,temporal,val,14912,M6
+ARX (ridge),ip,15355,49999.699669352296,0.16515739500358748,temporal,val,15355,M6
+A+B: transformer circuit + NBI,ip,15355,32077.62340719466,0.10595777084408638,temporal,val,15355,M6
+A+B adaptive (Lyapunov observer),ip,15355,32561.384931854634,0.10755571630664239,temporal,val,15355,M6
+A+B fully adaptive (coupling + resistance),ip,15355,33071.45020912221,0.10924054747627703,temporal,val,15355,M6
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,15355,18035.559464783117,0.05957447821355009,temporal,val,15355,M6
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,15355,17998.803875132264,0.05945306833551683,temporal,val,15355,M6
+ARX (ridge),ip,15529,24223.06561434423,0.08001284892353618,temporal,val,15529,M6
+A+B: transformer circuit + NBI,ip,15529,16581.486367485715,0.05477143086561493,temporal,val,15529,M6
+A+B adaptive (Lyapunov observer),ip,15529,16742.232963714694,0.05530240383674149,temporal,val,15529,M6
+A+B fully adaptive (coupling + resistance),ip,15529,16969.224242992055,0.05605219410792106,temporal,val,15529,M6
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,15529,17718.870560209696,0.05852840164005527,temporal,val,15529,M6
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,15529,18529.05975017922,0.06120459243640625,temporal,val,15529,M6
+ARX (ridge),ip,15572,22736.101292223047,0.0751011563428037,temporal,val,15572,M6
+A+B: transformer circuit + NBI,ip,15572,16368.065488771714,0.054066465903807634,temporal,val,15572,M6
+A+B adaptive (Lyapunov observer),ip,15572,16716.782653195238,0.05521833719203718,temporal,val,15572,M6
+A+B fully adaptive (coupling + resistance),ip,15572,16710.634081377728,0.05519802742795683,temporal,val,15572,M6
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,15572,18793.96811612467,0.06207962920509758,temporal,val,15572,M6
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,15572,19474.824056854497,0.06432861058473137,temporal,val,15572,M6
+ARX (ridge),ip,15843,42275.57818491764,0.1396433260892412,temporal,val,15843,M6
+A+B: transformer circuit + NBI,ip,15843,19472.297621195088,0.0643202653439617,temporal,val,15843,M6
+A+B adaptive (Lyapunov observer),ip,15843,19703.230697847353,0.0650830760330713,temporal,val,15843,M6
+A+B fully adaptive (coupling + resistance),ip,15843,19709.48287307346,0.06510372801658877,temporal,val,15843,M6
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,15843,21686.815545827892,0.07163518951430208,temporal,val,15843,M6
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,15843,21698.461382835627,0.07167365766742206,temporal,val,15843,M6
+ARX (ridge),ip,15859,25416.585743299092,0.08395524611164082,temporal,val,15859,M6
+A+B: transformer circuit + NBI,ip,15859,23222.04271471973,0.07670630237357244,temporal,val,15859,M6
+A+B adaptive (Lyapunov observer),ip,15859,23934.490712204697,0.07905963761594918,temporal,val,15859,M6
+A+B fully adaptive (coupling + resistance),ip,15859,23902.62418682352,0.0789543771372948,temporal,val,15859,M6
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,15859,21919.470794479963,0.07240368882640576,temporal,val,15859,M6
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,15859,22502.227594414784,0.07432863228875333,temporal,val,15859,M6
+ARX (ridge),ip,16212,29568.784174126748,0.09767065402225722,temporal,val,16212,M6
+A+B: transformer circuit + NBI,ip,16212,19675.27197407331,0.06499072367862353,temporal,val,16212,M6
+A+B adaptive (Lyapunov observer),ip,16212,20327.555613135977,0.06714532595310647,temporal,val,16212,M6
+A+B fully adaptive (coupling + resistance),ip,16212,20318.00771600681,0.06711378764731578,temporal,val,16212,M6
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,16212,22858.18567383653,0.07550442153381975,temporal,val,16212,M6
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,16212,20112.286087018216,0.06643425459883075,temporal,val,16212,M6
+ARX (ridge),ip,16394,18307.69241815755,0.06047337900637831,temporal,val,16394,M6
+A+B: transformer circuit + NBI,ip,16394,14092.094983845542,0.0465485535526458,temporal,val,16394,M6
+A+B adaptive (Lyapunov observer),ip,16394,14559.807147803444,0.04809348528466831,temporal,val,16394,M6
+A+B fully adaptive (coupling + resistance),ip,16394,14900.537815806749,0.04921897583555959,temporal,val,16394,M6
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,16394,14609.363962008352,0.048257179754692826,temporal,val,16394,M6
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,16394,14446.352408777726,0.04771872525066385,temporal,val,16394,M6
+ARX (ridge),ip,17068,23569.41518871685,0.07785373192376395,temporal,val,17068,M6
+A+B: transformer circuit + NBI,ip,17068,19783.061486736722,0.06534677051966302,temporal,val,17068,M6
+A+B adaptive (Lyapunov observer),ip,17068,18889.1246635391,0.06239394724285443,temporal,val,17068,M6
+A+B fully adaptive (coupling + resistance),ip,17068,18873.372072459308,0.06234191379216373,temporal,val,17068,M6
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,17068,16714.798493374925,0.05521178317932589,temporal,val,17068,M6
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,17068,15325.656319699148,0.050623213563685945,temporal,val,17068,M6
+ARX (ridge),ip,17607,51812.058781370935,0.17114392115737329,temporal,val,17607,M6
+A+B: transformer circuit + NBI,ip,17607,31604.474877477074,0.10439488188405863,temporal,val,17607,M6
+A+B adaptive (Lyapunov observer),ip,17607,33265.251949656755,0.10988070713374525,temporal,val,17607,M6
+A+B fully adaptive (coupling + resistance),ip,17607,33296.18865515833,0.10998289626136845,temporal,val,17607,M6
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,17607,31776.818358901466,0.10496416131225784,temporal,val,17607,M6
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,17607,32950.38094634847,0.10884063539306563,temporal,val,17607,M6
+ARX (ridge),ip,17909,24174.87297253977,0.07985366054377789,temporal,val,17909,M6
+A+B: transformer circuit + NBI,ip,17909,20910.21119218834,0.06906993506590041,temporal,val,17909,M6
+A+B adaptive (Lyapunov observer),ip,17909,20336.865876697088,0.06717607931536101,temporal,val,17909,M6
+A+B fully adaptive (coupling + resistance),ip,17909,20487.5764681065,0.06767390167911985,temporal,val,17909,M6
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,17909,12612.714060223743,0.04166191020920304,temporal,val,17909,M6
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,17909,12668.167430516227,0.04184508199307857,temporal,val,17909,M6
+ARX (ridge),ip,18349,59052.09872816614,0.19505898755261303,temporal,val,18349,M6
+A+B: transformer circuit + NBI,ip,18349,43375.88841173112,0.14327783533545793,temporal,val,18349,M6
+A+B adaptive (Lyapunov observer),ip,18349,41403.60329011177,0.1367630467458247,temporal,val,18349,M6
+A+B fully adaptive (coupling + resistance),ip,18349,41111.52230335244,0.13579825425262462,temporal,val,18349,M6
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,18349,50567.26181423635,0.1670321479715369,temporal,val,18349,M6
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,18349,48860.34756540939,0.1613939238882918,temporal,val,18349,M6
+ARX (ridge),ip,18431,26912.7849459906,0.08889744305196445,temporal,val,18431,M6
+A+B: transformer circuit + NBI,ip,18431,17285.75997179305,0.05709776471614571,temporal,val,18431,M6
+A+B adaptive (Lyapunov observer),ip,18431,17683.06451449749,0.058410128264928744,temporal,val,18431,M6
+A+B fully adaptive (coupling + resistance),ip,18431,18008.480977012394,0.059485033426272885,temporal,val,18431,M6
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,18431,17053.994474720177,0.05633220440275587,temporal,val,18431,M6
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,18431,17741.885698636303,0.05860442450285889,temporal,val,18431,M6
+ARX (ridge),ip,19420,48536.191642389844,0.16032318250034486,temporal,val,19420,M7
+A+B: transformer circuit + NBI,ip,19420,35285.01905888346,0.11655233669311796,temporal,val,19420,M7
+A+B adaptive (Lyapunov observer),ip,19420,34552.02690830526,0.1141311406669791,temporal,val,19420,M7
+A+B fully adaptive (coupling + resistance),ip,19420,34457.36669629446,0.1138184621083162,temporal,val,19420,M7
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,19420,45423.30474606881,0.15004079492327874,temporal,val,19420,M7
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,19420,43323.84852814588,0.14310593887075784,temporal,val,19420,M7
+ARX (ridge),ip,19615,16818.22451069726,0.05555341666331705,temporal,val,19615,M7
+A+B: transformer circuit + NBI,ip,19615,20062.121849509233,0.06626855370774314,temporal,val,19615,M7
+A+B adaptive (Lyapunov observer),ip,19615,20316.226812115994,0.06710790502303395,temporal,val,19615,M7
+A+B fully adaptive (coupling + resistance),ip,19615,19884.10275963782,0.0656805267928116,temporal,val,19615,M7
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,19615,15472.83116000128,0.05110935674844728,temporal,val,19615,M7
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,19615,15591.02158260681,0.05149975953968379,temporal,val,19615,M7
+ARX (ridge),ip,19910,26667.431268747678,0.08808699870017908,temporal,val,19910,M7
+A+B: transformer circuit + NBI,ip,19910,19753.275588470922,0.06524838270137705,temporal,val,19910,M7
+A+B adaptive (Lyapunov observer),ip,19910,19683.457193604412,0.06501776083173104,temporal,val,19910,M7
+A+B fully adaptive (coupling + resistance),ip,19910,20195.713607434445,0.06670982969297475,temporal,val,19910,M7
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,19910,22019.444248122207,0.07273391791342537,temporal,val,19910,M7
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,19910,21375.906938755852,0.07060820623304676,temporal,val,19910,M7
+ARX (ridge),ip,20009,13432.230865175809,0.04436891168246408,temporal,val,20009,M7
+A+B: transformer circuit + NBI,ip,20009,13467.277286067389,0.04448467588938792,temporal,val,20009,M7
+A+B adaptive (Lyapunov observer),ip,20009,13661.465184893277,0.045126111092466996,temporal,val,20009,M7
+A+B fully adaptive (coupling + resistance),ip,20009,13955.260955302729,0.04609656780370279,temporal,val,20009,M7
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,20009,13282.99924494603,0.04387597460859557,temporal,val,20009,M7
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,20009,12580.21897375021,0.0415545734878252,temporal,val,20009,M7
+ARX (ridge),ip,20808,24355.881462451754,0.08045156194848814,temporal,val,20808,M7
+A+B: transformer circuit + NBI,ip,20808,14110.373953666607,0.04660893205609602,temporal,val,20808,M7
+A+B adaptive (Lyapunov observer),ip,20808,14233.685113488049,0.047016249501313875,temporal,val,20808,M7
+A+B fully adaptive (coupling + resistance),ip,20808,14496.71849778567,0.047885092891111286,temporal,val,20808,M7
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,20808,13601.961655543708,0.0449295609538485,temporal,val,20808,M7
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,20808,13711.346129648608,0.04529087622006951,temporal,val,20808,M7
+ARX (ridge),ip,21009,19639.655686959464,0.06487307710797767,temporal,val,21009,M7
+A+B: transformer circuit + NBI,ip,21009,16133.037249589443,0.05329012820593509,temporal,val,21009,M7
+A+B adaptive (Lyapunov observer),ip,21009,15958.472333371325,0.05271351100598667,temporal,val,21009,M7
+A+B fully adaptive (coupling + resistance),ip,21009,15849.435461989799,0.05235334392986816,temporal,val,21009,M7
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,21009,12143.658872124799,0.040112542243162554,temporal,val,21009,M7
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,21009,11636.446000351532,0.03843713304734075,temporal,val,21009,M7
+ARX (ridge),ip,21426,30829.666445973482,0.10183555966772166,temporal,val,21426,M7
+A+B: transformer circuit + NBI,ip,21426,14316.76621794284,0.04729068032542911,temporal,val,21426,M7
+A+B adaptive (Lyapunov observer),ip,21426,15257.589493027654,0.05039837741759774,temporal,val,21426,M7
+A+B fully adaptive (coupling + resistance),ip,21426,15234.324174465251,0.05032152816784014,temporal,val,21426,M7
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,21426,15527.42295661053,0.05128968260992592,temporal,val,21426,M7
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,21426,13979.64021175468,0.04617709657716254,temporal,val,21426,M7
+ARX (ridge),ip,21536,21440.436084955283,0.07082135682712194,temporal,val,21536,M7
+A+B: transformer circuit + NBI,ip,21536,13550.670453157876,0.044760137508734525,temporal,val,21536,M7
+A+B adaptive (Lyapunov observer),ip,21536,13081.940675277123,0.043211844427229334,temporal,val,21536,M7
+A+B fully adaptive (coupling + resistance),ip,21536,13126.20368587381,0.0433580525759484,temporal,val,21536,M7
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,21536,16408.686772569778,0.054200644818044236,temporal,val,21536,M7
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,21536,15242.36493423326,0.05034808814611833,temporal,val,21536,M7
+ARX (ridge),ip,21620,22584.604188812027,0.07460073599797332,temporal,val,21620,M7
+A+B: transformer circuit + NBI,ip,21620,20226.752002850175,0.06681235471944195,temporal,val,21620,M7
+A+B adaptive (Lyapunov observer),ip,21620,20904.21654940386,0.06905013375523636,temporal,val,21620,M7
+A+B fully adaptive (coupling + resistance),ip,21620,21150.431966421784,0.0698634245780476,temporal,val,21620,M7
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,21620,20188.398346457838,0.06668566615890038,temporal,val,21620,M7
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,21620,19761.916585931518,0.06527692536543828,temporal,val,21620,M7
+ARX (ridge),ip,21697,19754.50301959495,0.06525243711227013,temporal,val,21697,M7
+A+B: transformer circuit + NBI,ip,21697,17294.242696016914,0.05712578457715711,temporal,val,21697,M7
+A+B adaptive (Lyapunov observer),ip,21697,17513.81870670034,0.05785108097232692,temporal,val,21697,M7
+A+B fully adaptive (coupling + resistance),ip,21697,17481.27458790757,0.057743582288973916,temporal,val,21697,M7
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,21697,12651.628071052375,0.04179044971444206,temporal,val,21697,M7
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,21697,11902.647202497028,0.03931644027086238,temporal,val,21697,M7
+ARX (ridge),ip,21732,24430.024254915923,0.08069646802877764,temporal,val,21732,M7
+A+B: transformer circuit + NBI,ip,21732,15683.673081493804,0.05180580298195537,temporal,val,21732,M7
+A+B adaptive (Lyapunov observer),ip,21732,15200.837901151155,0.05021091739006533,temporal,val,21732,M7
+A+B fully adaptive (coupling + resistance),ip,21732,15102.989006110729,0.04988770607648294,temporal,val,21732,M7
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,21732,15824.576659762837,0.052271231136274104,temporal,val,21732,M7
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,21732,15286.586798714681,0.050494160382316786,temporal,val,21732,M7
+ARX (ridge),ip,21874,25169.587222591617,0.08313936856598446,temporal,val,21874,M7
+A+B: transformer circuit + NBI,ip,21874,23490.80527645985,0.07759407019747994,temporal,val,21874,M7
+A+B adaptive (Lyapunov observer),ip,21874,23665.383067786166,0.07817072992607041,temporal,val,21874,M7
+A+B fully adaptive (coupling + resistance),ip,21874,23821.698815442374,0.07868706706112649,temporal,val,21874,M7
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,21874,20056.484522262268,0.06624993267023593,temporal,val,21874,M7
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,21874,20298.681933158477,0.0670499513448431,temporal,val,21874,M7
+ARX (ridge),ip,22017,31207.291327313793,0.10308291799393443,temporal,val,22017,M7
+A+B: transformer circuit + NBI,ip,22017,21263.10378486982,0.07023559849405617,temporal,val,22017,M7
+A+B adaptive (Lyapunov observer),ip,22017,20766.591180632073,0.06859553407677692,temporal,val,22017,M7
+A+B fully adaptive (coupling + resistance),ip,22017,21229.769646711717,0.07012549024422088,temporal,val,22017,M7
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,22017,21751.494597037217,0.07184883526977015,temporal,val,22017,M7
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,22017,23634.39512844749,0.07806837156448926,temporal,val,22017,M7
+ARX (ridge),ip,22238,32349.434206001926,0.10685560750634074,temporal,val,22238,M7
+A+B: transformer circuit + NBI,ip,22238,26081.022775125708,0.08614999308104439,temporal,val,22238,M7
+A+B adaptive (Lyapunov observer),ip,22238,26439.763024132946,0.08733497229893539,temporal,val,22238,M7
+A+B fully adaptive (coupling + resistance),ip,22238,26696.050216582884,0.08818153188544746,temporal,val,22238,M7
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,22238,24986.962508414217,0.08253612850141859,temporal,val,22238,M7
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,22238,25856.055702650785,0.08540688910447558,temporal,val,22238,M7
+ARX (ridge),ip,22697,26336.802360046306,0.0869948759547405,temporal,val,22697,M7
+A+B: transformer circuit + NBI,ip,22697,15350.669600333968,0.05070583662537351,temporal,val,22697,M7
+A+B adaptive (Lyapunov observer),ip,22697,15649.537681931937,0.05169304803129913,temporal,val,22697,M7
+A+B fully adaptive (coupling + resistance),ip,22697,16078.81707228229,0.053111029865347034,temporal,val,22697,M7
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,22697,18860.084613505354,0.0622980230863882,temporal,val,22697,M7
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,22697,19182.012682291137,0.06336140549809868,temporal,val,22697,M7
+ARX (ridge),ip,22728,31602.879463666908,0.10438961196462745,temporal,val,22728,M7
+A+B: transformer circuit + NBI,ip,22728,22300.56259030809,0.07366249895271522,temporal,val,22728,M7
+A+B adaptive (Lyapunov observer),ip,22728,22083.49267693425,0.07294548061733404,temporal,val,22728,M7
+A+B fully adaptive (coupling + resistance),ip,22728,22474.298166913275,0.07423637670480793,temporal,val,22728,M7
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,22728,19808.438357413146,0.06543059458024693,temporal,val,22728,M7
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,22728,19649.0887367634,0.06490423605378853,temporal,val,22728,M7
+ARX (ridge),ip,22776,36247.27321914609,0.11973082359386536,temporal,val,22776,M7
+A+B: transformer circuit + NBI,ip,22776,21424.489695429325,0.07076868322765563,temporal,val,22776,M7
+A+B adaptive (Lyapunov observer),ip,22776,20376.336163231885,0.0673064562925677,temporal,val,22776,M7
+A+B fully adaptive (coupling + resistance),ip,22776,20440.544049469903,0.06751854571110191,temporal,val,22776,M7
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,22776,25570.54836650507,0.08446381048192252,temporal,val,22776,M7
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,22776,20103.018574871166,0.06640364245166801,temporal,val,22776,M7
+ARX (ridge),ip,23376,22216.314442332896,0.07338421318809114,temporal,val,23376,M7
+A+B: transformer circuit + NBI,ip,23376,11304.248998221805,0.03733983062627488,temporal,val,23376,M7
+A+B adaptive (Lyapunov observer),ip,23376,11698.287809365034,0.0386414069159144,temporal,val,23376,M7
+A+B fully adaptive (coupling + resistance),ip,23376,12048.27658109643,0.03979747853638243,temporal,val,23376,M7
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,23376,24020.944451909483,0.07934520882002409,temporal,val,23376,M7
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,23376,21750.15557363213,0.07184441225085414,temporal,val,23376,M7
+ARX (ridge),ip,23689,36600.49326499622,0.12089756865476448,temporal,val,23689,M7
+A+B: transformer circuit + NBI,ip,23689,17393.82173398452,0.05745471084304375,temporal,val,23689,M7
+A+B adaptive (Lyapunov observer),ip,23689,17502.469657860143,0.05781359316030784,temporal,val,23689,M7
+A+B fully adaptive (coupling + resistance),ip,23689,17517.17913738921,0.057862181038574,temporal,val,23689,M7
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,23689,20302.737966351597,0.06706334910284271,temporal,val,23689,M7
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,23689,20094.16924109313,0.06637441161780375,temporal,val,23689,M7
+ARX (ridge),ip,23907,31848.033977525014,0.10519939844634495,temporal,val,23907,M7
+A+B: transformer circuit + NBI,ip,23907,22653.33430742162,0.07482776310859425,temporal,val,23907,M7
+A+B adaptive (Lyapunov observer),ip,23907,21153.870023814627,0.06987478105831908,temporal,val,23907,M7
+A+B fully adaptive (coupling + resistance),ip,23907,21402.59552147604,0.07069636309853901,temporal,val,23907,M7
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,23907,23203.24937265387,0.07664422481231638,temporal,val,23907,M7
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,23907,22836.223570784885,0.07543187702349675,temporal,val,23907,M7
+ARX (ridge),ip,23912,28391.18874036852,0.09378085877361013,temporal,val,23912,M7
+A+B: transformer circuit + NBI,ip,23912,16372.249256156592,0.05408028558926889,temporal,val,23912,M7
+A+B adaptive (Lyapunov observer),ip,23912,16531.195132178167,0.054605310479495926,temporal,val,23912,M7
+A+B fully adaptive (coupling + resistance),ip,23912,16843.46306611815,0.055636783845410806,temporal,val,23912,M7
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,23912,24116.84600704043,0.07966198774323688,temporal,val,23912,M7
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,23912,24115.059855908232,0.07965608778643658,temporal,val,23912,M7
+ARX (ridge),ip,24610,23125.738033992096,0.07638819185889313,temporal,val,24610,M7
+A+B: transformer circuit + NBI,ip,24610,22285.415219006445,0.07361246464447185,temporal,val,24610,M7
+A+B adaptive (Lyapunov observer),ip,24610,22097.67732508885,0.07299233488953465,temporal,val,24610,M7
+A+B fully adaptive (coupling + resistance),ip,24610,22054.41823527617,0.07284944285956375,temporal,val,24610,M7
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,24610,20300.02419880128,0.06705438507341414,temporal,val,24610,M7
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,24610,20008.106187190016,0.06609013091446576,temporal,val,24610,M7
+ARX (ridge),ip,24708,35428.85280056597,0.11702744366869972,temporal,val,24708,M7
+A+B: transformer circuit + NBI,ip,24708,23656.980095386105,0.07814297349871067,temporal,val,24708,M7
+A+B adaptive (Lyapunov observer),ip,24708,23296.484857927582,0.0769521972595817,temporal,val,24708,M7
+A+B fully adaptive (coupling + resistance),ip,24708,22955.792158586188,0.07582683212554961,temporal,val,24708,M7
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,24708,24161.758191118588,0.0798103402208582,temporal,val,24708,M7
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,24708,23939.58284405642,0.0790764577816143,temporal,val,24708,M7
+ARX (ridge),ip,24751,33400.375758260096,0.11032704373935431,temporal,val,24751,M7
+A+B: transformer circuit + NBI,ip,24751,23023.0484266323,0.07604899086053432,temporal,val,24751,M7
+A+B adaptive (Lyapunov observer),ip,24751,21232.102837008133,0.07013319716314144,temporal,val,24751,M7
+A+B fully adaptive (coupling + resistance),ip,24751,20710.735466230304,0.06841103328281885,temporal,val,24751,M7
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,24751,23288.385888467346,0.07692544500492594,temporal,val,24751,M7
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,24751,22516.102118982213,0.07437446217072509,temporal,val,24751,M7
+ARX (ridge),ip,25618,50150.79908156614,0.1656565017076845,temporal,test,25618,M8
+A+B: transformer circuit + NBI,ip,25618,29378.73510677611,0.0970428900737923,temporal,test,25618,M8
+A+B adaptive (Lyapunov observer),ip,25618,31040.882810291296,0.10253324274869108,temporal,test,25618,M8
+A+B fully adaptive (coupling + resistance),ip,25618,38768.8222199642,0.12805992291052157,temporal,test,25618,M8
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,25618,38051.271140487836,0.12568973133233158,temporal,test,25618,M8
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,25618,36872.33760956805,0.1217955161243062,temporal,test,25618,M8
+ARX (ridge),ip,25683,20828.495607459903,0.06880001478249487,temporal,test,25683,M8
+A+B: transformer circuit + NBI,ip,25683,26044.337393266498,0.08602881511112365,temporal,test,25683,M8
+A+B adaptive (Lyapunov observer),ip,25683,27338.414453054163,0.09030336870928131,temporal,test,25683,M8
+A+B fully adaptive (coupling + resistance),ip,25683,29578.133427247092,0.09770153617356606,temporal,test,25683,M8
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,25683,18841.346637538663,0.06223612840864486,temporal,test,25683,M8
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,25683,17569.43592572703,0.058034793976055675,temporal,test,25683,M8
+ARX (ridge),ip,25698,21299.741667012408,0.07035661956444526,temporal,test,25698,M8
+A+B: transformer circuit + NBI,ip,25698,31723.230867605693,0.10478715283969271,temporal,test,25698,M8
+A+B adaptive (Lyapunov observer),ip,25698,33145.46118138081,0.1094850181323159,temporal,test,25698,M8
+A+B fully adaptive (coupling + resistance),ip,25698,33998.30258844122,0.11230209635624028,temporal,test,25698,M8
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,25698,21787.9829472606,0.07196936241114749,temporal,test,25698,M8
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,25698,19993.46152021876,0.06604175712294977,temporal,test,25698,M8
+ARX (ridge),ip,25699,22444.173560645053,0.07413687007717476,temporal,test,25699,M8
+A+B: transformer circuit + NBI,ip,25699,23548.933969984664,0.07778607902275303,temporal,test,25699,M8
+A+B adaptive (Lyapunov observer),ip,25699,24637.91620304419,0.08138317000543235,temporal,test,25699,M8
+A+B fully adaptive (coupling + resistance),ip,25699,25958.18121257932,0.08574422679439671,temporal,test,25699,M8
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,25699,25167.02677448173,0.08313091097638557,temporal,test,25699,M8
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,25699,23682.552658463424,0.07822744396412036,temporal,test,25699,M8
+ARX (ridge),ip,25757,31706.190110858228,0.10473086436172359,temporal,test,25757,M8
+A+B: transformer circuit + NBI,ip,25757,39606.53192394767,0.13082701858097698,temporal,test,25757,M8
+A+B adaptive (Lyapunov observer),ip,25757,40861.94443959893,0.13497385670422582,temporal,test,25757,M8
+A+B fully adaptive (coupling + resistance),ip,25757,42196.637277752416,0.13938257103125393,temporal,test,25757,M8
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,25757,25901.573276448973,0.08555724128589079,temporal,test,25757,M8
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,25757,25579.341384587206,0.08449285529559676,temporal,test,25757,M8
+ARX (ridge),ip,25800,32811.45955426102,0.10838175473219838,temporal,test,25800,M8
+A+B: transformer circuit + NBI,ip,25800,39610.17534880637,0.13083905342443672,temporal,test,25800,M8
+A+B adaptive (Lyapunov observer),ip,25800,41182.24330902929,0.13603185759718198,temporal,test,25800,M8
+A+B fully adaptive (coupling + resistance),ip,25800,42313.81592655665,0.13976963176390889,temporal,test,25800,M8
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,25800,17872.463878131446,0.059035746133035555,temporal,test,25800,M8
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,25800,17771.330033760518,0.05870168408079409,temporal,test,25800,M8
+ARX (ridge),ip,25858,22546.697700121924,0.07447552450736054,temporal,test,25858,M8
+A+B: transformer circuit + NBI,ip,25858,37521.943905772765,0.12394127468622936,temporal,test,25858,M8
+A+B adaptive (Lyapunov observer),ip,25858,38040.619440140836,0.1256545469793594,temporal,test,25858,M8
+A+B fully adaptive (coupling + resistance),ip,25858,38110.86885151282,0.1258865925688221,temporal,test,25858,M8
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,25858,13549.096370453846,0.04475493804952503,temporal,test,25858,M8
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,25858,12735.245703592918,0.04206665278082224,temporal,test,25858,M8
+ARX (ridge),ip,25945,31249.616525500016,0.1032227252232113,temporal,test,25945,M8
+A+B: transformer circuit + NBI,ip,25945,30072.40779228386,0.09933420731132016,temporal,test,25945,M8
+A+B adaptive (Lyapunov observer),ip,25945,29984.000656013748,0.09904218371072544,temporal,test,25945,M8
+A+B fully adaptive (coupling + resistance),ip,25945,30313.804289534026,0.10013158043380845,temporal,test,25945,M8
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,25945,17162.353376139523,0.056690132030365985,temporal,test,25945,M8
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,25945,16530.42679695489,0.05460277253937218,temporal,test,25945,M8
+ARX (ridge),ip,25947,28426.78515511053,0.09389843970247841,temporal,test,25947,M8
+A+B: transformer circuit + NBI,ip,25947,41606.62027470276,0.13743364590018486,temporal,test,25947,M8
+A+B adaptive (Lyapunov observer),ip,25947,42762.552548809916,0.14125188409870612,temporal,test,25947,M8
+A+B fully adaptive (coupling + resistance),ip,25947,43905.5025719187,0.145027239744525,temporal,test,25947,M8
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,25947,13216.271349842853,0.04365556117807114,temporal,test,25947,M8
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,25947,13371.707080114911,0.04416899146809243,temporal,test,25947,M8
+ARX (ridge),ip,25984,28651.882816308367,0.09464197503550408,temporal,test,25984,M8
+A+B: transformer circuit + NBI,ip,25984,42879.8628675628,0.14163937975928792,temporal,test,25984,M8
+A+B adaptive (Lyapunov observer),ip,25984,43945.84518731772,0.14516049817029544,temporal,test,25984,M8
+A+B fully adaptive (coupling + resistance),ip,25984,45287.22738817867,0.14959130858442615,temporal,test,25984,M8
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,25984,14753.478061268563,0.048733212798381165,temporal,test,25984,M8
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,25984,14987.212063178624,0.049505275413447056,temporal,test,25984,M8
+ARX (ridge),ip,26020,30171.9471747189,0.09966300258833088,temporal,test,26020,M8
+A+B: transformer circuit + NBI,ip,26020,39820.80102001593,0.13153478534698618,temporal,test,26020,M8
+A+B adaptive (Lyapunov observer),ip,26020,40850.499500118196,0.13493605214933627,temporal,test,26020,M8
+A+B fully adaptive (coupling + resistance),ip,26020,41682.764003126475,0.1376851614075876,temporal,test,26020,M8
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,26020,15726.175288394876,0.051946194900708974,temporal,test,26020,M8
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,26020,15716.963106630616,0.051915765519081766,temporal,test,26020,M8
+ARX (ridge),ip,26048,17602.570387694377,0.058144242661939016,temporal,test,26048,M8
+A+B: transformer circuit + NBI,ip,26048,32037.31989455449,0.10582464158128753,temporal,test,26048,M8
+A+B adaptive (Lyapunov observer),ip,26048,32685.893983310434,0.10796699058886397,temporal,test,26048,M8
+A+B fully adaptive (coupling + resistance),ip,26048,33117.660646727454,0.10939318830306856,temporal,test,26048,M8
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,26048,16062.122585721912,0.05305588517588954,temporal,test,26048,M8
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,26048,15258.220746971143,0.050400462555260206,temporal,test,26048,M8
+ARX (ridge),ip,26259,72488.56745017042,0.2394418975870436,temporal,test,26259,M8
+A+B: transformer circuit + NBI,ip,26259,36462.62351153575,0.12044216173268499,temporal,test,26259,M8
+A+B adaptive (Lyapunov observer),ip,26259,35843.20013135496,0.11839610240529902,temporal,test,26259,M8
+A+B fully adaptive (coupling + resistance),ip,26259,35138.22492377666,0.11606745104147664,temporal,test,26259,M8
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,26259,26906.97137562448,0.08887823985387151,temporal,test,26259,M8
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,26259,26128.448583057623,0.08630664847989225,temporal,test,26259,M8
+ARX (ridge),ip,26275,33904.19094380453,0.11199122980763127,temporal,test,26275,M8
+A+B: transformer circuit + NBI,ip,26275,37493.62361093585,0.12384772800191067,temporal,test,26275,M8
+A+B adaptive (Lyapunov observer),ip,26275,38837.400503051234,0.1282864484829425,temporal,test,26275,M8
+A+B fully adaptive (coupling + resistance),ip,26275,39407.12827351909,0.13016835487545925,temporal,test,26275,M8
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,26275,16291.893662094291,0.05381485758315968,temporal,test,26275,M8
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,26275,16635.112399112084,0.05494856664335681,temporal,test,26275,M8
+ARX (ridge),ip,26323,25369.47386162173,0.08379962766387002,temporal,test,26323,M8
+A+B: transformer circuit + NBI,ip,26323,23490.658942477123,0.07759358683178878,temporal,test,26323,M8
+A+B adaptive (Lyapunov observer),ip,26323,25337.955358065745,0.08369551675968176,temporal,test,26323,M8
+A+B fully adaptive (coupling + resistance),ip,26323,26508.158497181925,0.08756089401913586,temporal,test,26323,M8
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,26323,21554.02841928146,0.07119657136148419,temporal,test,26323,M8
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,26323,20055.564225665392,0.06624689277620506,temporal,test,26323,M8
+ARX (ridge),ip,26375,25544.193595339286,0.08437675625198832,temporal,test,26375,M8
+A+B: transformer circuit + NBI,ip,26375,40323.182857474916,0.13319423682610576,temporal,test,26375,M8
+A+B adaptive (Lyapunov observer),ip,26375,40086.54539648849,0.13241258359868172,temporal,test,26375,M8
+A+B fully adaptive (coupling + resistance),ip,26375,40763.550718843006,0.1346488457399156,temporal,test,26375,M8
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,26375,14697.154763624123,0.04854716749853971,temporal,test,26375,M8
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,26375,12359.148544186208,0.04082434077641764,temporal,test,26375,M8
+ARX (ridge),ip,26467,24839.68371380699,0.08204964193815013,temporal,test,26467,M8
+A+B: transformer circuit + NBI,ip,26467,28733.4413763934,0.09491137664017299,temporal,test,26467,M8
+A+B adaptive (Lyapunov observer),ip,26467,30019.631393304524,0.0991598780127296,temporal,test,26467,M8
+A+B fully adaptive (coupling + resistance),ip,26467,30488.64129489106,0.10070909638982319,temporal,test,26467,M8
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,26467,14056.01087498427,0.046429361688295326,temporal,test,26467,M8
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,26467,13087.003562423288,0.04322856799272648,temporal,test,26467,M8
+ARX (ridge),ip,26478,25866.36040236439,0.08544092725614945,temporal,test,26478,M8
+A+B: transformer circuit + NBI,ip,26478,23431.553320427887,0.07739835104772863,temporal,test,26478,M8
+A+B adaptive (Lyapunov observer),ip,26478,25263.089820755777,0.08344822333193269,temporal,test,26478,M8
+A+B fully adaptive (coupling + resistance),ip,26478,26794.646295196675,0.08850721127170592,temporal,test,26478,M8
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,26478,22908.360403645893,0.07567015708273551,temporal,test,26478,M8
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,26478,21259.052457808753,0.07022221628120012,temporal,test,26478,M8
+ARX (ridge),ip,26513,24029.426777780187,0.07937322736520819,temporal,test,26513,M8
+A+B: transformer circuit + NBI,ip,26513,26504.859678283156,0.0875499974669663,temporal,test,26513,M8
+A+B adaptive (Lyapunov observer),ip,26513,28167.79192976726,0.0930429416354072,temporal,test,26513,M8
+A+B fully adaptive (coupling + resistance),ip,26513,29275.79082201777,0.09670284783326628,temporal,test,26513,M8
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,26513,18277.452068890583,0.06037349006020546,temporal,test,26513,M8
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,26513,17001.561797397386,0.056159010474453055,temporal,test,26513,M8
+ARX (ridge),ip,26529,33551.05214013848,0.11082475310329383,temporal,test,26529,M8
+A+B: transformer circuit + NBI,ip,26529,42531.68057410847,0.14048927523958937,temporal,test,26529,M8
+A+B adaptive (Lyapunov observer),ip,26529,47070.17457106388,0.15548068220270014,temporal,test,26529,M8
+A+B fully adaptive (coupling + resistance),ip,26529,46834.85223568509,0.15470337305575851,temporal,test,26529,M8
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,26529,23254.295527259437,0.0768128388235076,temporal,test,26529,M8
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,26529,24252.600070271255,0.0801104061856,temporal,test,26529,M8
+ARX (ridge),ip,26537,25518.304915407614,0.08429124159958297,temporal,test,26537,M8
+A+B: transformer circuit + NBI,ip,26537,33755.28480245654,0.11149936784510542,temporal,test,26537,M8
+A+B adaptive (Lyapunov observer),ip,26537,33383.132519871746,0.11027008643056088,temporal,test,26537,M8
+A+B fully adaptive (coupling + resistance),ip,26537,33396.712678912125,0.11031494397381965,temporal,test,26537,M8
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,26537,12153.201626044602,0.040144063560070005,temporal,test,26537,M8
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,26537,12129.340236966555,0.04006524538941381,temporal,test,26537,M8
+ARX (ridge),ip,26580,20140.487549158814,0.0665274087588204,temporal,test,26580,M8
+A+B: transformer circuit + NBI,ip,26580,24592.565560741972,0.08123336922674956,temporal,test,26580,M8
+A+B adaptive (Lyapunov observer),ip,26580,27058.532745651377,0.08937887248211429,temporal,test,26580,M8
+A+B fully adaptive (coupling + resistance),ip,26580,26840.4508741732,0.0886585114793677,temporal,test,26580,M8
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,26580,13132.909147490407,0.04338020184044833,temporal,test,26580,M8
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,26580,12547.67005130409,0.04144705893719941,temporal,test,26580,M8
+ARX (ridge),ip,26587,22798.768067033412,0.07530815521178491,temporal,test,26587,M8
+A+B: transformer circuit + NBI,ip,26587,33711.892407708685,0.11135603548657297,temporal,test,26587,M8
+A+B adaptive (Lyapunov observer),ip,26587,32537.119540765085,0.10747556364957454,temporal,test,26587,M8
+A+B fully adaptive (coupling + resistance),ip,26587,32984.26837063516,0.10895257123979234,temporal,test,26587,M8
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,26587,14045.854665482932,0.046395814024700464,temporal,test,26587,M8
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,26587,14633.189251506123,0.048335878682379985,temporal,test,26587,M8
+ARX (ridge),ip,26614,28125.416294785777,0.09290296780493529,temporal,test,26614,M8
+A+B: transformer circuit + NBI,ip,26614,29228.032725558616,0.09654509482967456,temporal,test,26614,M8
+A+B adaptive (Lyapunov observer),ip,26614,28816.590420340537,0.09518603187982767,temporal,test,26614,M8
+A+B fully adaptive (coupling + resistance),ip,26614,29220.653791141,0.09652072097154392,temporal,test,26614,M8
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,26614,16418.69826590485,0.054233714459867105,temporal,test,26614,M8
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,26614,16543.67417023997,0.05464653083545941,temporal,test,26614,M8
+ARX (ridge),ip,26753,31676.16277473901,0.10463167903370876,temporal,test,26753,M8
+A+B: transformer circuit + NBI,ip,26753,31501.79551357968,0.10405571472157436,temporal,test,26753,M8
+A+B adaptive (Lyapunov observer),ip,26753,33814.669663423345,0.1116955260021501,temporal,test,26753,M8
+A+B fully adaptive (coupling + resistance),ip,26753,34550.6634468953,0.11412663692523371,temporal,test,26753,M8
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,26753,18506.256720200618,0.06112927020338565,temporal,test,26753,M8
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,26753,17711.29416477174,0.05850337553505215,temporal,test,26753,M8
+ARX (ridge),ip,26766,20770.226030786685,0.06860754059655072,temporal,test,26766,M8
+A+B: transformer circuit + NBI,ip,26766,31698.49960444384,0.10470546132902424,temporal,test,26766,M8
+A+B adaptive (Lyapunov observer),ip,26766,31898.320536939213,0.10536550338720388,temporal,test,26766,M8
+A+B fully adaptive (coupling + resistance),ip,26766,31621.39233393591,0.10445076308049189,temporal,test,26766,M8
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,26766,10583.905462290555,0.034960415096005164,temporal,test,26766,M8
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,26766,10223.789195365871,0.033770890660118326,temporal,test,26766,M8
+ARX (ridge),ip,26820,22313.866168697743,0.07370644290369074,temporal,test,26820,M8
+A+B: transformer circuit + NBI,ip,26820,26588.15038890401,0.08782512065540757,temporal,test,26820,M8
+A+B adaptive (Lyapunov observer),ip,26820,28674.801950020064,0.09471768077863042,temporal,test,26820,M8
+A+B fully adaptive (coupling + resistance),ip,26820,28250.59988750641,0.0933164702101028,temporal,test,26820,M8
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,26820,13935.667745760775,0.04603184814600269,temporal,test,26820,M8
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,26820,13574.50672060546,0.04483887269843137,temporal,test,26820,M8
+ARX (ridge),ip,26823,18495.211992287146,0.06109278761443461,temporal,test,26823,M8
+A+B: transformer circuit + NBI,ip,26823,29896.79766934955,0.09875413761826422,temporal,test,26823,M8
+A+B adaptive (Lyapunov observer),ip,26823,30293.127237898338,0.10006328066386808,temporal,test,26823,M8
+A+B fully adaptive (coupling + resistance),ip,26823,30162.674349197194,0.09963237289020038,temporal,test,26823,M8
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,26823,10613.82112216457,0.0350592315386494,temporal,test,26823,M8
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,26823,10124.956795603108,0.03344443066546407,temporal,test,26823,M8
+ARX (ridge),ip,26827,33429.60194458843,0.11042358273522423,temporal,test,26827,M8
+A+B: transformer circuit + NBI,ip,26827,46777.2712570072,0.15451317342449902,temporal,test,26827,M8
+A+B adaptive (Lyapunov observer),ip,26827,45325.45853146338,0.14971759246362276,temporal,test,26827,M8
+A+B fully adaptive (coupling + resistance),ip,26827,45420.510054618426,0.150031563588634,temporal,test,26827,M8
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,26827,22642.75350627757,0.07479281294758212,temporal,test,26827,M8
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,26827,21621.952397971687,0.07142093565672882,temporal,test,26827,M8
+ARX (ridge),ip,26828,34070.67155882585,0.11254114320465852,temporal,test,26828,M8
+A+B: transformer circuit + NBI,ip,26828,43561.34343928534,0.1438904243998668,temporal,test,26828,M8
+A+B adaptive (Lyapunov observer),ip,26828,43186.06974085835,0.14265083242520635,temporal,test,26828,M8
+A+B fully adaptive (coupling + resistance),ip,26828,43272.712272228484,0.14293702723981996,temporal,test,26828,M8
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,26828,25962.532519095876,0.08575859988971307,temporal,test,26828,M8
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,26828,26426.792174929455,0.08729212740827405,temporal,test,26828,M8
+ARX (ridge),ip,26884,31877.510807381343,0.10529676535983101,temporal,test,26884,M8
+A+B: transformer circuit + NBI,ip,26884,46658.88509128734,0.1541221240609217,temporal,test,26884,M8
+A+B adaptive (Lyapunov observer),ip,26884,47782.624520009216,0.1578340238910778,temporal,test,26884,M8
+A+B fully adaptive (coupling + resistance),ip,26884,47973.432358389706,0.1584642941875313,temporal,test,26884,M8
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,26884,21832.77164688237,0.07211730699889597,temporal,test,26884,M8
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,26884,21327.80325782012,0.07044931170596025,temporal,test,26884,M8
+ARX (ridge),ip,26936,34373.498817719556,0.11354143243730801,temporal,test,26936,M8
+A+B: transformer circuit + NBI,ip,26936,33029.32141207736,0.10910138899291465,temporal,test,26936,M8
+A+B adaptive (Lyapunov observer),ip,26936,33419.69901775595,0.11039087170677048,temporal,test,26936,M8
+A+B fully adaptive (coupling + resistance),ip,26936,33973.87222363485,0.11222139876331291,temporal,test,26936,M8
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,26936,18180.9886257431,0.06005485512662244,temporal,test,26936,M8
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,26936,17869.153178332515,0.05902481033625985,temporal,test,26936,M8
+ARX (ridge),ip,26977,34153.27259699037,0.11281398828929022,temporal,test,26977,M8
+A+B: transformer circuit + NBI,ip,26977,39536.901264528955,0.13059701683300598,temporal,test,26977,M8
+A+B adaptive (Lyapunov observer),ip,26977,41939.916989458376,0.13853458085652087,temporal,test,26977,M8
+A+B fully adaptive (coupling + resistance),ip,26977,41574.79579786202,0.13732852431491283,temporal,test,26977,M8
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,26977,29490.17963506713,0.09741101004454546,temporal,test,26977,M8
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,26977,29176.588225629668,0.0963751650170614,temporal,test,26977,M8
+ARX (ridge),ip,27061,18335.639001944084,0.06056569126041097,temporal,test,27061,M8
+A+B: transformer circuit + NBI,ip,27061,29835.5593020167,0.09855185701878363,temporal,test,27061,M8
+A+B adaptive (Lyapunov observer),ip,27061,30364.903289252532,0.100300369001272,temporal,test,27061,M8
+A+B fully adaptive (coupling + resistance),ip,27061,30424.94609691345,0.10049870046661191,temporal,test,27061,M8
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,27061,11789.613549316018,0.038943071154036314,temporal,test,27061,M8
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,27061,11158.896718370284,0.03685970766439988,temporal,test,27061,M8
+ARX (ridge),ip,27121,17014.65281943303,0.056202252316136896,temporal,test,27121,M8
+A+B: transformer circuit + NBI,ip,27121,19499.449194528523,0.06440995154511198,temporal,test,27121,M8
+A+B adaptive (Lyapunov observer),ip,27121,24169.101679392144,0.07983459699442924,temporal,test,27121,M8
+A+B fully adaptive (coupling + resistance),ip,27121,24666.808695314776,0.08147860675385538,temporal,test,27121,M8
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,27121,17044.975679025858,0.05630241380775643,temporal,test,27121,M8
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,27121,12176.403590657417,0.04022070354110507,temporal,test,27121,M8
+ARX (ridge),ip,27202,23207.71255712475,0.07665896745928237,temporal,test,27202,M8
+A+B: transformer circuit + NBI,ip,27202,32396.714366824268,0.1070117818083547,temporal,test,27202,M8
+A+B adaptive (Lyapunov observer),ip,27202,31830.858322137876,0.10514266437554096,temporal,test,27202,M8
+A+B fully adaptive (coupling + resistance),ip,27202,32370.974719646918,0.10692675943613576,temporal,test,27202,M8
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,27202,15753.828221889484,0.05203753717857022,temporal,test,27202,M8
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,27202,15896.751904491994,0.05250963807635659,temporal,test,27202,M8
+ARX (ridge),ip,27208,18063.64666759806,0.059667254955821133,temporal,test,27208,M8
+A+B: transformer circuit + NBI,ip,27208,20812.95680207642,0.06874868750181969,temporal,test,27208,M8
+A+B adaptive (Lyapunov observer),ip,27208,25249.253330423573,0.08340251908341978,temporal,test,27208,M8
+A+B fully adaptive (coupling + resistance),ip,27208,25180.74526778402,0.08317622546091574,temporal,test,27208,M8
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,27208,13639.735112860788,0.04505433301952137,temporal,test,27208,M8
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,27208,10741.177055415592,0.03547990954897918,temporal,test,27208,M8
+ARX (ridge),ip,27240,30055.18140517345,0.09927730566512442,temporal,test,27240,M8
+A+B: transformer circuit + NBI,ip,27240,41276.82166945676,0.13634426578633527,temporal,test,27240,M8
+A+B adaptive (Lyapunov observer),ip,27240,41278.831525205285,0.1363509046770077,temporal,test,27240,M8
+A+B fully adaptive (coupling + resistance),ip,27240,41074.97880481853,0.135677544947127,temporal,test,27240,M8
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,27240,20619.598748648554,0.06810999341728931,temporal,test,27240,M8
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,27240,20853.015597188343,0.06888100842157359,temporal,test,27240,M8
+ARX (ridge),ip,27331,21901.315429134662,0.07234371860927251,temporal,test,27331,M8
+A+B: transformer circuit + NBI,ip,27331,37544.45535140349,0.12401563376723829,temporal,test,27331,M8
+A+B adaptive (Lyapunov observer),ip,27331,39247.76024302186,0.12964193553818654,temporal,test,27331,M8
+A+B fully adaptive (coupling + resistance),ip,27331,39801.190300457616,0.13147000785076488,temporal,test,27331,M8
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,27331,12498.18124308278,0.0412835891023461,temporal,test,27331,M8
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,27331,12527.772785654974,0.04138133493117469,temporal,test,27331,M8
+ARX (ridge),ip,27351,18528.76106341588,0.061203605823924936,temporal,test,27351,M8
+A+B: transformer circuit + NBI,ip,27351,25044.96618165735,0.08272772436373028,temporal,test,27351,M8
+A+B adaptive (Lyapunov observer),ip,27351,26459.102716889538,0.0873988545481683,temporal,test,27351,M8
+A+B fully adaptive (coupling + resistance),ip,27351,27165.078385234418,0.08973081060172088,temporal,test,27351,M8
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,27351,14972.597785437898,0.04945700200265701,temporal,test,27351,M8
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,27351,14392.13668772308,0.04753964162982532,temporal,test,27351,M8
+ARX (ridge),ip,27373,21320.238092409632,0.07042432269562159,temporal,test,27373,M8
+A+B: transformer circuit + NBI,ip,27373,40289.65745106319,0.13308349678514525,temporal,test,27373,M8
+A+B adaptive (Lyapunov observer),ip,27373,40274.223513093064,0.13303251589912693,temporal,test,27373,M8
+A+B fully adaptive (coupling + resistance),ip,27373,40792.459249713145,0.13474433546652329,temporal,test,27373,M8
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,27373,13603.886573113505,0.04493591927946899,temporal,test,27373,M8
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,27373,12128.619441994031,0.040062864482712755,temporal,test,27373,M8
+ARX (ridge),ip,27380,22096.853074735736,0.0729896122523578,temporal,test,27380,M8
+A+B: transformer circuit + NBI,ip,27380,34892.44776950039,0.11525560787401569,temporal,test,27380,M8
+A+B adaptive (Lyapunov observer),ip,27380,35032.71823245868,0.11571894474226371,temporal,test,27380,M8
+A+B fully adaptive (coupling + resistance),ip,27380,35527.05176974649,0.1173518113358886,temporal,test,27380,M8
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,27380,15476.789042400811,0.05112243029791177,temporal,test,27380,M8
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,27380,15861.523623368194,0.05239327315458033,temporal,test,27380,M8
+ARX (ridge),ip,27392,23709.062465459247,0.07831501030340703,temporal,test,27392,M8
+A+B: transformer circuit + NBI,ip,27392,28381.73513153777,0.0937496319178851,temporal,test,27392,M8
+A+B adaptive (Lyapunov observer),ip,27392,31625.255675700195,0.10446352434637984,temporal,test,27392,M8
+A+B fully adaptive (coupling + resistance),ip,27392,32012.138210288154,0.10574146225415688,temporal,test,27392,M8
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,27392,16248.134628510663,0.05367031415505232,temporal,test,27392,M8
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,27392,16195.116421195144,0.05349518612296619,temporal,test,27392,M8
+ARX (ridge),ip,27489,23829.702062079512,0.07871350312724092,temporal,test,27489,M8
+A+B: transformer circuit + NBI,ip,27489,34574.35425668403,0.11420489164388418,temporal,test,27489,M8
+A+B adaptive (Lyapunov observer),ip,27489,33622.357185613255,0.11106028562927106,temporal,test,27489,M8
+A+B fully adaptive (coupling + resistance),ip,27489,34070.2425164605,0.11253972600575782,temporal,test,27489,M8
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,27489,15345.734737386363,0.050689535945279106,temporal,test,27489,M8
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,27489,15975.9324521239,0.05277118470700284,temporal,test,27489,M8
+ARX (ridge),ip,27494,19064.35419243493,0.06297275976996008,temporal,test,27494,M8
+A+B: transformer circuit + NBI,ip,27494,26808.165889424006,0.088551868759228,temporal,test,27494,M8
+A+B adaptive (Lyapunov observer),ip,27494,26794.97362715567,0.08850829250407345,temporal,test,27494,M8
+A+B fully adaptive (coupling + resistance),ip,27494,27381.908667866617,0.09044703739656654,temporal,test,27494,M8
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,27494,10504.03358266506,0.03469658487981943,temporal,test,27494,M8
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,27494,10173.6235734544,0.03360518519611708,temporal,test,27494,M8
+ARX (ridge),ip,27499,43916.08682738452,0.14506220131574135,temporal,test,27499,M8
+A+B: transformer circuit + NBI,ip,27499,25126.091281775287,0.08299569417741891,temporal,test,27499,M8
+A+B adaptive (Lyapunov observer),ip,27499,26233.271965711763,0.08665289769596972,temporal,test,27499,M8
+A+B fully adaptive (coupling + resistance),ip,27499,25179.077558927416,0.08317071673881937,temporal,test,27499,M8
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,27499,21437.78645593467,0.07081260465801564,temporal,test,27499,M8
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,27499,22730.819812786238,0.07508371073030369,temporal,test,27499,M8
+ARX (ridge),ip,27500,20418.2520153921,0.06744491138325658,temporal,test,27500,M8
+A+B: transformer circuit + NBI,ip,27500,19537.61987762567,0.06453603571416743,temporal,test,27500,M8
+A+B adaptive (Lyapunov observer),ip,27500,24924.647634053275,0.08233029201864993,temporal,test,27500,M8
+A+B fully adaptive (coupling + resistance),ip,27500,25037.52508232778,0.08270314516446785,temporal,test,27500,M8
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,27500,18711.1525742356,0.06180607557868264,temporal,test,27500,M8
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,27500,14226.186301374322,0.04699147966704458,temporal,test,27500,M8
+ARX (ridge),ip,27564,26524.58361143771,0.08761514892668652,temporal,test,27564,M8
+A+B: transformer circuit + NBI,ip,27564,41739.45151028231,0.13787240975253806,temporal,test,27564,M8
+A+B adaptive (Lyapunov observer),ip,27564,39629.58838730717,0.13090317794696585,temporal,test,27564,M8
+A+B fully adaptive (coupling + resistance),ip,27564,40121.20332261056,0.1325270645422154,temporal,test,27564,M8
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,27564,17135.261988120325,0.05660064463140417,temporal,test,27564,M8
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,27564,17026.87162160234,0.05624261306929526,temporal,test,27564,M8
+ARX (ridge),ip,27589,22918.155952196976,0.07570251342271409,temporal,test,27589,M8
+A+B: transformer circuit + NBI,ip,27589,29958.30680486461,0.09895731261046956,temporal,test,27589,M8
+A+B adaptive (Lyapunov observer),ip,27589,27248.070995573602,0.09000494911492816,temporal,test,27589,M8
+A+B fully adaptive (coupling + resistance),ip,27589,27725.02034649554,0.09158039282494715,temporal,test,27589,M8
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,27589,16078.79621429089,0.053110960967902694,temporal,test,27589,M8
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,27589,16416.813406181496,0.054227488452032756,temporal,test,27589,M8
+ARX (ridge),ip,27602,23056.537128796957,0.07615960966120996,temporal,test,27602,M8
+A+B: transformer circuit + NBI,ip,27602,40878.0994242455,0.13502721932836548,temporal,test,27602,M8
+A+B adaptive (Lyapunov observer),ip,27602,41237.486795419114,0.13621433609932088,temporal,test,27602,M8
+A+B fully adaptive (coupling + resistance),ip,27602,42051.83573624919,0.13890426725052468,temporal,test,27602,M8
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,27602,14958.264560405689,0.04940965695610725,temporal,test,27602,M8
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,27602,15790.737262733293,0.05215945393163386,temporal,test,27602,M8
+ARX (ridge),ip,27608,54417.725619419296,0.17975087580040458,temporal,test,27608,M8
+A+B: transformer circuit + NBI,ip,27608,33073.76379696724,0.10924818964501253,temporal,test,27608,M8
+A+B adaptive (Lyapunov observer),ip,27608,33402.70980891226,0.11033475350017422,temporal,test,27608,M8
+A+B fully adaptive (coupling + resistance),ip,27608,34036.70267581737,0.11242893828610975,temporal,test,27608,M8
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,27608,41530.99696518007,0.1371838494237078,temporal,test,27608,M8
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,27608,36475.89793925968,0.12048600939412188,temporal,test,27608,M8
+ARX (ridge),ip,27610,28776.761223994792,0.09505446936331156,temporal,test,27610,M8
+A+B: transformer circuit + NBI,ip,27610,31218.881993242267,0.10312120390772518,temporal,test,27610,M8
+A+B adaptive (Lyapunov observer),ip,27610,30885.384847484398,0.10201960689416825,temporal,test,27610,M8
+A+B fully adaptive (coupling + resistance),ip,27610,31439.197913889366,0.10384894434961818,temporal,test,27610,M8
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,27610,17813.38823946523,0.05884060938911895,temporal,test,27610,M8
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,27610,17495.446679487235,0.05779039508470126,temporal,test,27610,M8
+ARX (ridge),ip,27641,25523.714186138306,0.0843091093281625,temporal,test,27641,M8
+A+B: transformer circuit + NBI,ip,27641,31800.935229752227,0.10504382338206406,temporal,test,27641,M8
+A+B adaptive (Lyapunov observer),ip,27641,35507.35858720556,0.11728676145060332,temporal,test,27641,M8
+A+B fully adaptive (coupling + resistance),ip,27641,36188.235731681634,0.1195358128697677,temporal,test,27641,M8
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,27641,20880.52796342148,0.0689718863821913,temporal,test,27641,M8
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,27641,20756.12205241488,0.06856095279017432,temporal,test,27641,M8
+ARX (ridge),ip,27688,32262.31671435853,0.10656784381827425,temporal,test,27688,M8
+A+B: transformer circuit + NBI,ip,27688,42128.93168281496,0.1391589280941766,temporal,test,27688,M8
+A+B adaptive (Lyapunov observer),ip,27688,38905.61202767669,0.12851176259064437,temporal,test,27688,M8
+A+B fully adaptive (coupling + resistance),ip,27688,39279.16460077714,0.12974566939964816,temporal,test,27688,M8
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,27688,17587.95127214014,0.058095953271039454,temporal,test,27688,M8
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,27688,15258.581894136665,0.05040165548492708,temporal,test,27688,M8
+ARX (ridge),ip,27689,33254.83782417993,0.10984630753042028,temporal,test,27689,M8
+A+B: transformer circuit + NBI,ip,27689,40843.13588054982,0.13491172887872158,temporal,test,27689,M8
+A+B adaptive (Lyapunov observer),ip,27689,38002.701854407605,0.12552929883335176,temporal,test,27689,M8
+A+B fully adaptive (coupling + resistance),ip,27689,38404.281368911856,0.12685578333107725,temporal,test,27689,M8
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,27689,18900.890093287653,0.06243281043085794,temporal,test,27689,M8
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,27689,17752.50336432657,0.05863949643365088,temporal,test,27689,M8
+ARX (ridge),ip,27698,18634.549620067002,0.061553043171613614,temporal,test,27698,M8
+A+B: transformer circuit + NBI,ip,27698,23590.07823148464,0.0779219854200638,temporal,test,27698,M8
+A+B adaptive (Lyapunov observer),ip,27698,27831.681578757132,0.09193271276656062,temporal,test,27698,M8
+A+B fully adaptive (coupling + resistance),ip,27698,28265.664589699318,0.093366231448413,temporal,test,27698,M8
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,27698,16804.795439937538,0.05550905818999298,temporal,test,27698,M8
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,27698,15957.899009153598,0.05271161721992558,temporal,test,27698,M8
+ARX (ridge),ip,27711,26915.23778914143,0.08890554520433382,temporal,test,27711,M8
+A+B: transformer circuit + NBI,ip,27711,22661.07540953481,0.07485333326737373,temporal,test,27711,M8
+A+B adaptive (Lyapunov observer),ip,27711,23854.161698503478,0.07879429740923125,temporal,test,27711,M8
+A+B fully adaptive (coupling + resistance),ip,27711,24936.467694156614,0.08236933565987903,temporal,test,27711,M8
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,27711,23297.485178026047,0.07695550148466154,temporal,test,27711,M8
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,27711,21147.856580317817,0.06985491764574857,temporal,test,27711,M8
+ARX (ridge),ip,27775,27247.1607597815,0.09000194245342306,temporal,test,27775,M8
+A+B: transformer circuit + NBI,ip,27775,29773.197798808476,0.09834586651311082,temporal,test,27775,M8
+A+B adaptive (Lyapunov observer),ip,27775,29704.755375511675,0.09811978970836631,temporal,test,27775,M8
+A+B fully adaptive (coupling + resistance),ip,27775,30097.448711178582,0.09941692166681625,temporal,test,27775,M8
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,27775,15871.821118378028,0.05242728750790912,temporal,test,27775,M8
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,27775,15216.668832271378,0.0502632096110504,temporal,test,27775,M8
+ARX (ridge),ip,27781,27408.167851688133,0.0905337758854687,temporal,test,27781,M8
+A+B: transformer circuit + NBI,ip,27781,28610.545741521346,0.0945054317435635,temporal,test,27781,M8
+A+B adaptive (Lyapunov observer),ip,27781,28762.030575473043,0.09500581156031167,temporal,test,27781,M8
+A+B fully adaptive (coupling + resistance),ip,27781,29185.342904621197,0.09640408319028836,temporal,test,27781,M8
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,27781,20194.42578166106,0.06670557578842416,temporal,test,27781,M8
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,27781,18077.237187463965,0.05971214672262455,temporal,test,27781,M8
+ARX (ridge),ip,27802,27400.73559139483,0.09050922588302573,temporal,test,27802,M8
+A+B: transformer circuit + NBI,ip,27802,35343.06843574283,0.11674408352214047,temporal,test,27802,M8
+A+B adaptive (Lyapunov observer),ip,27802,38197.48041581774,0.12617268509402488,temporal,test,27802,M8
+A+B fully adaptive (coupling + resistance),ip,27802,38275.40391466034,0.12643007948166152,temporal,test,27802,M8
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,27802,26765.3817956496,0.0884105457208478,temporal,test,27802,M8
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,27802,27224.18376774031,0.08992604559452919,temporal,test,27802,M8
+ARX (ridge),ip,27849,19042.32011318005,0.06289997751016443,temporal,test,27849,M8
+A+B: transformer circuit + NBI,ip,27849,21209.48906278059,0.07005850007361253,temporal,test,27849,M8
+A+B adaptive (Lyapunov observer),ip,27849,24869.165726237938,0.0821470259705495,temporal,test,27849,M8
+A+B fully adaptive (coupling + resistance),ip,27849,24855.412379620437,0.08210159635967286,temporal,test,27849,M8
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,27849,12907.696982271118,0.0426362882814328,temporal,test,27849,M8
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,27849,10691.563430694427,0.03531602742429002,temporal,test,27849,M8
+ARX (ridge),ip,27855,17138.66144599615,0.05661187361099622,temporal,test,27855,M8
+A+B: transformer circuit + NBI,ip,27855,19720.465005526523,0.06514000384223426,temporal,test,27855,M8
+A+B adaptive (Lyapunov observer),ip,27855,24418.615230194147,0.0806587821063613,temporal,test,27855,M8
+A+B fully adaptive (coupling + resistance),ip,27855,24540.547844874538,0.08106154598573982,temporal,test,27855,M8
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,27855,15727.936981080391,0.05195201406715719,temporal,test,27855,M8
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,27855,12645.778181843722,0.04177112654912007,temporal,test,27855,M8
+ARX (ridge),ip,27858,28753.06207590895,0.09497618710186707,temporal,test,27858,M8
+A+B: transformer circuit + NBI,ip,27858,34975.57193923069,0.11553018094995975,temporal,test,27858,M8
+A+B adaptive (Lyapunov observer),ip,27858,36751.50394442655,0.12139638225959343,temporal,test,27858,M8
+A+B fully adaptive (coupling + resistance),ip,27858,37445.29463041058,0.12368808927248795,temporal,test,27858,M8
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,27858,14414.744909368892,0.04761432037824538,temporal,test,27858,M8
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,27858,14615.255840936221,0.04827664161910078,temporal,test,27858,M8
+ARX (ridge),ip,28054,22455.023519174985,0.07417270931018118,temporal,test,28054,M8
+A+B: transformer circuit + NBI,ip,28054,41972.37918586399,0.13864180893648737,temporal,test,28054,M8
+A+B adaptive (Lyapunov observer),ip,28054,40510.07168757019,0.1338115619808151,temporal,test,28054,M8
+A+B fully adaptive (coupling + resistance),ip,28054,40807.5072077514,0.13479404139608198,temporal,test,28054,M8
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,28054,14350.837727023483,0.04740322423510881,temporal,test,28054,M8
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,28054,10839.484772990658,0.03580463643035679,temporal,test,28054,M8
+ARX (ridge),ip,28084,21667.326126910753,0.07157081269444567,temporal,test,28084,M8
+A+B: transformer circuit + NBI,ip,28084,24615.39516342697,0.08130877923387672,temporal,test,28084,M8
+A+B adaptive (Lyapunov observer),ip,28084,27229.086032380805,0.08994223859694714,temporal,test,28084,M8
+A+B fully adaptive (coupling + resistance),ip,28084,27261.408050690316,0.09004900364514859,temporal,test,28084,M8
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,28084,13363.262689768499,0.04414109823030841,temporal,test,28084,M8
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,28084,12512.6520441956,0.041331388585767265,temporal,test,28084,M8
+ARX (ridge),ip,28086,21649.03891353529,0.07151040696115248,temporal,test,28086,M8
+A+B: transformer circuit + NBI,ip,28086,23400.920535015863,0.07729716581914105,temporal,test,28086,M8
+A+B adaptive (Lyapunov observer),ip,28086,25902.873641874143,0.08556153661101462,temporal,test,28086,M8
+A+B fully adaptive (coupling + resistance),ip,28086,26732.915696347492,0.08830330474895952,temporal,test,28086,M8
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,28086,18836.200920373183,0.06221913124169994,temporal,test,28086,M8
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,28086,17534.261982678025,0.057918608542055175,temporal,test,28086,M8
+ARX (ridge),ip,28101,23060.061766642866,0.076171252131241,temporal,test,28101,M8
+A+B: transformer circuit + NBI,ip,28101,38519.622873903645,0.12723677566955552,temporal,test,28101,M8
+A+B adaptive (Lyapunov observer),ip,28101,37913.15809378238,0.12523352077185368,temporal,test,28101,M8
+A+B fully adaptive (coupling + resistance),ip,28101,38370.029916655425,0.1267426450389041,temporal,test,28101,M8
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,28101,14162.062904069571,0.04677966932962921,temporal,test,28101,M8
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,28101,15055.050192548768,0.049729356133987004,temporal,test,28101,M8
+ARX (ridge),ip,28119,21485.93025806149,0.07097163171212628,temporal,test,28119,M8
+A+B: transformer circuit + NBI,ip,28119,38642.85936469649,0.12764384647044685,temporal,test,28119,M8
+A+B adaptive (Lyapunov observer),ip,28119,38379.883566640696,0.12677519329766576,temporal,test,28119,M8
+A+B fully adaptive (coupling + resistance),ip,28119,38695.58893873533,0.1278180210984045,temporal,test,28119,M8
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,28119,18168.447684483424,0.06001343029401268,temporal,test,28119,M8
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,28119,18337.057982669172,0.060570378391767064,temporal,test,28119,M8
+ARX (ridge),ip,28243,17882.656052494145,0.059069412594600273,temporal,test,28243,M8
+A+B: transformer circuit + NBI,ip,28243,21930.98214058126,0.07244171273350215,temporal,test,28243,M8
+A+B adaptive (Lyapunov observer),ip,28243,26185.651858114794,0.08649560049273618,temporal,test,28243,M8
+A+B fully adaptive (coupling + resistance),ip,28243,25841.83190966764,0.0853599055303401,temporal,test,28243,M8
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,28243,15631.26493384395,0.0516326900792769,temporal,test,28243,M8
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,28243,13376.716589711892,0.044185538718591016,temporal,test,28243,M8
+ARX (ridge),ip,28260,34450.01840217394,0.11379418946022649,temporal,test,28260,M8
+A+B: transformer circuit + NBI,ip,28260,44292.60465229955,0.14630590284888279,temporal,test,28260,M8
+A+B adaptive (Lyapunov observer),ip,28260,43472.528147059675,0.14359705259168645,temporal,test,28260,M8
+A+B fully adaptive (coupling + resistance),ip,28260,42461.98607286869,0.1402590626113745,temporal,test,28260,M8
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,28260,29445.57545009947,0.09726367493965017,temporal,test,28260,M8
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,28260,29998.838882070966,0.09909119686037016,temporal,test,28260,M8
+ARX (ridge),ip,28632,31154.047107239327,0.10290704340379392,temporal,test,28632,M9
+A+B: transformer circuit + NBI,ip,28632,48663.76657521625,0.1607445839030073,temporal,test,28632,M9
+A+B adaptive (Lyapunov observer),ip,28632,49247.46093286643,0.16267262427575552,temporal,test,28632,M9
+A+B fully adaptive (coupling + resistance),ip,28632,49782.01315720843,0.16443833993904003,temporal,test,28632,M9
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,28632,35738.07596316679,0.1180488596441486,temporal,test,28632,M9
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,28632,35764.74621147303,0.11813695594799614,temporal,test,28632,M9
+ARX (ridge),ip,28647,29188.82803717896,0.09641559516772599,temporal,test,28647,M9
+A+B: transformer circuit + NBI,ip,28647,34865.483298427076,0.1151665397030153,temporal,test,28647,M9
+A+B adaptive (Lyapunov observer),ip,28647,35186.301830756944,0.11622625712969722,temporal,test,28647,M9
+A+B fully adaptive (coupling + resistance),ip,28647,34937.71778223012,0.11540514231969565,temporal,test,28647,M9
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,28647,22314.421420347044,0.0737082769930268,temporal,test,28647,M9
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,28647,21763.36252824562,0.07188803703728923,temporal,test,28647,M9
+ARX (ridge),ip,28744,21572.376351202965,0.07125717765831993,temporal,test,28744,M9
+A+B: transformer circuit + NBI,ip,28744,27508.012117499056,0.09086357824341137,temporal,test,28744,M9
+A+B adaptive (Lyapunov observer),ip,28744,28714.689279913502,0.09484943532000593,temporal,test,28744,M9
+A+B fully adaptive (coupling + resistance),ip,28744,29233.53922226392,0.09656328371195702,temporal,test,28744,M9
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,28744,16952.85125835799,0.05599811139325521,temporal,test,28744,M9
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,28744,15367.409475712318,0.050761131241710326,temporal,test,28744,M9
+ARX (ridge),ip,28834,19502.716858685162,0.06442074518794236,temporal,test,28834,M9
+A+B: transformer circuit + NBI,ip,28834,30575.25550659791,0.10099519765983864,temporal,test,28834,M9
+A+B adaptive (Lyapunov observer),ip,28834,31248.792667908063,0.10322000388339045,temporal,test,28834,M9
+A+B fully adaptive (coupling + resistance),ip,28834,31507.893891377433,0.10407585868638786,temporal,test,28834,M9
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,28834,12118.2128220742,0.040028489671501535,temporal,test,28834,M9
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,28834,12005.203566171764,0.03965520114297902,temporal,test,28834,M9
+ARX (ridge),ip,28861,38950.193135959445,0.12865902146937852,temporal,test,28861,M9
+A+B: transformer circuit + NBI,ip,28861,36135.356769986916,0.11936114478932426,temporal,test,28861,M9
+A+B adaptive (Lyapunov observer),ip,28861,36486.630488803574,0.12052146080555311,temporal,test,28861,M9
+A+B fully adaptive (coupling + resistance),ip,28861,37999.067060418536,0.12551729249910215,temporal,test,28861,M9
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,28861,23752.44470983946,0.07845830913357255,temporal,test,28861,M9
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,28861,24051.583303385687,0.07944641408583919,temporal,test,28861,M9
+ARX (ridge),ip,28867,33103.81125230864,0.10934744143019301,temporal,test,28867,M9
+A+B: transformer circuit + NBI,ip,28867,36853.51851239809,0.12173335348962111,temporal,test,28867,M9
+A+B adaptive (Lyapunov observer),ip,28867,38547.97235251983,0.12733041875279244,temporal,test,28867,M9
+A+B fully adaptive (coupling + resistance),ip,28867,39584.0015731954,0.13075259705318043,temporal,test,28867,M9
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,28867,18793.343684440628,0.062077566602502444,temporal,test,28867,M9
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,28867,19061.419064400572,0.06296306454972152,temporal,test,28867,M9
+ARX (ridge),ip,29261,23808.216644746946,0.07864253318980774,temporal,test,29261,M9
+A+B: transformer circuit + NBI,ip,29261,33260.355506377644,0.10986453336026043,temporal,test,29261,M9
+A+B adaptive (Lyapunov observer),ip,29261,34738.46478049857,0.11474697623209416,temporal,test,29261,M9
+A+B fully adaptive (coupling + resistance),ip,29261,34931.4764608517,0.11538452618825774,temporal,test,29261,M9
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,29261,13473.453222680315,0.044505076043977715,temporal,test,29261,M9
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,29261,13164.283552994297,0.04348383676459938,temporal,test,29261,M9
+ARX (ridge),ip,29410,21625.634221808818,0.07143309733845538,temporal,test,29410,M9
+A+B: transformer circuit + NBI,ip,29410,26162.732930839247,0.08641989543150305,temporal,test,29410,M9
+A+B adaptive (Lyapunov observer),ip,29410,27624.09796872866,0.09124702928237045,temporal,test,29410,M9
+A+B fully adaptive (coupling + resistance),ip,29410,28379.567273783487,0.09374247112008424,temporal,test,29410,M9
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,29410,15988.884407085228,0.05281396718681297,temporal,test,29410,M9
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,29410,15612.29368551815,0.0515700248638021,temporal,test,29410,M9
+ARX (ridge),ip,29417,25894.51283571352,0.08553391946581676,temporal,test,29417,M9
+A+B: transformer circuit + NBI,ip,29417,40715.985575463,0.13449173009271043,temporal,test,29417,M9
+A+B adaptive (Lyapunov observer),ip,29417,39961.58625296124,0.1319998225868493,temporal,test,29417,M9
+A+B fully adaptive (coupling + resistance),ip,29417,40292.269285607166,0.13309212411275553,temporal,test,29417,M9
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,29417,20108.043966514626,0.06642024216323018,temporal,test,29417,M9
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,29417,19839.091427976782,0.06553184681409292,temporal,test,29417,M9
+ARX (ridge),ip,29430,39062.46860099347,0.1290298861635759,temporal,test,29430,M9
+A+B: transformer circuit + NBI,ip,29430,44738.80532574003,0.147779778519369,temporal,test,29430,M9
+A+B adaptive (Lyapunov observer),ip,29430,43690.45185972199,0.14431689116933452,temporal,test,29430,M9
+A+B fully adaptive (coupling + resistance),ip,29430,44136.94989796134,0.14579174908563167,temporal,test,29430,M9
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,29430,29132.556353496842,0.09622972035745986,temporal,test,29430,M9
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,29430,30572.236011538673,0.1009852237611651,temporal,test,29430,M9
+ARX (ridge),ip,29520,16917.012249958436,0.05587972913684317,temporal,test,29520,M9
+A+B: transformer circuit + NBI,ip,29520,26270.39363000752,0.08677551677996079,temporal,test,29520,M9
+A+B adaptive (Lyapunov observer),ip,29520,27362.187681812997,0.09038189567161505,temporal,test,29520,M9
+A+B fully adaptive (coupling + resistance),ip,29520,27788.508523867054,0.09179010492437066,temporal,test,29520,M9
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,29520,16052.856625107932,0.05302527815370078,temporal,test,29520,M9
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,29520,14782.450726325264,0.048828914370964996,temporal,test,29520,M9
+ARX (ridge),ip,29564,20840.73368320216,0.06884043919949766,temporal,test,29564,M9
+A+B: transformer circuit + NBI,ip,29564,30499.429914754208,0.10074473301092421,temporal,test,29564,M9
+A+B adaptive (Lyapunov observer),ip,29564,30489.735249099405,0.10071270990407424,temporal,test,29564,M9
+A+B fully adaptive (coupling + resistance),ip,29564,30907.12533808322,0.1020914193813861,temporal,test,29564,M9
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,29564,12526.359982362175,0.041376668204913654,temporal,test,29564,M9
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,29564,12581.071234192177,0.04155738864702397,temporal,test,29564,M9
+ARX (ridge),ip,29567,28311.80158163948,0.09351862967185291,temporal,test,29567,M9
+A+B: transformer circuit + NBI,ip,29567,33136.62757633567,0.10945583925309474,temporal,test,29567,M9
+A+B adaptive (Lyapunov observer),ip,29567,30581.531586092042,0.10101592860316312,temporal,test,29567,M9
+A+B fully adaptive (coupling + resistance),ip,29567,30599.865672557262,0.1010764891661343,temporal,test,29567,M9
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,29567,12086.6598694904,0.03992426497639589,temporal,test,29567,M9
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,29567,12589.876732032511,0.04158647468343292,temporal,test,29567,M9
+ARX (ridge),ip,29633,29218.18837737842,0.09651257729633535,temporal,test,29633,M9
+A+B: transformer circuit + NBI,ip,29633,34398.815956813385,0.11362505919445519,temporal,test,29633,M9
+A+B adaptive (Lyapunov observer),ip,29633,30991.751116125743,0.10237095252146658,temporal,test,29633,M9
+A+B fully adaptive (coupling + resistance),ip,29633,31147.80869641391,0.10288643688640078,temporal,test,29633,M9
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,29633,19697.891946787095,0.06506544124279225,temporal,test,29633,M9
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,29633,19672.74937165753,0.06498239109970057,temporal,test,29633,M9
+ARX (ridge),ip,29641,22080.79316054082,0.07293656366186717,temporal,test,29641,M9
+A+B: transformer circuit + NBI,ip,29641,41664.86581822441,0.13762604070059806,temporal,test,29641,M9
+A+B adaptive (Lyapunov observer),ip,29641,39866.93052765283,0.131687158848517,temporal,test,29641,M9
+A+B fully adaptive (coupling + resistance),ip,29641,39817.05870912733,0.13152242386638244,temporal,test,29641,M9
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,29641,11970.219344082878,0.03953964238913377,temporal,test,29641,M9
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,29641,11847.922010746433,0.039135673782856054,temporal,test,29641,M9
+ARX (ridge),ip,29643,22719.46777234642,0.07504621303652924,temporal,test,29643,M9
+A+B: transformer circuit + NBI,ip,29643,40385.71054030888,0.1334007762509575,temporal,test,29643,M9
+A+B adaptive (Lyapunov observer),ip,29643,39088.07789995695,0.12911447797377973,temporal,test,29643,M9
+A+B fully adaptive (coupling + resistance),ip,29643,39274.53420274466,0.12973037441823965,temporal,test,29643,M9
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,29643,12111.279861350067,0.0400055889392885,temporal,test,29643,M9
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,29643,12132.388710666284,0.04007531500939781,temporal,test,29643,M9
+ARX (ridge),ip,29646,12931.677094036659,0.04271549861304044,temporal,test,29646,M9
+A+B: transformer circuit + NBI,ip,29646,37521.47483660536,0.12393972527208733,temporal,test,29646,M9
+A+B adaptive (Lyapunov observer),ip,29646,37484.06732459864,0.12381616198515857,temporal,test,29646,M9
+A+B fully adaptive (coupling + resistance),ip,29646,37521.73071317139,0.12394057047530589,temporal,test,29646,M9
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,29646,11304.26428059783,0.03733988110652636,temporal,test,29646,M9
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,29646,11079.570051680077,0.03659767837799392,temporal,test,29646,M9
+ARX (ridge),ip,29747,41413.52269934887,0.13679581221842568,temporal,test,29747,M9
+A+B: transformer circuit + NBI,ip,29747,33042.589933322124,0.10914521714426008,temporal,test,29747,M9
+A+B adaptive (Lyapunov observer),ip,29747,37031.693087108404,0.12232189399705669,temporal,test,29747,M9
+A+B fully adaptive (coupling + resistance),ip,29747,37482.19053561267,0.12380996263632361,temporal,test,29747,M9
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,29747,32756.247561071228,0.10819938025738186,temporal,test,29747,M9
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,29747,30684.650217258975,0.10135654673912176,temporal,test,29747,M9
+ARX (ridge),ip,29762,32466.751416613755,0.10724312593188867,temporal,test,29762,M9
+A+B: transformer circuit + NBI,ip,29762,50588.790498876326,0.16710326082814417,temporal,test,29762,M9
+A+B adaptive (Lyapunov observer),ip,29762,48639.809234318585,0.1606654487873959,temporal,test,29762,M9
+A+B fully adaptive (coupling + resistance),ip,29762,49163.57117401606,0.16239552233052726,temporal,test,29762,M9
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,29762,27257.98713396685,0.09003770378338326,temporal,test,29762,M9
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,29762,22315.768010873126,0.0737127250074128,temporal,test,29762,M9
+ARX (ridge),ip,29843,23176.03366113289,0.07655432675197404,temporal,test,29843,M9
+A+B: transformer circuit + NBI,ip,29843,33228.08036626195,0.10975792315859655,temporal,test,29843,M9
+A+B adaptive (Lyapunov observer),ip,29843,36749.101900931535,0.12138844790700841,temporal,test,29843,M9
+A+B fully adaptive (coupling + resistance),ip,29843,37554.62300642134,0.12404921923729406,temporal,test,29843,M9
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,29843,14433.081995354114,0.047674890849134274,temporal,test,29843,M9
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,29843,14512.416046470496,0.04793694452753856,temporal,test,29843,M9
+ARX (ridge),ip,29915,22760.79968266035,0.07518273926934889,temporal,test,29915,M9
+A+B: transformer circuit + NBI,ip,29915,23181.431901280062,0.07657215804468594,temporal,test,29915,M9
+A+B adaptive (Lyapunov observer),ip,29915,27659.171549730287,0.09136288320369364,temporal,test,29915,M9
+A+B fully adaptive (coupling + resistance),ip,29915,28170.266406341856,0.09305111524660407,temporal,test,29915,M9
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,29915,15969.71073651143,0.052750633336698535,temporal,test,29915,M9
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,29915,14346.377687197066,0.04738849197543096,temporal,test,29915,M9
+ARX (ridge),ip,29946,25239.37604539861,0.08336989275415743,temporal,test,29946,M9
+A+B: transformer circuit + NBI,ip,29946,38063.4064098374,0.12572981616257445,temporal,test,29946,M9
+A+B adaptive (Lyapunov observer),ip,29946,37422.30387331092,0.12361214694529699,temporal,test,29946,M9
+A+B fully adaptive (coupling + resistance),ip,29946,37386.310840417726,0.12349325592014625,temporal,test,29946,M9
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,29946,13135.950089617232,0.04339024658238367,temporal,test,29946,M9
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,29946,12855.648964752792,0.04246436494898734,temporal,test,29946,M9
+ARX (ridge),ip,29983,23659.828228307066,0.07815238135949705,temporal,test,29983,M9
+A+B: transformer circuit + NBI,ip,29983,42284.79661399645,0.1396737761067963,temporal,test,29983,M9
+A+B adaptive (Lyapunov observer),ip,29983,40878.23917383119,0.13502768094468875,temporal,test,29983,M9
+A+B fully adaptive (coupling + resistance),ip,29983,41293.047481612644,0.13639786236561885,temporal,test,29983,M9
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,29983,12997.094318977977,0.04293158268016724,temporal,test,29983,M9
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,29983,11319.579228663635,0.03739046894893123,temporal,test,29983,M9
+ARX (ridge),ip,29994,22084.064317025037,0.07294736884044134,temporal,test,29994,M9
+A+B: transformer circuit + NBI,ip,29994,37877.63306602313,0.12511617564616398,temporal,test,29994,M9
+A+B adaptive (Lyapunov observer),ip,29994,39229.016849571075,0.12958002296558452,temporal,test,29994,M9
+A+B fully adaptive (coupling + resistance),ip,29994,39601.71900337722,0.13081112069700906,temporal,test,29994,M9
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,29994,12660.973479154543,0.041821319165010896,temporal,test,29994,M9
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,29994,11731.142404529803,0.03874993115480371,temporal,test,29994,M9
+ARX (ridge),ip,30040,23683.500576304068,0.07823057509575262,temporal,test,30040,M9
+A+B: transformer circuit + NBI,ip,30040,33078.57099167361,0.10926406861549093,temporal,test,30040,M9
+A+B adaptive (Lyapunov observer),ip,30040,34716.15304823255,0.11467327683782894,temporal,test,30040,M9
+A+B fully adaptive (coupling + resistance),ip,30040,34520.45374618101,0.11402684921637138,temporal,test,30040,M9
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,30040,12518.307536316252,0.04135006962489924,temporal,test,30040,M9
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,30040,11949.338800461208,0.039470670451029755,temporal,test,30040,M9
+ARX (ridge),ip,30074,22376.92500113632,0.07391473680478204,temporal,test,30074,M9
+A+B: transformer circuit + NBI,ip,30074,42039.58132781454,0.1388637888838993,temporal,test,30074,M9
+A+B adaptive (Lyapunov observer),ip,30074,42361.47553685181,0.13992705945118075,temporal,test,30074,M9
+A+B fully adaptive (coupling + resistance),ip,30074,42666.79263218158,0.14093557303122603,temporal,test,30074,M9
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,30074,14766.698899023197,0.04877688344316024,temporal,test,30074,M9
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,30074,13246.891540253622,0.04375670480325687,temporal,test,30074,M9
+ARX (ridge),ip,30252,33237.83173102067,0.1097901335520975,temporal,test,30252,M9
+A+B: transformer circuit + NBI,ip,30252,30140.964218527446,0.09956066068692086,temporal,test,30252,M9
+A+B adaptive (Lyapunov observer),ip,30252,32649.27356114714,0.10784602719171524,temporal,test,30252,M9
+A+B fully adaptive (coupling + resistance),ip,30252,32655.291785483416,0.10786590639620046,temporal,test,30252,M9
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,30252,25937.381512378182,0.08567552189567147,temporal,test,30252,M9
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,30252,22854.532145368314,0.07549235331644301,temporal,test,30252,M9
+ARX (ridge),ip,30279,18258.866245163063,0.06031209796683025,temporal,test,30279,M9
+A+B: transformer circuit + NBI,ip,30279,30461.14101298293,0.10061825834575801,temporal,test,30279,M9
+A+B adaptive (Lyapunov observer),ip,30279,32502.51013650095,0.10736124298187673,temporal,test,30279,M9
+A+B fully adaptive (coupling + resistance),ip,30279,32247.73082588286,0.10651966418198873,temporal,test,30279,M9
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,30279,12610.968612482666,0.04165614470253125,temporal,test,30279,M9
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,30279,11666.291017820526,0.03853571614627158,temporal,test,30279,M9
+ARX (ridge),ip,30313,25321.772873427817,0.08364206329845779,temporal,test,30313,M9
+A+B: transformer circuit + NBI,ip,30313,26713.7398495033,0.08823996371025893,temporal,test,30313,M9
+A+B adaptive (Lyapunov observer),ip,30313,27379.327397617595,0.09043851102794936,temporal,test,30313,M9
+A+B fully adaptive (coupling + resistance),ip,30313,27788.142581511664,0.0917888961553873,temporal,test,30313,M9
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,30313,12410.803364193414,0.04099496531152857,temporal,test,30313,M9
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,30313,12227.722225109417,0.04039021759893508,temporal,test,30313,M9
+ARX (ridge),ip,30343,29959.197811934602,0.09896025575628009,temporal,test,30343,M9
+A+B: transformer circuit + NBI,ip,30343,29443.99548926807,0.09725845606399997,temporal,test,30343,M9
+A+B adaptive (Lyapunov observer),ip,30343,32125.787636608333,0.10611686537295198,temporal,test,30343,M9
+A+B fully adaptive (coupling + resistance),ip,30343,32558.163033827215,0.10754507383701369,temporal,test,30343,M9
+"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,30343,20294.4081001621,0.06703583415755938,temporal,test,30343,M9
+"A1 adaptive (Lyapunov observer), measured V_loop",ip,30343,19603.71750901329,0.06475436727791836,temporal,test,30343,M9
