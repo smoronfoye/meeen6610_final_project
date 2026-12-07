@@ -1,4 +1,0 @@
-/usr/local/lib/python3.13/site-packages/numpy/lib/_nanfunctions_impl.py:1215: RuntimeWarning: All-NaN slice encountered
-  return fnb._ureduce(a, func=_nanmedian, keepdims=keepdims,
-/home/user/meeen6610_final_project/src/ipctrl/models/equilibrium.py:163: RuntimeWarning: Mean of empty slice
-  Y.append(np.concatenate([np.nanmean(tg[k], 1) for k in EQ_OUTPUTS], 1))
