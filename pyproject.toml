@@ -1,0 +1,8 @@
+[project]
+name = "ipctrl"
+version = "0.1.0"
+description = "Physics-informed adaptive control of MAST plasma current (MEEE6610 final project)"
+requires-python = ">=3.10"
+
+[tool.setuptools.packages.find]
+where = ["src"]

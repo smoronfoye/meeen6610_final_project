@@ -1,0 +1,13 @@
+# data is re-downloadable; keep only small metadata/selection tables
+data/cache/
+data/processed/
+data/metadata/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+report/*.aux
+report/*.log
+report/*.out
+report/*.bbl
+report/*.blg
