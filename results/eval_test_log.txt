@@ -1,0 +1,240 @@
+[random] 300 train shots (115835 windows), 100 test shots (39460 windows)  [3s]
+  fitted Mean                                                           0.0s
+  fitted Persistence                                                    0.0s
+  fitted ARX (ridge)                                                    1.9s
+  fitted B: linear circuit                                              0.3s
+  fitted B: circuit + NBI                                               0.3s
+  fitted A+B: transformer circuit                                       0.4s
+  fitted A+B: transformer circuit + NBI                                 0.4s
+  fitted A0: plasma circuit (constant L_p, R_p), measured V_loop        0.0s
+  fitted A1: plasma circuit (+ NBI-dependent resistance), measured V_loop   0.0s
+  fitted A2: plasma circuit (+ NBI + l_i-dependent inductance), measured V_loop   0.0s
+                                       all                                         plasma                                       
+signal                                  ip sol_current coil_current mean_currents      ip sol_current coil_current mean_currents
+Mean                                0.9032      1.0381       1.0630        1.0014  0.8992      0.9710       1.0537        0.9746
+Persistence                         0.2833      0.1544       0.2413        0.2263  0.1430      0.1553       0.1199        0.1394
+ARX (ridge)                         0.2294      0.0711       0.2184        0.1729  0.0907      0.0658       0.1009        0.0858
+B: linear circuit                   0.5275      0.0267       0.2392        0.2645  0.1389      0.0112       0.0983        0.0828
+B: circuit + NBI                    0.5302      0.0267       0.2392        0.2654  0.1386      0.0112       0.0983        0.0827
+A+B: transformer circuit            0.2236      0.0275       0.2397        0.1636  0.0654      0.0113       0.0985        0.0584
+A+B: transformer circuit + NBI      0.2223      0.0275       0.2397        0.1632  0.0644      0.0113       0.0985        0.0581
+A0: plasma circuit (constant L_p,   0.2391         NaN          NaN           NaN  0.0699         NaN          NaN           NaN
+A1: plasma circuit (+ NBI-dependen  0.2363         NaN          NaN           NaN  0.0676         NaN          NaN           NaN
+A2: plasma circuit (+ NBI + l_i-de  0.2356         NaN          NaN           NaN  0.0651         NaN          NaN           NaN
+{
+ "A0: plasma circuit (constant L_p, R_p), measured V_loop": {
+  "L_p_uH": 0.5815169424440211,
+  "R_p_uOhm": 1.797678361966576,
+  "tau_LR_ms": 323.48219500615716
+ },
+ "A1: plasma circuit (+ NBI-dependent resistance), measured V_loop": {
+  "L_p_uH": 0.568650547746899,
+  "R_p_uOhm": 2.4702119587249327,
+  "tau_LR_ms": 230.20313934534732
+ },
+ "A2: plasma circuit (+ NBI + l_i-dependent inductance), measured V_loop": {
+  "L_p_uH": 0.6124891760842343,
+  "R_p_uOhm": 2.801776878410034,
+  "tau_LR_ms": 218.60740617997126
+ },
+ "B: linear circuit": {
+  "n_train_rows": [
+   356680,
+   223116
+  ],
+  "slowest_tau_ms": 321644.42067953944,
+  "fastest_tau_ms": 154.7020411909632,
+  "n_unstable_eig": 4,
+  "max_real_eig": 1.4262492390096861
+ },
+ "B: circuit + NBI": {
+  "n_train_rows": [
+   356680,
+   223116
+  ],
+  "slowest_tau_ms": 1006690.5308876919,
+  "fastest_tau_ms": 166.31196794320212,
+  "n_unstable_eig": 4,
+  "max_real_eig": 1.9027596664131734
+ },
+ "A+B: transformer circuit (plasma eq.)": {
+  "m_solenoid": -20.427495310800328,
+  "m_coils": [
+   0.8271,
+   -2.3783,
+   -3.701,
+   -1.8121,
+   -33.96,
+   22.5485,
+   -3.319,
+   -6.0065,
+   -4.9174,
+   -33.5873
+  ],
+  "r_per_s": 0.7852180730207394,
+  "theta_nbi": [
+   0.0,
+   0.0
+  ]
+ },
+ "A+B: transformer circuit": {
+  "n_train_rows": [
+   356680,
+   223116
+  ],
+  "slowest_tau_ms": 321644.42067953944,
+  "fastest_tau_ms": 154.7020411909632,
+  "n_unstable_eig": 4,
+  "max_real_eig": 1.4262492390096861
+ },
+ "A+B: transformer circuit + NBI (plasma eq.)": {
+  "m_solenoid": -21.129677517430142,
+  "m_coils": [
+   0.5429,
+   -2.6496,
+   -3.6037,
+   -1.6142,
+   -33.9298,
+   22.5358,
+   -3.0512,
+   -6.101,
+   -4.5775,
+   -33.3657
+  ],
+  "r_per_s": 1.2704246633617053,
+  "theta_nbi": [
+   2.7782802322561313,
+   -0.07159594407881921
+  ]
+ },
+ "A+B: transformer circuit + NBI": {
+  "n_train_rows": [
+   356680,
+   223116
+  ],
+  "slowest_tau_ms": 1006690.5308876919,
+  "fastest_tau_ms": 166.31196794320212,
+  "n_unstable_eig": 4,
+  "max_real_eig": 1.9027596664131734
+ }
+}
+[temporal] 300 train shots (115815 windows), 100 test shots (40590 windows)  [2s]
+  fitted Mean                                                           0.0s
+  fitted Persistence                                                    0.0s
+  fitted ARX (ridge)                                                    1.6s
+  fitted B: linear circuit                                              0.2s
+  fitted B: circuit + NBI                                               0.3s
+  fitted A+B: transformer circuit                                       0.3s
+  fitted A+B: transformer circuit + NBI                                 0.4s
+  fitted A0: plasma circuit (constant L_p, R_p), measured V_loop        0.0s
+  fitted A1: plasma circuit (+ NBI-dependent resistance), measured V_loop   0.0s
+  fitted A2: plasma circuit (+ NBI + l_i-dependent inductance), measured V_loop   0.0s
+                                       all                                         plasma                                       
+signal                                  ip sol_current coil_current mean_currents      ip sol_current coil_current mean_currents
+Mean                                0.7176      0.9649       0.9065        0.8630  0.6851      0.9055       0.8970        0.8292
+Persistence                         0.2577      0.1387       0.1835        0.1933  0.1253      0.1400       0.0975        0.1210
+ARX (ridge)                         0.1661      0.0273       0.1057        0.0997  0.0880      0.0250       0.0862        0.0664
+B: linear circuit                   0.4779      0.0227       0.2008        0.2338  0.1125      0.0157       0.1117        0.0800
+B: circuit + NBI                    0.4821      0.0227       0.2007        0.2352  0.1169      0.0157       0.1116        0.0814
+A+B: transformer circuit            0.2195      0.0247       0.2001        0.1481  0.1172      0.0164       0.1121        0.0819
+A+B: transformer circuit + NBI      0.2165      0.0247       0.2000        0.1471  0.1101      0.0164       0.1120        0.0795
+A0: plasma circuit (constant L_p,   0.2187         NaN          NaN           NaN  0.0628         NaN          NaN           NaN
+A1: plasma circuit (+ NBI-dependen  0.2187         NaN          NaN           NaN  0.0597         NaN          NaN           NaN
+A2: plasma circuit (+ NBI + l_i-de  0.2179         NaN          NaN           NaN  0.0583         NaN          NaN           NaN
+{
+ "A0: plasma circuit (constant L_p, R_p), measured V_loop": {
+  "L_p_uH": 0.5441815310435676,
+  "R_p_uOhm": 1.642722443582982,
+  "tau_LR_ms": 331.26809289622906
+ },
+ "A1: plasma circuit (+ NBI-dependent resistance), measured V_loop": {
+  "L_p_uH": 0.5340768273096508,
+  "R_p_uOhm": 2.159368575331362,
+  "tau_LR_ms": 247.33009149570262
+ },
+ "A2: plasma circuit (+ NBI + l_i-dependent inductance), measured V_loop": {
+  "L_p_uH": 0.5447072409537683,
+  "R_p_uOhm": 2.220311892900509,
+  "tau_LR_ms": 245.3291551945835
+ },
+ "B: linear circuit": {
+  "n_train_rows": [
+   319590,
+   221546
+  ],
+  "slowest_tau_ms": 2245.655067337407,
+  "fastest_tau_ms": 167.84397082945998,
+  "n_unstable_eig": 6,
+  "max_real_eig": 3.784210981713057
+ },
+ "B: circuit + NBI": {
+  "n_train_rows": [
+   319590,
+   221546
+  ],
+  "slowest_tau_ms": 1715.2838988527028,
+  "fastest_tau_ms": 184.3038198399985,
+  "n_unstable_eig": 6,
+  "max_real_eig": 3.76117206317007
+ },
+ "A+B: transformer circuit (plasma eq.)": {
+  "m_solenoid": -22.176300994277675,
+  "m_coils": [
+   -2.7233,
+   1.7491,
+   -3.2256,
+   -2.2392,
+   -26.8194,
+   15.2326,
+   -4.5329,
+   -2.7564,
+   -0.9248,
+   -41.0265
+  ],
+  "r_per_s": 0.6119152315489969,
+  "theta_nbi": [
+   0.0,
+   0.0
+  ]
+ },
+ "A+B: transformer circuit": {
+  "n_train_rows": [
+   319590,
+   221546
+  ],
+  "slowest_tau_ms": 2245.655067337407,
+  "fastest_tau_ms": 167.84397082945998,
+  "n_unstable_eig": 6,
+  "max_real_eig": 3.784210981713057
+ },
+ "A+B: transformer circuit + NBI (plasma eq.)": {
+  "m_solenoid": -22.724077325197815,
+  "m_coils": [
+   -2.9964,
+   0.2756,
+   -2.5969,
+   -1.5857,
+   -26.7049,
+   15.1123,
+   -4.3828,
+   -2.4681,
+   -0.9092,
+   -40.4261
+  ],
+  "r_per_s": 1.1233707315938841,
+  "theta_nbi": [
+   3.6103564554168064,
+   -0.06784975271275677
+  ]
+ },
+ "A+B: transformer circuit + NBI": {
+  "n_train_rows": [
+   319590,
+   221546
+  ],
+  "slowest_tau_ms": 1715.2838988527028,
+  "fastest_tau_ms": 184.3038198399985,
+  "n_unstable_eig": 6,
+  "max_real_eig": 3.76117206317007
+ }
+}

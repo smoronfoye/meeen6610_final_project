@@ -1,0 +1,59 @@
+# Findings log (input for the IEEE report)
+
+## Data (Day 1)
+- Source: TokaMark v1 zarr stores (`s3.echo.stfc.ac.uk/mast/tokamark/v1/<shot>.zarr`), FAIR-MAST derived.
+- 889 shots: 300/50/100 train/val/test per protocol (random, temporal), sampled from the
+  official TokaMark splits among shots having all required signals. All passed quality checks.
+- Common grid: 4 kHz (pf_active/summary time base). Loop voltage V = -dψ/dt of flux loop
+  AMB_FL/CC03 (total flux in Wb, no 2π), Savitzky-Golay 2 ms; agrees with EFIT loop voltage.
+- Sign convention: positive Ip is driven by a *falling* solenoid current (u_B = -dI_sol/dt).
+- Plasma window: Ip > 100 kA until 5 ms before the current quench (dIp/dt < -20 MA/s).
+
+## Benchmark protocol (Day 2)
+- Task 2-1 (markovian): 5 ms input (magnetics, currents), actuators (4 coil voltages P1/P2/P4/P5
+  + NBI) over input+output, 25 ms output, 1 ms stride. Windows require every output signal to
+  have ≥1 valid sample → equilibrium availability restricts windows to the EFIT-converged plasma phase.
+- NRMSE: per-window RMSE → per-shot RMS over windows → divide by TokaMark global σ → mean over shots.
+- Check: our Mean baseline (TokaMark constants) gives Ip 0.90-0.94 (published 0.979, random) and
+  0.72-0.80 (published 0.773, temporal) → protocol reproduced up to subset sampling.
+- Loop voltage is a diagnostic: its future is NOT available in Task 2-1. Model A is therefore
+  evaluated with measured V_loop over the horizon (controller setting, labelled non-compliant).
+
+## Models
+- Model B state-space (dx/dt = A x + B V + c, plasma row free): poor for Ip (worse than persistence).
+- P3 coils have no measured supply voltage → undriven; holding them (persistence) fixes coil error.
+- A+B transformer model: coil rows of B + dIp/dt = m^T dx_c/dt - r Ip + c + θ^T[P, P Ip].
+  Equivalent to model A with the flux linkage ψ = Σ M_pj I_j + L_p Ip substituted.
+- Model A fit (random train): L_p ≈ 0.58 µH, R_p ≈ 1.8 µΩ (A0), τ = L/R ≈ 0.32 s; NBI term lowers
+  R_p (A1: 2.47 µΩ ohmic → ~1.7 µΩ at 1.4 MW). Solenoid coupling m_sol ≈ -20.
+- Upper/lower coil coupling coefficients are collinear → individual values not interpretable.
+
+## Key results (validation)
+- Termination (current quench) windows: ~10% of windows, 77-93% of every model's squared Ip error.
+  → report both "all windows" (official) and "plasma phase" scores.
+- Ip plasma-phase NRMSE: persistence 0.150/0.139, ARX 0.090/0.119, A+B 0.064/0.079 (random/temporal).
+- Solenoid NRMSE (all windows) 0.024/0.030 vs published CNN+LSTM 0.088/0.200.
+- PF coils ≈ ARX in plasma phase; worse on all windows (termination couples into coils).
+- Equilibrium (15 outputs): ridge 0.49/0.46 → gradient-boosted trees 0.38/0.43 (Mean ≈ 1.05).
+- Full Task 2-1 (A+B + GBT eq.), all windows: 0.340 random (CNN 0.275, CNN+LSTM 0.220),
+  0.384 temporal (CNN 1.757, CNN+LSTM 0.560). Better than both CNNs on the temporal split.
+
+## Online adaptation on real data (Q9)
+- Lyapunov series-parallel observer; gains chosen on random val (Γ=10, a_m=200).
+- 25 ms Ip forecasts: adaptive beats fixed by ~3% (random, p<1e-3, 66-72% of shots);
+  ~0-2% on temporal. At 100-200 ms horizons a frozen estimate is not better (params keep drifting).
+- Resistance tracking with an ohmic (no-NBI) prior: no significant NBI vs ohmic difference
+  (p≈0.4-0.8 for all gains) — within-shot parameters are not identifiable: Ip ≈ const in
+  flat-top (Ip and offset regressors collinear, no persistent excitation). Matches theory: the
+  Lyapunov law guarantees tracking-error convergence, not parameter convergence.
+- With the A1 prior (has NBI term) the drop appears in 100% of shots — but that is the prior.
+  Do not claim it as an online finding.
+
+## Controller (Day 3-4)
+- CE feedback linearisation + Lyapunov adaptation (σ-mod, projection, freeze on saturation).
+- Plant for simulation: A2 (li-dependent inductance, NBI resistance) driven by measured li(t),
+  P_NBI(t) of real shots, disturbance = A2 identification residual on that shot, references =
+  programmed MAST Ip references. Controller knows only nominal A1. Scenarios: nominal, drift
+  (R ×2 ramp), step (R ×1.8).
+- Smoke test: adaptive ~2x lower RMS error than PID / fixed-parameter, but higher control
+  activity → tune all controllers under an equal activity budget before comparing.

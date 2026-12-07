@@ -179,19 +179,23 @@ class TransformerModelAB(CircuitModelB):
         self.th = self.Wt[IDX_IP + 2:] if self.use_nbi else np.zeros(2)
         return self
 
-    def simulate(self, x0, V, P):
+    def simulate(self, x0, V, P, w=None, m=None):
+        """w: optional per-window plasma-row parameters (n, 4) = [r, c0, th_p, th_pIp];
+        m: optional per-window coupling vectors (n, 11)."""
         n, T = V.shape[:2]
         xs = x0 / X_SCALE
         out = np.empty((n, T, N_X))
         h = DT / self.n_sub
         Ac, Bc, cc = self.A[:IDX_IP], self.B[:IDX_IP], self.c[:IDX_IP]
+        r, c0, t0, t1 = (self.r, self.c0, self.th[0], self.th[1]) if w is None else w.T
         for t in range(T):
             v = np.nan_to_num(V[:, t] / V_SCALE)
             p = np.nan_to_num(P[:, t] / P_SCALE)
             for _ in range(self.n_sub):
                 xd_c = xs @ Ac.T + v @ Bc.T + cc
                 ip = xs[:, IDX_IP]
-                dip = xd_c @ self.m + self.r * ip + self.c0 + self.th[0] * p + self.th[1] * p * ip
+                coup = xd_c @ self.m if m is None else np.einsum("ij,ij->i", xd_c, m)
+                dip = coup + r * ip + c0 + t0 * p + t1 * p * ip
                 xs[:, :IDX_IP] += h * xd_c
                 xs[:, IDX_IP] += h * dip
             out[:, t] = xs

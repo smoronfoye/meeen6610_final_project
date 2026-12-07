@@ -1,0 +1,184 @@
+"""Closed-loop comparison: PID vs fixed-parameter vs Lyapunov adaptive controller.
+
+Plant: identified model A2 driven by each shot's measured l_i(t), P_NBI(t) and
+identification residual (see ipctrl/control/plant.py); reference: the shot's
+programmed MAST plasma-current reference. Controllers only know nominal model A1.
+
+Tuning (training shots, nominal scenario): each controller family is swept over
+its gains, giving an error-vs-activity Pareto front. All three are then compared
+on the test shots at the same control-activity budget (RMS dV/dt).
+
+Usage:  python scripts/08_closed_loop.py [--n-tune 30] [--budget 0.5]
+Outputs: results/closed_loop_tuning.csv, results/closed_loop_test.csv,
+         figures/fig_pareto.png, figures/fig_closed_loop_example.png
+"""
+
+from __future__ import annotations
+
+import argparse
+import itertools
+import sys
+from concurrent.futures import ProcessPoolExecutor
+from pathlib import Path
+
+import matplotlib
+
+matplotlib.use("Agg")
+import matplotlib.pyplot as plt  # noqa: E402
+import numpy as np  # noqa: E402
+import pandas as pd  # noqa: E402
+from scipy.stats import wilcoxon  # noqa: E402
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "src"))
+from ipctrl.control.adaptive import CEController, NominalModel, PIDController  # noqa: E402
+from ipctrl.control.plant import make_plant, metrics, simulate  # noqa: E402
+from ipctrl.data.preprocess import ShotData  # noqa: E402
+from ipctrl.models.circuit import PlasmaModelA  # noqa: E402
+
+FIG, RES = ROOT / "figures", ROOT / "results"
+plt.rcParams.update({"font.size": 9, "axes.grid": True, "grid.alpha": 0.3})
+SCENARIOS = ["nominal", "drift", "step"]
+U_MAX = 10.0
+THETA_BOX = (np.array([-5.0, -2.0, -5.0, -5.0]), np.array([5.0, 2.0, 5.0, 5.0]))
+
+
+def load(sel, protocol, split):
+    return [ShotData.from_npz(np.load(ROOT / "data/processed" / f"{s}.npz"))
+            for s in sel.loc[(sel.protocol == protocol) & (sel.split == split), "shot_id"]]
+
+
+def configs(nom: NominalModel):
+    """Controller gain grids. Returns list of (family, params)."""
+    out = []
+    for k, kp_mult, ki_ratio, kd in itertools.product([25, 50, 100, 200, 400], [1.0], [5, 20, 50], [0.0, 2e-3]):
+        out.append(("PID", dict(kp=kp_mult * k / nom.g0, ki=ki_ratio * k / nom.g0, kd=kd * k / nom.g0)))
+    for k in [25, 50, 100, 200, 400, 800]:
+        out.append(("Fixed-parameter", dict(k=k)))
+    for k, g, s in itertools.product([25, 50, 100, 200, 400], [20, 100, 500], [0.0, 0.5]):
+        out.append(("Adaptive (Lyapunov)", dict(k=k, gamma=g, sigma=s)))
+    return out
+
+
+def build(family, params, nom):
+    if family == "PID":
+        return PIDController(u_max=U_MAX, **params)
+    if family == "Fixed-parameter":
+        return CEController(nom, k=params["k"], u_max=U_MAX)
+    return CEController(nom, k=params["k"], gamma=np.full(4, params["gamma"]), sigma=params["sigma"],
+                        u_max=U_MAX, theta_box=THETA_BOX)
+
+
+def _run(args):
+    family, params, nom, plant = args
+    c = build(family, params, nom)
+    ip, u = simulate(plant, c)
+    return metrics(plant, ip, u)
+
+
+def evaluate(cfgs, plants, nom, workers=4):
+    jobs = [(f, p, nom, pl) for (f, p) in cfgs for pl in plants]
+    with ProcessPoolExecutor(workers) as ex:
+        res = list(ex.map(_run, jobs, chunksize=8))
+    rows = []
+    for j, ((f, p, _, pl), m) in enumerate(zip(jobs, res)):
+        rows.append(dict(family=f, params=str(p), shot=pl.shot, **m))
+    return pd.DataFrame(rows)
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--n-tune", type=int, default=30)
+    ap.add_argument("--budget", type=float, default=None,
+                    help="RMS dV/dt budget [V/ms]; default: the PID family's best-error activity")
+    ap.add_argument("--workers", type=int, default=4)
+    a = ap.parse_args()
+    sel = pd.read_csv(ROOT / "data/selection.csv")
+    train, test = load(sel, "random", "train"), load(sel, "random", "test")
+    a1, a2 = PlasmaModelA("A1").fit(train), PlasmaModelA("A2").fit(train)
+    nom = NominalModel.from_A1(a1.W)
+
+    # ---- tuning on training shots (nominal scenario) -----------------------------
+    rng = np.random.default_rng(0)
+    tune_shots = [train[i] for i in rng.choice(len(train), a.n_tune, replace=False)]
+    tune_plants = [make_plant(sd, a2, "nominal") for sd in tune_shots]
+    cfgs = configs(nom)
+    tun = evaluate(cfgs, tune_plants, nom, a.workers)
+    agg = tun.groupby(["family", "params"])[["rms_err_kA", "rms_du_V_per_ms", "sat_frac"]].mean().reset_index()
+    agg.to_csv(RES / "closed_loop_tuning.csv", index=False)
+    budget = a.budget
+    if budget is None:
+        pid = agg[agg.family == "PID"]
+        budget = float(pid.loc[pid.rms_err_kA.idxmin(), "rms_du_V_per_ms"])
+    chosen = {}
+    for fam, g in agg.groupby("family"):
+        ok = g[g.rms_du_V_per_ms <= budget * 1.05]
+        best = (ok if len(ok) else g.nsmallest(1, "rms_du_V_per_ms")).nsmallest(1, "rms_err_kA").iloc[0]
+        chosen[fam] = eval(best.params)  # params were stored with str(dict)
+        print(f"{fam:20s} chosen {best.params}: tune err {best.rms_err_kA:.2f} kA, activity {best.rms_du_V_per_ms:.3f} V/ms")
+    print(f"activity budget: {budget:.3f} V/ms")
+
+    # Pareto figure
+    fig, ax = plt.subplots(figsize=(4.6, 3.4))
+    for fam, mk in [("PID", "o"), ("Fixed-parameter", "s"), ("Adaptive (Lyapunov)", "^")]:
+        g = agg[agg.family == fam]
+        ax.scatter(g.rms_du_V_per_ms, g.rms_err_kA, s=14, marker=mk, label=fam, alpha=0.7)
+    ax.axvline(budget, color="k", ls=":", lw=0.8)
+    ax.set_xscale("log")
+    ax.set_xlabel("control activity: RMS dV/dt [V/ms]")
+    ax.set_ylabel("RMS tracking error [kA]")
+    ax.set_title(f"gain sweep, {a.n_tune} training shots")
+    ax.legend(fontsize=7)
+    fig.tight_layout()
+    fig.savefig(FIG / "fig_pareto.png", dpi=200)
+    plt.close(fig)
+
+    # ---- test shots, all scenarios -------------------------------------------------
+    rows = []
+    for sc in SCENARIOS:
+        plants = [make_plant(sd, a2, sc) for sd in test]
+        df = evaluate([(f, p) for f, p in chosen.items()], plants, nom, a.workers).assign(scenario=sc)
+        rows.append(df)
+    res = pd.concat(rows)
+    res.to_csv(RES / "closed_loop_test.csv", index=False)
+    summ = res.groupby(["scenario", "family"])[["rms_err_kA", "rms_err_flat_kA", "max_err_kA",
+                                                 "rms_u_V", "rms_du_V_per_ms", "sat_frac"]].mean()
+    pd.set_option("display.width", 200)
+    print(summ.round(3).to_string())
+    for sc in SCENARIOS:
+        g = res[res.scenario == sc].pivot_table(index="shot", columns="family", values="rms_err_kA")
+        for other in ["PID", "Fixed-parameter"]:
+            d = g["Adaptive (Lyapunov)"] - g[other]
+            print(f"{sc:8s} adaptive vs {other:15s}: mean diff {d.mean():+.2f} kA, better in {np.mean(d < 0):.0%} "
+                  f"of {len(d)} shots, Wilcoxon p={wilcoxon(d).pvalue:.2g}")
+
+    # example figure ------------------------------------------------------------------
+    sd = next(s for s in test if s.nbi_available and s.mask_plasma.sum() > 1200)
+    fig, ax = plt.subplots(3, 1, figsize=(7, 6.5), sharex=True)
+    pl = make_plant(sd, a2, "drift")
+    ax[0].plot(pl.t, pl.ip_ref / 1e3, "k--", lw=1, label="reference (MAST programme)")
+    for fam, c in [("PID", "C0"), ("Fixed-parameter", "C1"), ("Adaptive (Lyapunov)", "C2")]:
+        ctrl = build(fam, chosen[fam], nom)
+        ip, u = simulate(pl, ctrl)
+        ax[0].plot(pl.t, ip / 1e3, c, lw=1, label=fam)
+        ax[1].plot(pl.t, (ip - pl.ip_ref) / 1e3, c, lw=1)
+        ax[2].plot(pl.t, u, c, lw=0.8)
+        if fam.startswith("Adaptive"):
+            th = np.array(ctrl.history)
+    ax2 = ax[1].twinx()
+    ax2.plot(pl.t, pl.rho, "0.5", lw=1)
+    ax2.set_ylabel(r"resistance factor $\rho(t)$", color="0.4")
+    ax2.grid(False)
+    ax[0].set_ylabel(r"$I_p$ [kA]")
+    ax[1].set_ylabel("tracking error [kA]")
+    ax[2].set_ylabel(r"$u = V_{loop}$ [V]")
+    ax[2].set_xlabel("time [s]")
+    ax[0].legend(fontsize=7)
+    ax[0].set_title(f"closed loop, drift scenario, test shot {sd.shot}")
+    fig.tight_layout()
+    fig.savefig(FIG / "fig_closed_loop_example.png", dpi=200)
+    plt.close(fig)
+
+
+if __name__ == "__main__":
+    main()

@@ -13,6 +13,7 @@ from __future__ import annotations
 import numpy as np
 import pandas as pd
 
+from ipctrl.data.fairmast import EQ_OUTPUTS
 from ipctrl.data.splits import signal_std
 
 # Our names -> TokaMark signal names
@@ -43,7 +44,8 @@ class NRMSEAccumulator:
 
     def sigma(self, signal: str) -> float:
         if signal not in self._std:
-            self._std[signal] = signal_std(TOKAMARK_NAME.get(signal, signal), self.protocol)
+            name = TOKAMARK_NAME.get(signal, f"equilibrium-{signal}" if signal in EQ_OUTPUTS else signal)
+            self._std[signal] = signal_std(name, self.protocol)
         return self._std[signal]
 
     def add(self, model: str, signal: str, shot: int, y_true, y_pred):
@@ -54,6 +56,14 @@ class NRMSEAccumulator:
 
     def per_shot(self) -> pd.DataFrame:
         return pd.DataFrame(self.rows)
+
+    def task_nrmse(self, signals=None) -> pd.Series:
+        """TaskNRMSE per model: mean over shots of the mean NRMSE over the task's signals."""
+        df = self.per_shot()
+        if signals is not None:
+            df = df[df.signal.isin(signals)]
+        per_shot = df.groupby(["model", "shot"]).nrmse.mean()
+        return per_shot.groupby(level=0).mean()
 
     def summary(self) -> pd.DataFrame:
         df = self.per_shot()

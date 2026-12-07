@@ -1,6 +1,7 @@
 # data is re-downloadable; keep only small metadata/selection tables
 data/cache/
 data/processed/
+data/processed_eq/
 data/metadata/
 __pycache__/
 *.pyc
