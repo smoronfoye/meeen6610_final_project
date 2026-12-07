@@ -40,16 +40,41 @@ the TokaMark normalisation and official shot splits).
     src/ipctrl/data/splits.py       TokaMark splits, signal availability, NRMSE normalisation constants
     scripts/01_build_dataset.py     select shots, download, preprocess, quality filter
     scripts/02_dataset_overview.py  figures describing the dataset
+    src/ipctrl/eval/windows.py      TokaMark Task 2-1 windows (5 ms in, 25 ms out, 1 ms stride)
+    src/ipctrl/eval/metrics.py      TokaMark NRMSE aggregation
+    src/ipctrl/models/baselines.py  Mean (TokaMark constants), persistence, ridge ARX
+    src/ipctrl/models/circuit.py    model B (coupled circuit), A+B transformer model, model A variants
+    scripts/03_fit_and_eval.py      fit all models, Task 2-1 current NRMSE (val or test)
+    scripts/04_forecast_figures.py  forecast / error-breakdown figures
 
 ## Reproduce
 
     pip install -r requirements.txt
     python scripts/01_build_dataset.py --train 300 --val 50 --test 100 --workers 12
     python scripts/02_dataset_overview.py
+    python scripts/03_fit_and_eval.py --split val
+    python scripts/04_forecast_figures.py
 
 Data is streamed from `https://s3.echo.stfc.ac.uk/mast/tokamark/v1/<shot>.zarr`
 and cached in `data/cache/` (not committed). The shot selection used in the
 report is committed in `data/selection.csv`.
+
+## Results so far (validation shots; test set held out)
+
+Ip NRMSE on Task 2-1 windows (σ = TokaMark normalisation). "plasma" excludes
+windows overlapping the end-of-shot current quench, which carries ~80-93% of
+every model's squared Ip error.
+
+| model                          | random: all | random: plasma | temporal: all | temporal: plasma |
+|--------------------------------|------------:|---------------:|--------------:|-----------------:|
+| Mean (TokaMark constants)      | 0.939 | 0.929 | 0.802 | 0.772 |
+| Persistence                    | 0.284 | 0.150 | 0.305 | 0.139 |
+| ARX (ridge)                    | 0.229 | 0.090 | 0.226 | 0.119 |
+| **A+B transformer circuit**    | **0.222** | **0.064** | 0.258 | **0.079** |
+| A (measured V_loop, not benchmark-compliant) | 0.234 | 0.064 | 0.265 | 0.069 |
+
+Solenoid-current NRMSE of the circuit model: 0.024 / 0.030 (all windows), against 0.088 /
+0.200 for the published CNN+LSTM. Full tables: `results/nrmse_<protocol>_val.csv`.
 
 ## Data credit
 
