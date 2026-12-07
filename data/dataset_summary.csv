@@ -1,0 +1,7 @@
+protocol,split,selected,kept,with_nbi
+random,test,100,100,61
+random,train,300,300,192
+random,val,50,50,32
+temporal,test,100,100,65
+temporal,train,300,300,167
+temporal,val,50,50,32
