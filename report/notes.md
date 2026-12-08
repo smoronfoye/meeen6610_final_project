@@ -117,3 +117,10 @@ Ip NRMSE (plasma phase / all windows), 100 test shots per protocol:
 - scripts/11_report_sim_figures.py regenerates fig_data_example, fig_online_resistance, fig_pareto,
   fig_closed_loop_example in report style (re-uses scripts 07/08 code and the chosen gains).
 - Paper is 6 pages with 9 figures and 4 tables; numbers proofread against results/*.csv.
+
+## Day 7: cleanup
+- Unused figures moved to figures/supplementary/ (scripts 02/04/07/08 now write there); figures/ holds
+  exactly the 8 paper figures. Makefile: `make all` rebuilds tables, test figures and the PDF from
+  committed results; `make sim-figures` needs the processed data.
+- README rewritten with test-set results, full layout and reproduction steps; scikit-learn added
+  to requirements. Clean rebuild verified: identical figures/tables, 6-page PDF, no undefined refs.

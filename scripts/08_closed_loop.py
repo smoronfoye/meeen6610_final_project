@@ -37,6 +37,8 @@ from ipctrl.data.preprocess import ShotData  # noqa: E402
 from ipctrl.models.circuit import PlasmaModelA  # noqa: E402
 
 FIG, RES = ROOT / "figures", ROOT / "results"
+SUPP = FIG / "supplementary"  # figures not used in the paper
+SUPP.mkdir(parents=True, exist_ok=True)
 plt.rcParams.update({"font.size": 9, "axes.grid": True, "grid.alpha": 0.3})
 SCENARIOS = ["nominal", "drift", "step"]
 U_MAX = 10.0
@@ -135,7 +137,7 @@ def main():
     ax.set_title(f"gain sweep, {a.n_tune} training shots (nominal)", fontsize=9)
     ax.legend(fontsize=7)
     fig.tight_layout()
-    fig.savefig(FIG / "fig_pareto.png", dpi=200)
+    fig.savefig(SUPP / "fig_pareto_raw.png", dpi=200)
     plt.close(fig)
 
     # ---- test shots, all scenarios, each budget --------------------------------------
@@ -188,7 +190,7 @@ def main():
     ax[0].legend(fontsize=7)
     ax[0].set_title(f"closed loop, drift scenario, test shot {sd.shot}")
     fig.tight_layout()
-    fig.savefig(FIG / "fig_closed_loop_example.png", dpi=200)
+    fig.savefig(SUPP / "fig_closed_loop_example_raw.png", dpi=200)
     plt.close(fig)
 
 

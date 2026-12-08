@@ -6,3 +6,4 @@ zarr>=2.18,<3
 numcodecs>=0.12
 requests>=2.31
 pyyaml>=6.0
+scikit-learn>=1.4

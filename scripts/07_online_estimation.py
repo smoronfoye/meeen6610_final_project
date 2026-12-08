@@ -38,6 +38,8 @@ from ipctrl.eval.windows import N_OUT, task21_windows  # noqa: E402
 
 GAMMA, A_M = [10.0] * 4, 200.0
 FIG, RES = ROOT / "figures", ROOT / "results"
+SUPP = FIG / "supplementary"  # figures not used in the paper
+SUPP.mkdir(parents=True, exist_ok=True)
 plt.rcParams.update({"font.size": 9, "axes.grid": True, "grid.alpha": 0.3})
 
 
@@ -174,7 +176,7 @@ def main():
     ax.legend(fontsize=7)
     ax.set_title("adapted resistance per shot")
     fig.tight_layout()
-    fig.savefig(FIG / "fig_online_estimation.png", dpi=200)
+    fig.savefig(SUPP / "fig_online_estimation.png", dpi=200)
 
 
 if __name__ == "__main__":

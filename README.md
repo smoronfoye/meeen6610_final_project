@@ -33,59 +33,91 @@ Two reduced models are identified from experimental data:
 Evaluation follows TokaMark Task 2-1 (5 ms input, 25 ms forecast, NRMSE with
 the TokaMark normalisation and official shot splits).
 
+## Deliverables
+
+* `report/paper/main.pdf` — 6-page IEEE-style report (source `main.tex`, tables generated in `tables/`)
+* `report/controller_derivation.md` — full Lyapunov derivation of the controller and observer
+* `report/notes.md` — day-by-day findings log, including negative results
+
 ## Layout
 
-    src/ipctrl/data/fairmast.py     HTTP zarr reader with local cache (only the arrays used are downloaded)
-    src/ipctrl/data/preprocess.py   alignment to a 4 kHz grid, loop voltage, derivatives, plasma window
-    src/ipctrl/data/splits.py       TokaMark splits, signal availability, NRMSE normalisation constants
-    scripts/01_build_dataset.py     select shots, download, preprocess, quality filter
-    scripts/02_dataset_overview.py  figures describing the dataset
-    src/ipctrl/eval/windows.py      TokaMark Task 2-1 windows (5 ms in, 25 ms out, 1 ms stride)
-    src/ipctrl/eval/metrics.py      TokaMark NRMSE aggregation
-    src/ipctrl/models/baselines.py  Mean (TokaMark constants), persistence, ridge ARX
-    src/ipctrl/models/circuit.py    model B (coupled circuit), A+B transformer model, model A variants
-    scripts/03_fit_and_eval.py      fit all models, Task 2-1 current NRMSE (val or test)
-    scripts/04_forecast_figures.py  forecast / error-breakdown figures
+    src/ipctrl/data/fairmast.py         HTTP zarr reader with local cache (only the arrays used are downloaded)
+    src/ipctrl/data/preprocess.py       4 kHz alignment, loop voltage, derivatives, plasma window
+    src/ipctrl/data/splits.py           TokaMark splits, signal availability, NRMSE normalisation constants
+    src/ipctrl/eval/windows.py          TokaMark Task 2-1 windows (5 ms in, 25 ms out, 1 ms stride)
+    src/ipctrl/eval/metrics.py          TokaMark NRMSE aggregation
+    src/ipctrl/models/baselines.py      Mean (TokaMark constants), persistence, ridge ARX
+    src/ipctrl/models/circuit.py        model B (coil circuits), A+B transformer model, model A variants
+    src/ipctrl/models/equilibrium.py    ridge / gradient-boosted regressors for the 15 EFIT outputs
+    src/ipctrl/models/adaptive_forecast.py  Lyapunov-observer versions of models A1 and A+B
+    src/ipctrl/control/adaptive.py      CE adaptive controller, fixed-parameter, PID, Lyapunov observer
+    src/ipctrl/control/plant.py         closed-loop plant built from a real shot (A2 + residual disturbance)
+    src/ipctrl/plotstyle.py             shared figure style
+
+    scripts/01_build_dataset.py         select shots, download, preprocess, quality filter
+    scripts/02_dataset_overview.py      dataset figures (supplementary)
+    scripts/03_fit_and_eval.py          current models, Task 2-1 current NRMSE (--split val|test)
+    scripts/04_forecast_figures.py      forecast example figure
+    scripts/05_fetch_equilibrium.py     download the EFIT outputs and magnetics for Task 2-1
+    scripts/06_full_task.py             full Task 2-1 (currents + equilibrium), paired statistics
+    scripts/07_online_estimation.py     Lyapunov observer on real data (open loop)
+    scripts/08_closed_loop.py           gain sweep and closed-loop comparison under actuator budgets
+    scripts/09_posthoc_campaign_shift.py  per-campaign / per-coil diagnosis of the temporal-split shift
+    scripts/10_report_assets.py         test-set figures with bootstrap CIs, LaTeX tables
+    scripts/11_report_sim_figures.py    report-style data, online-estimation and closed-loop figures
+
+`figures/` holds the figures used in the paper; `figures/supplementary/` the rest.
 
 ## Reproduce
 
     pip install -r requirements.txt
     python scripts/01_build_dataset.py --train 300 --val 50 --test 100 --workers 12
-    python scripts/02_dataset_overview.py
-    python scripts/03_fit_and_eval.py --split val
-    python scripts/04_forecast_figures.py
+    python scripts/05_fetch_equilibrium.py
+    python scripts/03_fit_and_eval.py --split test
+    python scripts/06_full_task.py --split test
+    python scripts/07_online_estimation.py --split test
+    python scripts/08_closed_loop.py
+    python scripts/09_posthoc_campaign_shift.py
+    make sim-figures      # needs the processed data
+    make all              # tables + test figures + paper (from committed results only)
 
+The paper build needs `pdflatex` with the IEEEtran class (TeX Live `texlive-publishers`).
 Data is streamed from `https://s3.echo.stfc.ac.uk/mast/tokamark/v1/<shot>.zarr`
 and cached in `data/cache/` (not committed). The shot selection used in the
 report is committed in `data/selection.csv`.
 
-## Results so far (validation shots; test set held out)
+## Results (100 held-out test shots per protocol)
 
-Ip NRMSE on Task 2-1 windows (σ = TokaMark normalisation). "plasma" excludes
-windows overlapping the end-of-shot current quench, which carries ~80-93% of
-every model's squared Ip error.
+Ip NRMSE on Task 2-1 windows (σ = TokaMark normalisation). "plasma" excludes the
+end-of-shot current quench, whose ~10 % of windows carry 77–93 % of every model's squared error.
 
-| model                          | random: all | random: plasma | temporal: all | temporal: plasma |
-|--------------------------------|------------:|---------------:|--------------:|-----------------:|
-| Mean (TokaMark constants)      | 0.939 | 0.929 | 0.802 | 0.772 |
-| Persistence                    | 0.284 | 0.150 | 0.305 | 0.139 |
-| ARX (ridge)                    | 0.229 | 0.090 | 0.226 | 0.119 |
-| **A+B transformer circuit**    | **0.222** | **0.064** | 0.258 | **0.079** |
-| A (measured V_loop, not benchmark-compliant) | 0.234 | 0.064 | 0.265 | 0.069 |
+| model | random: plasma | random: all | temporal: plasma | temporal: all |
+|---|---:|---:|---:|---:|
+| Persistence | 0.143 | 0.283 | 0.125 | 0.258 |
+| ARX (ridge) | 0.091 | 0.229 | **0.088** | **0.166** |
+| **A+B transformer circuit (ours)** | **0.064** | **0.222** | 0.110 | 0.217 |
+| A2, measured V_loop (not benchmark-compliant) | 0.065 | 0.236 | 0.058 | 0.218 |
+| CNN+LSTM (published) | – | 0.143 | – | 0.235 |
 
-Solenoid-current NRMSE of the circuit model: 0.024 / 0.030 (all windows), against 0.088 /
-0.200 for the published CNN+LSTM. Full tables: `results/nrmse_<protocol>_val.csv`.
+* Solenoid current NRMSE (all windows): 0.028 / 0.025 vs 0.088 / 0.200 for the published CNN+LSTM.
+* Full Task 2-1 (A+B + gradient-boosted equilibrium): 0.317 random, 0.500 temporal
+  (published CNN 0.275 / 1.757, CNN+LSTM 0.220 / 0.560). ARX + the same equilibrium model scores the
+  same, so the equilibrium regressor sets the task score.
+* The temporal-split degradation of A+B is in the P4/P5 coil circuits (campaign shift); the plasma
+  model A transfers across campaigns.
+* The online Lyapunov observer improves 25 ms Ip forecasts on 61–72 % of shots (A1), but the plasma
+  resistance is not identifiable from flat-top data (no persistent excitation).
 
-### Day 4: closed-loop tracking (100 test shots, RMS error in kA at 0.5 V/ms actuator budget)
+Closed-loop tracking (RMS error in kA at the 0.5 V/ms actuator budget, 100 test references):
 
 | Controller | nominal | R drift ×2 | R step ×1.8 |
-|---|---|---|---|
+|---|---:|---:|---:|
 | Adaptive (Lyapunov) | 7.95 | 8.16 | 8.14 |
 | Fixed-parameter | 8.56 | 10.02 | 9.69 |
 | PID | 7.79 | 7.80 | 7.81 |
 
-Adaptive beats fixed-parameter on 91–98 % of shots at every budget; a tuned PID matches it.
-See `figures/fig_pareto.png` and `report/controller_derivation.md`.
+Adaptive beats fixed-parameter on 91–98 % of shots at every budget; a tuned PID matches or slightly
+beats it. Full tables: `results/`.
 
 ## Data credit
 

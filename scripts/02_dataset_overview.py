@@ -24,6 +24,8 @@ sys.path.insert(0, str(ROOT / "src"))
 from ipctrl.data.preprocess import ShotData  # noqa: E402
 
 FIG = ROOT / "figures"
+SUPP = FIG / "supplementary"  # figures not used in the paper
+SUPP.mkdir(parents=True, exist_ok=True)
 PROC = ROOT / "data" / "processed"
 plt.rcParams.update({"font.size": 9, "axes.grid": True, "grid.alpha": 0.3})
 
@@ -66,7 +68,7 @@ def fig_example(shot: int):
     ax2.legend(loc="lower right", fontsize=7)
     ax[0].set_title(f"MAST shot {shot} (grey: plasma window used for identification)")
     fig.tight_layout()
-    fig.savefig(FIG / "fig_example_shot.png", dpi=200)
+    fig.savefig(SUPP / "fig_example_shot.png", dpi=200)
     plt.close(fig)
 
 
@@ -82,7 +84,7 @@ def fig_stats(q: pd.DataFrame):
     ax[0].set_ylabel("shots")
     fig.suptitle(f"{len(k)} shots kept ({k.nbi.mean():.0%} with NBI)")
     fig.tight_layout()
-    fig.savefig(FIG / "fig_dataset_stats.png", dpi=200)
+    fig.savefig(SUPP / "fig_dataset_stats.png", dpi=200)
     plt.close(fig)
 
 
@@ -123,7 +125,7 @@ def fig_physics(q: pd.DataFrame, example: int):
     ax[1].legend()
     ax[1].set_title("simplest circuit fit, all kept shots")
     fig.tight_layout()
-    fig.savefig(FIG / "fig_physics_check.png", dpi=200)
+    fig.savefig(SUPP / "fig_physics_check.png", dpi=200)
     plt.close(fig)
     return np.nanmedian(r2, axis=0)
 

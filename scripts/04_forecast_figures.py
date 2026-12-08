@@ -27,6 +27,8 @@ from ipctrl.models.circuit import PlasmaModelA, TransformerModelAB  # noqa: E402
 from ipctrl.models.common import gather, true_outputs  # noqa: E402
 
 FIG, RES = ROOT / "figures", ROOT / "results"
+SUPP = FIG / "supplementary"  # figures not used in the paper
+SUPP.mkdir(parents=True, exist_ok=True)
 from ipctrl import plotstyle as S  # noqa: E402
 
 S.apply()
@@ -87,7 +89,7 @@ def fig_bars():
     axes[0].set_ylabel("NRMSE")
     axes[0].legend(fontsize=7)
     fig.tight_layout()
-    fig.savefig(FIG / "fig_nrmse_bars.png", dpi=200)
+    fig.savefig(SUPP / "fig_nrmse_bars.png", dpi=200)
     plt.close(fig)
 
 
@@ -130,7 +132,7 @@ def fig_phase(models, shots):
     n_win = df.xs(names[0], level=0).n
     ax[1].set_title(f"windows: " + ", ".join(f"{p} {int(n_win[p])}" for p in order), fontsize=8)
     fig.tight_layout()
-    fig.savefig(FIG / "fig_error_by_phase.png", dpi=200)
+    fig.savefig(SUPP / "fig_error_by_phase.png", dpi=200)
     plt.close(fig)
     print(df.round(3))
 
