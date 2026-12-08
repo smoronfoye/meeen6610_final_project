@@ -76,6 +76,17 @@ every model's squared Ip error.
 Solenoid-current NRMSE of the circuit model: 0.024 / 0.030 (all windows), against 0.088 /
 0.200 for the published CNN+LSTM. Full tables: `results/nrmse_<protocol>_val.csv`.
 
+### Day 4: closed-loop tracking (100 test shots, RMS error in kA at 0.5 V/ms actuator budget)
+
+| Controller | nominal | R drift ×2 | R step ×1.8 |
+|---|---|---|---|
+| Adaptive (Lyapunov) | 7.95 | 8.16 | 8.14 |
+| Fixed-parameter | 8.56 | 10.02 | 9.69 |
+| PID | 7.79 | 7.80 | 7.81 |
+
+Adaptive beats fixed-parameter on 91–98 % of shots at every budget; a tuned PID matches it.
+See `figures/fig_pareto.png` and `report/controller_derivation.md`.
+
 ## Data credit
 
 TokaMark (Rousseau et al., 2026) and FAIR-MAST (Jackson et al., 2024), data

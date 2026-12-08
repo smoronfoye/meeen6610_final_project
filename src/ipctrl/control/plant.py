@@ -63,10 +63,10 @@ def make_plant(sd: ShotData, a2: PlasmaModelA, scenario: str = "nominal", distur
     dref = savgol_filter(ref, 41, 2, deriv=1, delta=DT)
     li = PlasmaModelA._li(sd)[sl]
     p = sd.power_nbi[sl]
-    # disturbance = identification residual of A2 on this shot (low-passed, 2 ms)
+    # disturbance = identification residual of A2 on this shot (low-passed, 5 ms: removes derivative noise)
     phi = a2.phi(np.nan_to_num(sd.v_loop[sl]), sd.ip[sl], p, li)
     resid = np.nan_to_num(sd.dip_dt[sl] - IP_S * phi @ a2.W)
-    d = savgol_filter(resid, 9, 1) if disturbance else np.zeros_like(t)
+    d = savgol_filter(resid, 21, 1) if disturbance else np.zeros_like(t)   # 5 ms low-pass
     n = len(t)
     rho = np.ones(n)
     s = np.arange(n) / max(n - 1, 1)

@@ -51,11 +51,11 @@ def load(sel, protocol, split):
 def configs(nom: NominalModel):
     """Controller gain grids. Returns list of (family, params)."""
     out = []
-    for k, kp_mult, ki_ratio, kd in itertools.product([25, 50, 100, 200, 400], [1.0], [5, 20, 50], [0.0, 2e-3]):
+    for k, kp_mult, ki_ratio, kd in itertools.product([6, 12, 25, 50, 100, 200, 400, 800, 1600], [1.0], [5, 20, 50, 100, 200], [0.0, 2e-3]):
         out.append(("PID", dict(kp=kp_mult * k / nom.g0, ki=ki_ratio * k / nom.g0, kd=kd * k / nom.g0)))
-    for k in [25, 50, 100, 200, 400, 800]:
+    for k in [6, 12, 25, 50, 100, 200, 400, 800, 1600]:
         out.append(("Fixed-parameter", dict(k=k)))
-    for k, g, s in itertools.product([25, 50, 100, 200, 400], [20, 100, 500], [0.0, 0.5]):
+    for k, g, s in itertools.product([6, 12, 25, 50, 100, 200, 400, 800, 1600], [2, 5, 20, 100, 500, 2000], [0.0, 0.5]):
         out.append(("Adaptive (Lyapunov)", dict(k=k, gamma=g, sigma=s)))
     return out
 
@@ -106,51 +106,63 @@ def main():
     tun = evaluate(cfgs, tune_plants, nom, a.workers)
     agg = tun.groupby(["family", "params"])[["rms_err_kA", "rms_du_V_per_ms", "sat_frac"]].mean().reset_index()
     agg.to_csv(RES / "closed_loop_tuning.csv", index=False)
-    budget = a.budget
-    if budget is None:
-        pid = agg[agg.family == "PID"]
-        budget = float(pid.loc[pid.rms_err_kA.idxmin(), "rms_du_V_per_ms"])
-    chosen = {}
-    for fam, g in agg.groupby("family"):
-        ok = g[g.rms_du_V_per_ms <= budget * 1.05]
-        best = (ok if len(ok) else g.nsmallest(1, "rms_du_V_per_ms")).nsmallest(1, "rms_err_kA").iloc[0]
-        chosen[fam] = eval(best.params)  # params were stored with str(dict)
-        print(f"{fam:20s} chosen {best.params}: tune err {best.rms_err_kA:.2f} kA, activity {best.rms_du_V_per_ms:.3f} V/ms")
-    print(f"activity budget: {budget:.3f} V/ms")
+    budgets = [a.budget] if a.budget else [0.25, 0.5, 1.0]
+    chosen_by_b = {}
+    for b in budgets:
+        chosen_by_b[b] = {}
+        for fam, g in agg.groupby("family"):
+            ok = g[g.rms_du_V_per_ms <= b]
+            if not len(ok):
+                raise RuntimeError(f"{fam}: no configuration meets the {b} V/ms budget; extend its grid")
+            best = ok.nsmallest(1, "rms_err_kA").iloc[0]
+            chosen_by_b[b][fam] = eval(best.params, {"np": np})  # params stored as str(dict)
+            print(f"budget {b:.2f} V/ms | {fam:20s} {best.params}: tune err {best.rms_err_kA:.2f} kA, "
+                  f"activity {best.rms_du_V_per_ms:.3f}")
 
-    # Pareto figure
-    fig, ax = plt.subplots(figsize=(4.6, 3.4))
+    # Pareto figure: lower envelope of each family + budget lines
+    fig, ax = plt.subplots(figsize=(4.8, 3.4))
     for fam, mk in [("PID", "o"), ("Fixed-parameter", "s"), ("Adaptive (Lyapunov)", "^")]:
-        g = agg[agg.family == fam]
-        ax.scatter(g.rms_du_V_per_ms, g.rms_err_kA, s=14, marker=mk, label=fam, alpha=0.7)
-    ax.axvline(budget, color="k", ls=":", lw=0.8)
+        g = agg[agg.family == fam].sort_values("rms_du_V_per_ms")
+        ax.scatter(g.rms_du_V_per_ms, g.rms_err_kA, s=10, marker=mk, alpha=0.35)
+        front = g[g.rms_err_kA <= g.rms_err_kA.cummin()]
+        ax.plot(front.rms_du_V_per_ms, front.rms_err_kA, marker=mk, ms=4, label=fam)
+    for b in budgets:
+        ax.axvline(b, color="k", ls=":", lw=0.8)
     ax.set_xscale("log")
+    ax.set_yscale("log")
     ax.set_xlabel("control activity: RMS dV/dt [V/ms]")
     ax.set_ylabel("RMS tracking error [kA]")
-    ax.set_title(f"gain sweep, {a.n_tune} training shots")
+    ax.set_title(f"gain sweep, {a.n_tune} training shots (nominal)", fontsize=9)
     ax.legend(fontsize=7)
     fig.tight_layout()
     fig.savefig(FIG / "fig_pareto.png", dpi=200)
     plt.close(fig)
 
-    # ---- test shots, all scenarios -------------------------------------------------
+    # ---- test shots, all scenarios, each budget --------------------------------------
+    plants = {sc: [make_plant(sd, a2, sc) for sd in test] for sc in SCENARIOS}
     rows = []
-    for sc in SCENARIOS:
-        plants = [make_plant(sd, a2, sc) for sd in test]
-        df = evaluate([(f, p) for f, p in chosen.items()], plants, nom, a.workers).assign(scenario=sc)
-        rows.append(df)
+    for b, chosen in chosen_by_b.items():
+        for sc in SCENARIOS:
+            df = evaluate([(f, p) for f, p in chosen.items()], plants[sc], nom, a.workers)
+            rows.append(df.assign(scenario=sc, budget=b))
     res = pd.concat(rows)
     res.to_csv(RES / "closed_loop_test.csv", index=False)
-    summ = res.groupby(["scenario", "family"])[["rms_err_kA", "rms_err_flat_kA", "max_err_kA",
-                                                 "rms_u_V", "rms_du_V_per_ms", "sat_frac"]].mean()
+    summ = res.groupby(["budget", "scenario", "family"])[["rms_err_kA", "rms_err_flat_kA", "max_err_kA",
+                                                           "rms_du_V_per_ms", "sat_frac"]].mean()
+    summ.to_csv(RES / "closed_loop_test_summary.csv")
     pd.set_option("display.width", 200)
     print(summ.round(3).to_string())
-    for sc in SCENARIOS:
-        g = res[res.scenario == sc].pivot_table(index="shot", columns="family", values="rms_err_kA")
+    stats = []
+    for (b, sc), g0 in res.groupby(["budget", "scenario"]):
+        g = g0.pivot_table(index="shot", columns="family", values="rms_err_kA")
         for other in ["PID", "Fixed-parameter"]:
             d = g["Adaptive (Lyapunov)"] - g[other]
-            print(f"{sc:8s} adaptive vs {other:15s}: mean diff {d.mean():+.2f} kA, better in {np.mean(d < 0):.0%} "
-                  f"of {len(d)} shots, Wilcoxon p={wilcoxon(d).pvalue:.2g}")
+            stats.append(dict(budget=b, scenario=sc, versus=other, mean_diff_kA=d.mean(),
+                              frac_adaptive_better=np.mean(d < 0), wilcoxon_p=wilcoxon(d).pvalue))
+    st = pd.DataFrame(stats)
+    st.to_csv(RES / "closed_loop_test_paired.csv", index=False)
+    print(st.round(4).to_string(index=False))
+    chosen = chosen_by_b[0.5 if 0.5 in chosen_by_b else budgets[0]]
 
     # example figure ------------------------------------------------------------------
     sd = next(s for s in test if s.nbi_available and s.mask_plasma.sum() > 1200)

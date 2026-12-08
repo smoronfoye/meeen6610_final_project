@@ -83,3 +83,19 @@ Ip NRMSE (plasma phase / all windows), 100 test shots per protocol:
   is dominated by the coil-circuit shift, which this observer does not adapt.
 - Resistance with ohmic prior (Γ=100): lower with NBI in 60% of 82 test shots (p=0.018), but not on
   val (41% of 44, p=0.36) → weak/inconclusive evidence; report as such.
+
+## Day 4: closed-loop control (scripts/08_closed_loop.py; derivation in report/controller_derivation.md)
+- Plant: identified A2 model per test shot (real MAST I_ref, NBI, li), disturbance = A2 residual
+  low-passed (5 ms). Scenarios: nominal; resistance drift ×1→2 (30-60% of shot); step ×1.8 at 40%.
+- Tuning on 30 training shots (nominal) over gain grids; for each actuator budget (RMS dV/dt ≤ 0.25,
+  0.5, 1.0 V/ms) pick the lowest-error config within budget. Test: 100 random-split test shots.
+- RMS tracking error (kA), test, nominal / drift / step:
+  - 0.25 V/ms: adaptive 14.8 / 15.5 / 15.5; fixed 17.3 / 23.9 / 22.4; PID 15.4 / 15.4 / 15.5
+  - 0.5  V/ms: adaptive 7.95 / 8.16 / 8.14; fixed 8.56 / 10.0 / 9.69; PID 7.79 / 7.80 / 7.81
+  - 1.0  V/ms: adaptive 5.28 / 5.32 / 5.32; fixed 5.44 / 5.77 / 5.69; PID 5.16 / 5.18 / 5.18
+- Adaptive beats fixed-parameter on 91-98% of shots at every budget (largest under drift/step).
+- Adaptive vs PID: tie at 0.25 V/ms; PID slightly better at 0.5 and 1.0 (0.13-0.36 kA; adaptive
+  better on only 16-25% of shots). Pareto fronts nearly coincide. σ-modification leaves a ~2 kA
+  bias under drift; PID's integral removes it.
+- Practical stability: adaptive diverges when Γ ≫ k (e.g. Γ=500 needs k > 200), independent of σ:
+  sampled-data + saturation effect outside the continuous-time proof.
