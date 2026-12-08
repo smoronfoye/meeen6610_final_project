@@ -1,0 +1,84 @@
+tag,protocol,scope,model,signal,mean,ci_lo,ci_hi
+ip_nrmse,random,plasma,Persistence,ip,0.1430058828745304,0.13561029838762684,0.15058847629490577
+ip_nrmse,random,plasma,ARX (ridge),ip,0.09065509022418362,0.08528762236978306,0.09629732727206787
+ip_nrmse,random,plasma,A+B: transformer circuit + NBI,ip,0.0644075840616002,0.059178085543085346,0.07102521549202016
+ip_nrmse,random,plasma,"A2: plasma circuit (+ NBI + l_i-dependent inductance), measured V_loop",ip,0.0650745799159808,0.06067692046948735,0.07030689277073537
+ip_nrmse,random,all,Persistence,ip,0.28331736790142975,0.2620738193528113,0.30514083539300324
+ip_nrmse,random,all,ARX (ridge),ip,0.2293503376791626,0.20704687495248073,0.2518644773198345
+ip_nrmse,random,all,A+B: transformer circuit + NBI,ip,0.22225867771576704,0.19894105464852843,0.24737165491442564
+ip_nrmse,random,all,"A2: plasma circuit (+ NBI + l_i-dependent inductance), measured V_loop",ip,0.2355993828235789,0.21111798621944083,0.26059521146612535
+ip_nrmse,temporal,plasma,Persistence,ip,0.12532367705307831,0.11972312767856909,0.13134854773840055
+ip_nrmse,temporal,plasma,ARX (ridge),ip,0.08803382332632215,0.08294523241575849,0.09378996581252444
+ip_nrmse,temporal,plasma,A+B: transformer circuit + NBI,ip,0.11012038957206427,0.10534834001319529,0.11480832641802892
+ip_nrmse,temporal,plasma,"A2: plasma circuit (+ NBI + l_i-dependent inductance), measured V_loop",ip,0.0582704804564349,0.054852735578919794,0.06201454520379539
+ip_nrmse,temporal,all,Persistence,ip,0.25767150865412825,0.23647590789193296,0.27972153812531664
+ip_nrmse,temporal,all,ARX (ridge),ip,0.16605136029229392,0.1505137906368395,0.18200731562114408
+ip_nrmse,temporal,all,A+B: transformer circuit + NBI,ip,0.2165065989732881,0.19589025800491824,0.23809249663433307
+ip_nrmse,temporal,all,"A2: plasma circuit (+ NBI + l_i-dependent inductance), measured V_loop",ip,0.21794727272094494,0.19460467407743343,0.24267754041897083
+task21_signal,random,all,A+B + GBT eq. (ours),ip,0.22225867771576704,0.19759467126636926,0.24733250159894443
+task21_signal,random,all,A+B + GBT eq. (ours),sol_current,0.027544591661257584,0.02501379668116084,0.03064955426677456
+task21_signal,random,all,A+B + GBT eq. (ours),coil_current,0.23967058776250105,0.22601700543142328,0.2542687488006431
+task21_signal,random,all,A+B + GBT eq. (ours),elongation,0.3378015299044083,0.2966394264891439,0.39342074803824517
+task21_signal,random,all,A+B + GBT eq. (ours),elongation_axis,0.45653219068042644,0.384043694081731,0.5523206043141542
+task21_signal,random,all,A+B + GBT eq. (ours),triangularity_upper,0.2862754628489587,0.260241606665262,0.31692146359645196
+task21_signal,random,all,A+B + GBT eq. (ours),triangularity_lower,0.27750655750351916,0.2562037975860762,0.3007960346678263
+task21_signal,random,all,A+B + GBT eq. (ours),x_point_r,0.7175138208354747,0.3863127421287613,1.1751231539027915
+task21_signal,random,all,A+B + GBT eq. (ours),x_point_z,0.07476516550218407,0.036346697148484035,0.1298104795771765
+task21_signal,random,all,A+B + GBT eq. (ours),minor_radius,0.34732993328398243,0.3117215482407659,0.39251135003149396
+task21_signal,random,all,A+B + GBT eq. (ours),magnetic_axis_r,0.27188058178512897,0.24560026527997458,0.30445013910929297
+task21_signal,random,all,A+B + GBT eq. (ours),magnetic_axis_z,0.13699774160403488,0.11301246350652244,0.16511685883554564
+task21_signal,random,all,A+B + GBT eq. (ours),q95,0.2966975848108745,0.25415567527666905,0.35162931195356917
+task21_signal,random,all,A+B + GBT eq. (ours),beta_tor,0.2720576952408966,0.22507406395855717,0.32831409584065124
+task21_signal,random,all,A+B + GBT eq. (ours),beta_pol,0.4777461851205335,0.3510881227356455,0.64000154246149
+task21_signal,random,all,A+B + GBT eq. (ours),beta_normal,0.37359825424355414,0.28153271238650024,0.4929934606083864
+task21_signal,random,all,A+B + GBT eq. (ours),bvac_rmag,0.3833032773870182,0.34848794462847604,0.4216530552169624
+task21_signal,random,all,A+B + GBT eq. (ours),bphi_rmag,0.5029333789315106,0.4232801844687221,0.6045979176593967
+task21_signal,temporal,all,A+B + GBT eq. (ours),ip,0.2165065989732881,0.19688981136857658,0.2380352481252435
+task21_signal,temporal,all,A+B + GBT eq. (ours),sol_current,0.024670479239067445,0.02195472204141046,0.02776675348021888
+task21_signal,temporal,all,A+B + GBT eq. (ours),coil_current,0.2000316848971486,0.18600799044296404,0.214047555044697
+task21_signal,temporal,all,A+B + GBT eq. (ours),elongation,0.4635924376886241,0.42195902256958856,0.5116717359461782
+task21_signal,temporal,all,A+B + GBT eq. (ours),elongation_axis,0.6655290591773871,0.6126105837112602,0.7248748636118448
+task21_signal,temporal,all,A+B + GBT eq. (ours),triangularity_upper,0.533278436906805,0.49824418245946717,0.5692826846621877
+task21_signal,temporal,all,A+B + GBT eq. (ours),triangularity_lower,0.4322972055610378,0.38665384137881637,0.4824145955339396
+task21_signal,temporal,all,A+B + GBT eq. (ours),x_point_r,0.76746383425376,0.6598969860570795,0.8885942072796689
+task21_signal,temporal,all,A+B + GBT eq. (ours),x_point_z,0.08246024243012866,0.06759631141936222,0.09821828292974445
+task21_signal,temporal,all,A+B + GBT eq. (ours),minor_radius,0.5022343368281448,0.4457523904242668,0.5670438363233775
+task21_signal,temporal,all,A+B + GBT eq. (ours),magnetic_axis_r,0.5014347768450519,0.4585343466101393,0.5465949156260613
+task21_signal,temporal,all,A+B + GBT eq. (ours),magnetic_axis_z,0.5285150022697431,0.389525871855617,0.6937223009528872
+task21_signal,temporal,all,A+B + GBT eq. (ours),q95,0.45832597156536664,0.4045061096812605,0.5114585526796691
+task21_signal,temporal,all,A+B + GBT eq. (ours),beta_tor,0.560446705644214,0.4734280027742447,0.6594609817483945
+task21_signal,temporal,all,A+B + GBT eq. (ours),beta_pol,1.0022984784027285,0.8244285229038889,1.1948258274353607
+task21_signal,temporal,all,A+B + GBT eq. (ours),beta_normal,0.7996341429358579,0.6626688123157345,0.960949815279929
+task21_signal,temporal,all,A+B + GBT eq. (ours),bvac_rmag,0.5626484707634608,0.5145691856869545,0.6195617687613085
+task21_signal,temporal,all,A+B + GBT eq. (ours),bphi_rmag,0.697994745602926,0.5927764288862436,0.8212325422562152
+ip_by_campaign,random,plasma/M5,ARX (ridge),ip,0.10553276718556998,0.08580987138840222,0.12515191824937963
+ip_by_campaign,random,plasma/M6,ARX (ridge),ip,0.09571048604781676,0.08899205872112788,0.10328158243962904
+ip_by_campaign,random,plasma/M7,ARX (ridge),ip,0.09100034043544088,0.08122225215379424,0.10263690598476927
+ip_by_campaign,random,plasma/M8,ARX (ridge),ip,0.07893521561675836,0.06946200633660503,0.0885118715373911
+ip_by_campaign,random,plasma/M9,ARX (ridge),ip,0.0713782805123492,0.05534326996815071,0.08995756106602519
+ip_by_campaign,temporal,plasma/M8,ARX (ridge),ip,0.0889312958848758,0.08253122269395759,0.09644791720754126
+ip_by_campaign,temporal,plasma/M9,ARX (ridge),ip,0.08593972068969694,0.0782342787654532,0.09401601906506957
+ip_by_campaign,random,plasma/M5,A+B: transformer circuit + NBI,ip,0.07404094435630441,0.05755752173095844,0.09066707222526756
+ip_by_campaign,random,plasma/M6,A+B: transformer circuit + NBI,ip,0.06259697168477223,0.059535409090833206,0.0658382423516067
+ip_by_campaign,random,plasma/M7,A+B: transformer circuit + NBI,ip,0.07129102694660547,0.058448039095955,0.09029034504149668
+ip_by_campaign,random,plasma/M8,A+B: transformer circuit + NBI,ip,0.057290640620166186,0.04855873199595941,0.06793806549472269
+ip_by_campaign,random,plasma/M9,A+B: transformer circuit + NBI,ip,0.04686409162818006,0.03910217250259688,0.054782894094697936
+ip_by_campaign,temporal,plasma/M8,A+B: transformer circuit + NBI,ip,0.10760210583078197,0.10185722256242909,0.11341543345858836
+ip_by_campaign,temporal,plasma/M9,A+B: transformer circuit + NBI,ip,0.11599638496838957,0.10845574665061646,0.12377650422457286
+ip_by_campaign,random,plasma/M5,"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,0.07606611424957342,0.061446721403966016,0.09039769262224973
+ip_by_campaign,random,plasma/M6,"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,0.06386151609829918,0.05936855286037451,0.06875708266150767
+ip_by_campaign,random,plasma/M7,"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,0.07343295482527,0.060317491086642416,0.09233377801612588
+ip_by_campaign,random,plasma/M8,"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,0.06487135433527284,0.056227479373624226,0.07514786189177111
+ip_by_campaign,random,plasma/M9,"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,0.054603023646336006,0.04632724755435515,0.06307809564261165
+ip_by_campaign,temporal,plasma/M8,"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,0.06021254511722507,0.05590384431787924,0.06492532226957182
+ip_by_campaign,temporal,plasma/M9,"A1: plasma circuit (+ NBI-dependent resistance), measured V_loop",ip,0.05856201866639157,0.05152370672169426,0.06700535639140529
+task_nrmse,random,all,Mean,TASK,0.9885419277506686,0.9499841935339066,1.030023412467529
+task_nrmse,temporal,all,Mean,TASK,1.0873953600755737,1.0403773185076644,1.1344642723782334
+task_nrmse,random,all,ARX + ridge eq.,TASK,0.4179450983596511,0.37359217836232034,0.4754990460923333
+task_nrmse,temporal,all,ARX + ridge eq.,TASK,0.8702842966527041,0.8169015166587704,0.9245980827480744
+task_nrmse,random,all,ARX + GBT eq.,TASK,0.3184307177982599,0.27793158100116294,0.36928572883280425
+task_nrmse,temporal,all,ARX + GBT eq.,TASK,0.4920672621230531,0.44856297718903515,0.5424280645696413
+task_nrmse,random,all,A+B + ridge eq. (ours),TASK,0.41631511482928196,0.3729203982202459,0.4716758081812074
+task_nrmse,temporal,all,A+B + ridge eq. (ours),TASK,0.8781816239732475,0.8252403502264621,0.9344364612933317
+task_nrmse,random,all,A+B + GBT eq. (ours),TASK,0.3168007342678906,0.2766866814168031,0.3653368829777313
+task_nrmse,temporal,all,A+B + GBT eq. (ours),TASK,0.4999645894435967,0.45770903772391464,0.5507970293601779

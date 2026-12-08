@@ -1,0 +1,29 @@
+\begin{tabular}{lcccc}
+\toprule
+ & \multicolumn{2}{c}{random split} & \multicolumn{2}{c}{temporal split}\\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}
+Model & plasma & all & plasma & all\\
+\midrule
+\multicolumn{5}{l}{\emph{$I_p$}}\\
+\quad Mean & 0.899 & 0.903 & 0.685 & 0.718\\
+\quad Persistence & 0.143 & 0.283 & 0.125 & 0.258\\
+\quad ARX & 0.091 & 0.229 & 0.088 & \textbf{0.166}\\
+\quad B: circuit & 0.139 & 0.528 & 0.113 & 0.478\\
+\quad A+B + NBI & \textbf{0.064} & \textbf{0.222} & 0.110 & 0.217\\
+\quad A2 (meas. $V_{loop}$) & 0.065 & 0.236 & \textbf{0.058} & 0.218\\
+\quad CNN+LSTM \cite{tokamark} & -- & 0.143 & -- & 0.235\\
+\multicolumn{5}{l}{\emph{$I_{sol}$}}\\
+\quad Mean & 0.971 & 1.038 & 0.906 & 0.965\\
+\quad Persistence & 0.155 & 0.154 & 0.140 & 0.139\\
+\quad ARX & 0.066 & 0.071 & 0.025 & 0.027\\
+\quad B: circuit & \textbf{0.011} & \textbf{0.027} & \textbf{0.016} & \textbf{0.023}\\
+\quad A+B + NBI & 0.011 & 0.028 & 0.016 & 0.025\\
+\quad CNN+LSTM \cite{tokamark} & -- & 0.088 & -- & 0.200\\
+\multicolumn{5}{l}{\emph{PF coils (mean of 10)}}\\
+\quad Mean & 1.054 & 1.063 & 0.897 & 0.907\\
+\quad Persistence & 0.120 & 0.241 & 0.098 & 0.183\\
+\quad ARX & 0.101 & \textbf{0.218} & \textbf{0.086} & \textbf{0.106}\\
+\quad B: circuit & \textbf{0.098} & 0.239 & 0.112 & 0.201\\
+\quad A+B + NBI & 0.098 & 0.240 & 0.112 & 0.200\\
+\bottomrule
+\end{tabular}

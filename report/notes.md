@@ -99,3 +99,14 @@ Ip NRMSE (plasma phase / all windows), 100 test shots per protocol:
   bias under drift; PID's integral removes it.
 - Practical stability: adaptive diverges when Γ ≫ k (e.g. Γ=500 needs k > 200), independent of σ:
   sampled-data + saturation effect outside the continuous-time proof.
+
+## Day 5: report assets (scripts/10_report_assets.py) and first full draft (report/paper/main.tex)
+- Test-set figures with 95% bootstrap CIs over shots: fig_ip_test, fig_task21_signals, fig_campaign.
+- LaTeX tables generated from results CSVs: report/paper/tables/*.tex. All quoted numbers with CI:
+  results/report_numbers.csv.
+- TaskNRMSE with CI: A+B+GBT 0.317 [0.277, 0.365] random, 0.500 [0.458, 0.551] temporal.
+  ARX+GBT is equal (0.318/0.492): the equilibrium regressor sets the task score, not the current model.
+- Our Mean baseline TaskNRMSE 0.99/1.09 vs published 0.82/0.90 (Ip matches; gap is in eq. signals)
+  → state as caveat when comparing to published numbers.
+- Draft compiles to 5 pages (IEEEtran conference). Day 6: restyle older figures (pareto, closed-loop
+  example, online estimation) to the report style, use the 6th page, proofread every number.

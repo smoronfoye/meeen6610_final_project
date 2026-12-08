@@ -1,0 +1,14 @@
+\begin{tabular}{llcccc}
+\toprule
+ & & \multicolumn{2}{c}{A+B} & \multicolumn{2}{c}{A1 (meas. $V_{loop}$)}\\
+\cmidrule(lr){3-4}\cmidrule(lr){5-6}
+Split & Horizon & fixed & adaptive & fixed & adaptive\\
+\midrule
+random & 25 ms & 0.064 & \textbf{0.063} & 0.068 & \textbf{0.065}\\
+random & 100 ms & 0.170 & 0.171 & 0.162 & 0.162\\
+random & 200 ms & 0.234 & 0.238 & 0.212 & 0.217\\
+temporal & 25 ms & 0.110 & 0.113 & 0.060 & \textbf{0.057}\\
+temporal & 100 ms & 0.406 & 0.418 & 0.151 & \textbf{0.148}\\
+temporal & 200 ms & 0.732 & 0.745 & 0.229 & \textbf{0.227}\\
+\bottomrule
+\end{tabular}

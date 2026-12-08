@@ -12,3 +12,6 @@ report/*.log
 report/*.out
 report/*.bbl
 report/*.blg
+report/paper/*.aux
+report/paper/*.log
+report/paper/*.out

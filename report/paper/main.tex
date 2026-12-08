@@ -1,0 +1,360 @@
+\documentclass[conference]{IEEEtran}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{graphicx}
+\usepackage{booktabs,multirow}
+\usepackage{siunitx}
+\usepackage{cite}
+\usepackage[hidelinks]{hyperref}
+\graphicspath{{../../figures/}}
+\newtheorem{theorem}{Theorem}
+\newcommand{\Ip}{I_p}
+\newcommand{\Vl}{V_{\mathrm{loop}}}
+
+\begin{document}
+
+\title{Data-Driven Circuit Models and Lyapunov-Based Adaptive Control of Tokamak Plasma Current from MAST Experimental Data}
+
+\author{\IEEEauthorblockN{[Author name]}
+\IEEEauthorblockA{MEEE6610 Final Project, Columbia University}}
+
+\maketitle
+
+\begin{abstract}
+We identify reduced, physics-structured models of plasma-current dynamics from 889 discharges of
+the MAST spherical tokamak (FAIR-MAST/TokaMark data) and use them to design and evaluate a
+Lyapunov-based adaptive current controller. A \emph{transformer-circuit} model, in which the plasma
+current is driven by the measured coil-current rates through identified mutual couplings, forecasts
+25\,ms of plasma current with a normalised RMS error (NRMSE) of 0.064 on held-out shots
+(plasma phase, 29\% below a ridge ARX model) and the solenoid current with an NRMSE of 0.028,
+three to eight times below the published CNN+LSTM benchmark. Combined with gradient-boosted
+equilibrium regressors, it scores 0.50 on the full TokaMark Task~2-1 under the temporal
+(cross-campaign) split, ahead of both published deep-learning baselines (0.56, 1.76). A
+series-parallel Lyapunov observer run open-loop on real shots improves 25\,ms forecasts on 61--72\%
+of shots, but does not identify a unique plasma resistance because flat-top data are not persistently
+exciting. In closed-loop simulations on 100 real MAST current references, the certainty-equivalence
+adaptive controller beats its fixed-parameter counterpart on 91--98\% of shots at every actuator
+budget, while a tuned PI(D) controller performs equally well at equal actuator activity.
+\end{abstract}
+
+\section{Introduction}
+Tokamak plasma current $\Ip$ is induced transformer-fashion by ramping the current in a central
+solenoid and the poloidal-field (PF) coils; regulating it is the most basic magnetic-control task
+\cite{ariola2008,walker2006,wesson}. The plasma acts as a single-turn secondary whose resistance and
+inductance change during a discharge (heating, profile evolution), which motivates adaptive
+control \cite{ioannou2012,slotine1991}. Physics-based simulators are expensive to calibrate,
+whereas purely data-driven models \cite{tokamark} ignore known structure.
+
+This project asks how far a small, physically structured model identified from open experimental
+data can go, and whether online adaptation helps in estimation and in control. Contributions:
+\begin{enumerate}
+\item A reproducible pipeline that streams MAST shots from FAIR-MAST \cite{fairmast}, and an exact
+reimplementation of the TokaMark Task~2-1 protocol (windows, normalisation, splits) \cite{tokamark}.
+\item Two identified circuit models (loop-voltage model A; transformer model A+B) and their
+evaluation against persistence, ARX and the published CNN baselines on 200 held-out shots, with
+paired statistics.
+\item A Lyapunov-based adaptive observer evaluated open-loop on real data, and a certainty-equivalence
+adaptive controller compared to fixed-parameter and PID control under equal actuator budgets on
+real MAST references.
+\end{enumerate}
+
+\section{Data and Benchmark}
+\subsection{FAIR-MAST / TokaMark data}
+MAST (2000--2013) was a spherical tokamak with $\Ip\lesssim1$\,MA. TokaMark \cite{tokamark}
+packages FAIR-MAST shots as Zarr stores with harmonised signal names and defines official
+\emph{random} and \emph{temporal} train/validation/test splits; in the temporal split, training and
+validation shots come from campaigns M5--M7 and test shots from the later M8--M9. We stream only
+the needed groups (plasma current $\Ip$, its programmed reference, solenoid and 10 PF-coil
+currents, 4 PF supply voltages, NBI power, 91 magnetic probes and flux loops, 15 EFIT equilibrium
+quantities) and cache them locally. From each split we draw 300/50/100 training/validation/test
+shots that have all required signals (889 distinct shots in total); every shot passed automated
+quality checks.
+
+All signals are resampled to a common 4\,kHz grid. The loop voltage is not stored directly; we
+compute $\Vl=-d\psi_{CC}/dt$ from the central-column flux loop with a 2\,ms Savitzky--Golay
+derivative, which agrees with the EFIT loop voltage. The \emph{plasma phase} is defined as
+$\Ip>100$\,kA up to 5\,ms before the current quench (first time $d\Ip/dt<-20$\,MA/s).
+
+\subsection{Task 2-1 and metric}
+TokaMark Task~2-1 forecasts, every 1\,ms, the next 25\,ms of 18 signals ($\Ip$, solenoid current,
+mean of 10 PF-coil currents, 15 equilibrium quantities) from 5\,ms of past magnetics and currents
+and the PF-supply voltages and NBI power over input and output windows. A window is valid only if
+every output has a valid sample, which in practice restricts windows to the EFIT-reconstructed part
+of the shot, including the current quench. The score is
+\begin{equation}
+\mathrm{NRMSE}_s=\frac{1}{N_{\text{shots}}}\sum_{\text{shots}}
+\frac{1}{\sigma_s}\Big(\frac{1}{N_w}\sum_{w}\mathrm{RMSE}_{s,w}^2\Big)^{1/2},
+\end{equation}
+with $\sigma_s$ the TokaMark global standard deviation of signal $s$ (e.g.\ 302\,kA for $\Ip$),
+and the task score (TaskNRMSE) is the mean over the 18 signals. We reproduce the published Mean
+baseline to within the sampling of our 100-shot test subsets ($\Ip$: 0.90 vs 0.98 random,
+0.72 vs 0.77 temporal), which validates the implementation. Because the loop voltage is a
+diagnostic, its future is \emph{not} an allowed input; models that use it are labelled
+non-compliant and are reported because they are exactly the controller-design setting.
+
+\section{Models}
+\subsection{Plasma circuit}
+With flux linkage $\psi_p=L_p\Ip+\sum_j M_{pj}I_j$ over the solenoid and coil currents $I_j$, the
+plasma circuit equation is
+\begin{equation}
+\Vl = R_p\Ip + \tfrac{d}{dt}(L_p\Ip),\qquad \Vl=-\textstyle\sum_j M_{pj}\dot I_j .
+\label{eq:circuit}
+\end{equation}
+
+\textbf{Model A (loop-voltage model).} Dividing \eqref{eq:circuit} by a nominal $L_p$ and collecting
+uncertain terms gives the proposal's control-affine form
+\begin{equation}
+\dot\Ip = g_0\big[u+\theta^\top\phi(z)\big]+d(t),\quad u=\Vl,
+\label{eq:modelA}
+\end{equation}
+with $g_0=1/\hat L_p$ and $\phi=[\Ip,\;P_{NBI}\Ip,\;1,\;P_{NBI}]^\top$ (scaled). Three variants are
+fitted by ridge regression on measured $\dot\Ip$ over the plasma phase: A0 (constant $L_p$, $R_p$),
+A1 (+NBI-dependent resistance) and A2 (+internal-inductance $\ell_i$ term). The fits are physically
+plausible: $L_p\approx0.54$--$0.61\,\mu$H, $R_p\approx1.6$--$2.8\,\mu\Omega$ and $L/R$ time
+$\approx0.22$--$0.33$\,s; the NBI term lowers the effective resistance (beam heating raises the
+electron temperature and adds driven current).
+
+\textbf{Model B (coil circuits).} The solenoid and PF-coil currents $x_c$ obey coupled circuit
+equations $\dot x_c=Ax+BV+c$, identified by ridge regression from the 4 measured supply voltages
+$V$; coils without a measured supply (P3) are held constant. Used alone for $\Ip$ (a free plasma
+row in $A$), it is worse than persistence.
+
+\textbf{Model A+B (transformer model).} Substituting the flux linkage into \eqref{eq:circuit}
+removes the unknown loop voltage:
+\begin{equation}
+\dot\Ip = m^\top\dot x_c - r\Ip + c_0 + \theta_1P_{NBI}+\theta_2P_{NBI}\Ip,
+\label{eq:AB}
+\end{equation}
+with $m=-M_{p\cdot}/L_p$ identified from data ($m_{\text{sol}}\approx-20$). Model B forecasts $\dot
+x_c$ from the future supply voltages, and \eqref{eq:AB} propagates $\Ip$, so A+B uses only
+benchmark-compliant inputs. Integration is forward Euler at 4\,kHz with zero-order-hold inputs.
+
+\subsection{Equilibrium outputs and baselines}
+The 15 equilibrium outputs are not dynamic states of our model; we predict their 25\,ms mean from
+the last magnetic measurements, their 5\,ms change, the currents and the mean future actuators with
+per-signal ridge regression or histogram gradient-boosted trees (GBT). Baselines: Mean (TokaMark
+constants), persistence (last value held), and a ridge ARX model on the same inputs as A+B.
+
+\section{Lyapunov Adaptive Estimation and Control}
+\subsection{Controller}
+For \eqref{eq:modelA} with tracking error $e=\Ip-I_{\text{ref}}$, the certainty-equivalence law
+\begin{equation}
+u=\frac{1}{g_0}\big(\dot I_{\text{ref}}-ke\big)-\hat\theta^\top\phi
+\label{eq:ce}
+\end{equation}
+gives $\dot e=-ke+g_0\tilde\theta^\top\phi+d$, $\tilde\theta=\theta-\hat\theta$. With
+$V=\tfrac12e^2+\tfrac{g_0}{2}\tilde\theta^\top\Gamma^{-1}\tilde\theta$ and the adaptive law
+\begin{equation}
+\dot{\hat\theta}=\mathrm{Proj}_\Theta\big\{\Gamma\big(\phi e-\sigma(\hat\theta-\theta_0)\big)\big\},
+\label{eq:adapt}
+\end{equation}
+\begin{theorem}
+If $d\equiv0$, $\sigma=0$ and projection is inactive, $\dot V=-ke^2\le0$, all signals are bounded and
+$e(t)\to0$ (Barbalat's lemma). If $|d|\le\bar d$ and $\sigma>0$, all signals are uniformly
+ultimately bounded with $\limsup|e|\lesssim\bar d/k+\sqrt{g_0\sigma/k}\,\|\theta-\theta_0\|$.
+\end{theorem}
+\begin{proof}[Sketch]
+$\dot V=-ke^2+ed+g_0\tilde\theta^\top(\phi e-\Gamma^{-1}\dot{\hat\theta})$; the adaptive law cancels the
+cross term. With $\sigma>0$, $-\sigma\tilde\theta^\top(\hat\theta-\theta_0)\le-\frac\sigma2\|\tilde\theta\|^2+\frac\sigma2\|\theta-\theta_0\|^2$
+and Young's inequality give $\dot V<0$ outside a compact set. Projection onto a convex
+$\Theta\ni\theta$ never increases $V$.
+\end{proof}
+Adaptation is frozen while $|u|$ saturates at 10\,V. The theorem guarantees tracking, not convergence
+of $\hat\theta$ to $\theta$, which requires persistent excitation (PE) of $\phi$.
+
+\subsection{Open-loop adaptive observer on real data}
+To test adaptation on measured data (where the true plant is unknown) we use the series-parallel
+observer $\dot{\hat I}_p=-a_m(\hat I_p-\Ip)+\text{known}(t)+\hat w^\top\phi$, $\dot{\hat w}=-\Gamma\phi
+(\hat I_p-\Ip)$, for which the same Lyapunov argument gives $\dot V=-a_m\varepsilon^2$. The known
+part is $g_0\Vl$ (model A1) or $m^\top\dot x_c$ from a causal 1\,ms backward difference (model A+B).
+At each forecast window the current estimate $\hat w$ replaces the offline parameters.
+$\Gamma=10$ and $a_m=200\,\mathrm{s}^{-1}$ were chosen on validation shots.
+
+\subsection{Closed-loop evaluation plant}
+Each test shot defines a plant: model A2 driven by the shot's measured $\ell_i(t)$ and $P_{NBI}(t)$,
+plus the A2 identification residual on that shot (low-passed at 5\,ms) as disturbance $d(t)$, and the
+shot's programmed $\Ip$ reference (smoothed). The controllers know only the nominal A1 model, so
+there is structural mismatch. Scenarios: \emph{nominal}; \emph{drift}, plasma resistance ramped
+$\times1\!\to\!2$ between 30\% and 60\% of the shot; \emph{step}, $\times1.8$ at 40\%. Controllers:
+PID (filtered derivative, conditional-integration anti-windup), the fixed-parameter law
+\eqref{eq:ce} with $\hat\theta\equiv\theta_0$, and the adaptive law \eqref{eq:ce}--\eqref{eq:adapt}.
+Lower error can always be bought with more actuator activity, so gains are tuned on 30
+training shots (nominal) by grid search, and for each of three budgets on the RMS voltage rate
+(0.25, 0.5, 1\,V/ms) each family uses its lowest-error setting within budget.
+
+\section{Results}
+All results are on the 100 held-out test shots per protocol unless stated; confidence intervals
+are 95\% percentile bootstrap over shots and paired comparisons use the Wilcoxon signed-rank test.
+
+\subsection{Current forecasting}
+\begin{table}[t]
+\caption{Current forecasting NRMSE on test shots (25\,ms horizon). ``all'': official Task 2-1 windows;
+``plasma'': excluding the current quench. A0--A2 use the measured future loop voltage (non-compliant).}
+\label{tab:currents}
+\centering\footnotesize
+\input{tables/tab_currents.tex}
+\end{table}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{fig_ip_test.png}
+\caption{$\Ip$ NRMSE on test shots with 95\% bootstrap CIs. A+B*: transformer model; A*: model A2
+with measured $\Vl$. Lines: published CNN and CNN+LSTM (all windows) \cite{tokamark}.}
+\label{fig:iptest}
+\end{figure}
+
+Table~\ref{tab:currents} and Fig.~\ref{fig:iptest} summarise the current forecasts. Three findings
+stand out.
+
+\emph{(i) Physics structure helps in the plasma phase.} On the random split A+B reaches 0.064
+[0.059, 0.071] for $\Ip$, beating ARX (0.091) on 94\% of shots ($p<10^{-15}$) and persistence
+(0.143) on 99\%. The solenoid NRMSE (0.011 plasma, 0.028 all windows) is $3\times$ (random) and
+$8\times$ (temporal) below the published CNN+LSTM, because the coil circuits are nearly linear and
+fully actuated by measured voltages (Fig.~\ref{fig:forecast}).
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{fig_forecast_example.png}
+\caption{25\,ms forecasts issued every 20\,ms along a validation shot. A+B follows the ramp-up and
+flat-top; no model anticipates the current quench at 0.41\,s.}
+\label{fig:forecast}
+\end{figure}
+
+\emph{(ii) The current quench dominates the official score.} About 10\% of windows contain the
+disruption-like current quench and carry 77--93\% of every model's squared $\Ip$ error (validation),
+so all-window $\Ip$ NRMSEs cluster at 0.17--0.24 regardless of model. None of our models (nor
+the published ones) predict the quench, which is an MHD event outside circuit physics; the CNN+LSTM
+is better on all windows in the random split (0.143 vs 0.222).
+
+\emph{(iii) Cross-campaign shift sits in the coil circuits.} On the temporal split A+B degrades to
+0.110 while ARX stays at 0.088 and model A, using the measured loop voltage, stays at 0.058
+(Fig.~\ref{fig:campaign}). Model A transfers across campaigns; A+B fails because its coil-circuit
+part does. Per-coil errors on M8--M9 shots are 3--4$\times$ worse than ARX for the P4/P5 coils,
+consistent with a power-supply or connection change between campaigns, whereas the
+plasma--coil coupling $m$ is not the cause: adapting $m$ online did not help (0.115 vs 0.110). This
+diagnosis was made post hoc, after seeing test results.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{fig_campaign.png}
+\caption{$\Ip$ NRMSE (plasma phase) of test shots grouped by MAST campaign. Under the temporal split
+(right; trained on M5--M7) A+B degrades but the plasma model A does not.}
+\label{fig:campaign}
+\end{figure}
+
+\subsection{Full Task 2-1}
+\begin{table}[t]
+\caption{TaskNRMSE (18 signals, all windows). Published values are on the full test sets.}
+\label{tab:task}
+\centering\footnotesize
+\input{tables/tab_task21.tex}
+\end{table}
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{fig_task21_signals.png}
+\caption{Per-signal NRMSE of A+B + GBT on test shots (all windows) with 95\% CIs; ticks mark the Mean
+baseline. Equilibrium quantities dominate the task score, and most degrade under the temporal split.}
+\label{fig:signals}
+\end{figure*}
+
+With GBT equilibrium regressors the full model scores 0.317 [0.277, 0.365] (random) and 0.500
+[0.458, 0.551] (temporal) (Table~\ref{tab:task}, Fig.~\ref{fig:signals}). This is behind the
+published CNN (0.275) and CNN+LSTM (0.220) on the random split but ahead of both on the temporal
+split (1.757, 0.560), where the CNNs overfit to the training campaigns. Two caveats keep this
+claim modest: (a) our test subsets are 100 shots, and our Mean baseline scores 0.99/1.09 versus the
+published 0.82/0.90, mostly through the equilibrium signals, so absolute levels are not exactly
+comparable; (b) the task score is dominated by the 15 equilibrium outputs, so ARX + GBT scores the
+same as A+B + GBT (0.318/0.492). The equilibrium regressor, not the current model, sets the task
+score, and ridge equilibrium regression collapses on the temporal split (0.87) because of a shift
+in the magnetics distribution.
+
+\subsection{Online adaptation on real data}
+\begin{table}[t]
+\caption{Effect of the online Lyapunov observer on test $\Ip$ NRMSE (plasma phase). Bold: adaptive better.}
+\label{tab:online}
+\centering\footnotesize
+\input{tables/tab_online.tex}
+\end{table}
+
+At the 25\,ms horizon the A1 observer improves on the fixed model on 61\% (random, $p=6\times10^{-4}$)
+and 72\% (temporal, $p=4\times10^{-8}$) of test shots, a modest 3--4\% reduction
+(Table~\ref{tab:online}). At 100--200\,ms a frozen estimate is not better, because the parameters
+keep moving. For A+B the observer does not help: its error comes from the coil circuits, which it
+does not adapt. The estimated parameters do not converge to a unique plasma resistance: in the
+flat-top $\Ip$ is almost constant, so the $\Ip$ and offset regressors are nearly collinear and $\phi$
+is not persistently exciting. An apparent NBI-induced resistance drop appeared only when the prior
+already contained it; with an ohmic prior the evidence was weak (test $p=0.018$, validation
+$p=0.36$). Consistent with the theorem, the adaptation compensates the error but is not a
+resistance diagnostic.
+
+\subsection{Closed-loop control}
+\begin{table}[t]
+\caption{Closed-loop RMS tracking error (kA) on 100 test references at three actuator budgets
+(RMS $dV/dt$, V/ms). In parentheses: share of shots on which the adaptive controller is better.}
+\label{tab:cl}
+\centering\footnotesize
+\input{tables/tab_closed_loop.tex}
+\end{table}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{fig_pareto.png}
+\caption{Tracking error versus actuator activity of all tuned settings (30 training shots, nominal).
+Lower-left is better; the PID and adaptive fronts nearly coincide.}
+\label{fig:pareto}
+\end{figure}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{fig_closed_loop_example.png}
+\caption{Drift scenario on test shot 12255 (0.5\,V/ms budget). The adaptive controller removes most
+of the fixed-parameter offset; PID's integral action removes all of it.}
+\label{fig:clexample}
+\end{figure}
+
+Table~\ref{tab:cl} and Figs.~\ref{fig:pareto}--\ref{fig:clexample} show three results.
+(i) Adaptation reliably improves the model-based law: the adaptive controller beats the
+fixed-parameter one on 91--98\% of shots at every budget and scenario ($p<10^{-15}$), by up to
+8.4\,kA under resistance drift at the lowest budget. (ii) A well-tuned PI(D) is as good: at
+0.25\,V/ms the two are statistically tied under drift and step, and at higher budgets PID is better
+by 0.13--0.36\,kA (adaptive better on only 16--25\% of shots). For a scalar first-order plant,
+integral action already rejects slow parameter drift, while $\sigma$-modification leaves the bias
+predicted by the theorem (about 2\,kA in Fig.~\ref{fig:clexample}). (iii) Large adaptation gains
+destabilise the sampled, saturated loop: every setting with $\Gamma$ more than about one decade
+above $k$ diverged in tuning, regardless of $\sigma$, an effect outside the continuous-time analysis.
+
+\section{Discussion and Limitations}
+The data favour \emph{structure where physics is simple and certain}: coil circuits and the
+plasma transformer equation give low errors with ten-odd parameters, while the quench and the
+equilibrium shape need either data-driven models or more physics. The temporal split showed that
+a physics model is only as transferable as its least stable sub-model (here, the coil circuits),
+and that stratifying the error by campaign localises such a shift. Limitations: test subsets of 100
+shots per protocol; the closed loop uses an identified model, not a free-boundary simulator, and
+treats the loop voltage as directly actuated, which hides the coil-voltage allocation problem; and
+the campaign-shift analysis was post hoc.
+
+\section{Conclusion}
+A transformer-circuit model identified from 889 MAST shots forecasts plasma and solenoid currents
+better than black-box baselines in the plasma phase and, combined with gradient-boosted equilibrium
+regression, beats the published deep-learning models on the cross-campaign split of TokaMark
+Task~2-1. Lyapunov-based adaptation gives small but significant forecast gains on real data and a
+consistent advantage over the same controller with fixed parameters, but no advantage over a tuned
+PI controller for this scalar loop. Adapting the coil-circuit model online and adding the quench
+dynamics are the natural next steps. Code: \url{https://github.com/smoronfoye/meeen6610_final_project}.
+
+\begin{thebibliography}{9}
+\bibitem{tokamark} C.~Rousseau, S.~Jackson, R.~H.~Ordonez-Hurtado \emph{et al.}, ``TokaMark: A
+comprehensive benchmark for MAST tokamak plasma models,'' arXiv:2602.10132, 2026.
+\bibitem{fairmast} S.~Jackson \emph{et al.}, ``FAIR-MAST: A fusion device data management system,''
+\emph{SoftwareX}, vol.~27, 101869, 2024.
+\bibitem{ariola2008} M.~Ariola and A.~Pironti, \emph{Magnetic Control of Tokamak Plasmas}. London:
+Springer, 2008.
+\bibitem{walker2006} M.~L.~Walker \emph{et al.}, ``Emerging applications in tokamak plasma control,''
+\emph{IEEE Control Syst. Mag.}, vol.~26, no.~2, pp.~35--63, 2006.
+\bibitem{ioannou2012} P.~A.~Ioannou and J.~Sun, \emph{Robust Adaptive Control}. Mineola, NY: Dover, 2012.
+\bibitem{slotine1991} J.-J.~E.~Slotine and W.~Li, \emph{Applied Nonlinear Control}. Englewood
+Cliffs, NJ: Prentice Hall, 1991.
+\bibitem{wesson} J.~Wesson, \emph{Tokamaks}, 4th~ed. Oxford Univ. Press, 2011.
+\end{thebibliography}
+
+\end{document}

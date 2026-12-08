@@ -1,0 +1,17 @@
+\begin{tabular}{llccc}
+\toprule
+Budget & Controller & nom. & drift & step\\
+\midrule
+\multirow{3}{*}{0.25} & Adaptive & \textbf{14.79} & 15.46 & 15.49\\
+ & Fixed & 17.33 (91\%) & 23.89 (98\%) & 22.42 (98\%)\\
+ & PID & 15.39 (58\%) & \textbf{15.39} (47\%) & \textbf{15.47} (49\%)\\
+\midrule
+\multirow{3}{*}{0.5} & Adaptive & 7.95 & 8.16 & 8.14\\
+ & Fixed & 8.56 (96\%) & 10.02 (98\%) & 9.69 (97\%)\\
+ & PID & \textbf{7.79} (25\%) & \textbf{7.80} (18\%) & \textbf{7.81} (21\%)\\
+\midrule
+\multirow{3}{*}{1} & Adaptive & 5.28 & 5.32 & 5.32\\
+ & Fixed & 5.44 (98\%) & 5.77 (97\%) & 5.69 (97\%)\\
+ & PID & \textbf{5.16} (19\%) & \textbf{5.18} (17\%) & \textbf{5.18} (16\%)\\
+\bottomrule
+\end{tabular}
