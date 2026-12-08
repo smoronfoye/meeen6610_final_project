@@ -124,3 +124,13 @@ Ip NRMSE (plasma phase / all windows), 100 test shots per protocol:
   committed results; `make sim-figures` needs the processed data.
 - README rewritten with test-set results, full layout and reproduction steps; scikit-learn added
   to requirements. Clean rebuild verified: identical figures/tables, 6-page PDF, no undefined refs.
+
+## Paper restructure (to the course specification)
+- Sections: Abstract, Introduction (problem + state of the art), Problem Formulation, Experiment
+  (setup + data), Results, Conclusion (+ future directions). Title, author, index terms, model
+  equations (İp = f0 + g0[u + θᵀφ] + d; u = R(x)i + d/dt[L(x)i]), MHD/Grad-Shafranov background,
+  data-source text and references [1]-[6] taken from the project proposal.
+- Changes of direction stated in the paper: future V_loop not available in Task 2-1 → model A is a
+  non-compliant reference, A+B carries the benchmark; equilibrium outputs by data-driven regression;
+  closed loop on identified per-shot plants (no access to a real tokamak).
+- Forecast-example figure dropped to keep 6 pages (still in figures/).
