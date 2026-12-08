@@ -67,7 +67,15 @@ the needed groups (plasma current $\Ip$, its programmed reference, solenoid and 
 currents, 4 PF supply voltages, NBI power, 91 magnetic probes and flux loops, 15 EFIT equilibrium
 quantities) and cache them locally. From each split we draw 300/50/100 training/validation/test
 shots that have all required signals (889 distinct shots in total); every shot passed automated
-quality checks.
+quality checks. Fig.~\ref{fig:data} shows a typical discharge.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{fig_data_example.png}
+\caption{A MAST test discharge: plasma current and its programmed reference, loop voltage from the
+central-column flux loop (agrees with EFIT), and neutral-beam power. Grey: plasma phase.}
+\label{fig:data}
+\end{figure}
 
 All signals are resampled to a common 4\,kHz grid. The loop voltage is not stored directly; we
 compute $\Vl=-d\psi_{CC}/dt$ from the central-column flux loop with a 2\,ms Savitzky--Golay
@@ -215,7 +223,7 @@ fully actuated by measured voltages (Fig.~\ref{fig:forecast}).
 \centering
 \includegraphics[width=\columnwidth]{fig_forecast_example.png}
 \caption{25\,ms forecasts issued every 20\,ms along a validation shot. A+B follows the ramp-up and
-flat-top; no model anticipates the current quench at 0.41\,s.}
+flat-top; no model anticipates the current quench near 0.42\,s.}
 \label{fig:forecast}
 \end{figure}
 
@@ -265,8 +273,8 @@ claim modest: (a) our test subsets are 100 shots, and our Mean baseline scores 0
 published 0.82/0.90, mostly through the equilibrium signals, so absolute levels are not exactly
 comparable; (b) the task score is dominated by the 15 equilibrium outputs, so ARX + GBT scores the
 same as A+B + GBT (0.318/0.492). The equilibrium regressor, not the current model, sets the task
-score, and ridge equilibrium regression collapses on the temporal split (0.87) because of a shift
-in the magnetics distribution.
+score, and with ridge equilibrium regression the temporal task score collapses to 0.87 because of a
+shift in the magnetics distribution.
 
 \subsection{Online adaptation on real data}
 \begin{table}[t]
@@ -285,7 +293,16 @@ flat-top $\Ip$ is almost constant, so the $\Ip$ and offset regressors are nearly
 is not persistently exciting. An apparent NBI-induced resistance drop appeared only when the prior
 already contained it; with an ohmic prior the evidence was weak (test $p=0.018$, validation
 $p=0.36$). Consistent with the theorem, the adaptation compensates the error but is not a
-resistance diagnostic.
+resistance diagnostic (Fig.~\ref{fig:online}).
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{fig_online_resistance.png}
+\caption{Online resistance estimate from the observer with an ohmic (A0) prior. Left: one test shot;
+the estimate drops during NBI but also wanders in ohmic phases. Right: per-shot medians scatter
+around the diagonal, so the resistance is not reliably identified.}
+\label{fig:online}
+\end{figure}
 
 \subsection{Closed-loop control}
 \begin{table}[t]
@@ -299,16 +316,18 @@ resistance diagnostic.
 \begin{figure}[t]
 \centering
 \includegraphics[width=\columnwidth]{fig_pareto.png}
-\caption{Tracking error versus actuator activity of all tuned settings (30 training shots, nominal).
-Lower-left is better; the PID and adaptive fronts nearly coincide.}
+\caption{Tracking error versus actuator activity for the gain sweep (30 training shots, nominal
+scenario); lines are the Pareto fronts, dotted lines the three budgets. Lower-left is better; the
+PID and adaptive fronts nearly coincide. Diverged settings ($>60$\,kA) are not shown.}
 \label{fig:pareto}
 \end{figure}
 
 \begin{figure}[t]
 \centering
 \includegraphics[width=\columnwidth]{fig_closed_loop_example.png}
-\caption{Drift scenario on test shot 12255 (0.5\,V/ms budget). The adaptive controller removes most
-of the fixed-parameter offset; PID's integral action removes all of it.}
+\caption{Drift scenario on test shot 12255 (0.5\,V/ms budget): plasma resistance doubles between
+0.11 and 0.23\,s. The adaptive controller removes most of the fixed-parameter offset; PID's
+integral action removes all of it.}
 \label{fig:clexample}
 \end{figure}
 
@@ -319,7 +338,7 @@ fixed-parameter one on 91--98\% of shots at every budget and scenario ($p<10^{-1
 0.25\,V/ms the two are statistically tied under drift and step, and at higher budgets PID is better
 by 0.13--0.36\,kA (adaptive better on only 16--25\% of shots). For a scalar first-order plant,
 integral action already rejects slow parameter drift, while $\sigma$-modification leaves the bias
-predicted by the theorem (about 2\,kA in Fig.~\ref{fig:clexample}). (iii) Large adaptation gains
+predicted by the theorem (2--3\,kA in Fig.~\ref{fig:clexample}). (iii) Large adaptation gains
 destabilise the sampled, saturated loop: every setting with $\Gamma$ more than about one decade
 above $k$ diverged in tuning, regardless of $\sigma$, an effect outside the continuous-time analysis.
 

@@ -27,7 +27,11 @@ from ipctrl.models.circuit import PlasmaModelA, TransformerModelAB  # noqa: E402
 from ipctrl.models.common import gather, true_outputs  # noqa: E402
 
 FIG, RES = ROOT / "figures", ROOT / "results"
-plt.rcParams.update({"font.size": 9, "axes.grid": True, "grid.alpha": 0.3})
+from ipctrl import plotstyle as S  # noqa: E402
+
+S.apply()
+MODEL_COLOR = {"ARX (ridge)": S.C["orange"], "A+B: transformer circuit + NBI": S.C["blue"],
+               "Persistence": S.C["grey"]}
 SHOW = {
     "Persistence": "Persistence",
     "ARX (ridge)": "ARX (ridge)",
@@ -44,27 +48,29 @@ def load(sel, protocol, split):
 def fig_forecast(models, sd):
     ks = task21_windows(sd).k
     ks = ks[:: 20]                      # one forecast every 20 ms
-    fig, ax = plt.subplots(2, 1, figsize=(7.5, 5), sharex=True)
-    ax[0].plot(sd.t, sd.ip / 1e3, "k", lw=1, label="measured")
-    ax[1].plot(sd.t, sd.sol_current / 1e3, "k", lw=1, label="measured")
-    for c, m in zip(["C1", "C2", "C0"], models):
+    fig, ax = plt.subplots(2, 1, figsize=(S.COL1, 2.9), sharex=True)
+    ax[0].plot(sd.t, sd.ip / 1e3, color=S.C["text"], lw=0.8, label="measured")
+    ax[1].plot(sd.t, sd.sol_current / 1e3, color=S.C["text"], lw=0.8, label="measured")
+    for m in models:
+        c = MODEL_COLOR.get(m.name, S.C["violet"])
         p = m.predict(sd, ks)
         tt = gather(sd.t, ks, 0, N_OUT)
         for j in range(ks.size):
             lab = SHOW.get(m.name, m.name) if j == 0 else None
-            ax[0].plot(tt[j], p["ip"][j] / 1e3, c, lw=1.2, label=lab)
+            ax[0].plot(tt[j], p["ip"][j] / 1e3, color=c, lw=1.2, label=lab)
             if "sol_current" in p:
-                ax[1].plot(tt[j], p["sol_current"][j] / 1e3, c, lw=1.2, label=lab)
+                ax[1].plot(tt[j], p["sol_current"][j] / 1e3, color=c, lw=1.2, label=lab)
     ax[0].set_ylabel(r"$I_p$ [kA]")
     ax[1].set_ylabel(r"$I_{sol}$ [kA]")
     ax[1].set_xlabel("time [s]")
-    ax[0].legend(fontsize=7, loc="lower center")
+    ax[0].legend(fontsize=6, loc="lower center", frameon=False)
     ax[0].set_title(f"25 ms forecasts every 20 ms, validation shot {sd.shot}")
+    fig.align_ylabels(ax)
     m = sd.mask_plasma
     for a in ax:
         a.set_xlim(sd.t[m][0] - 0.01, sd.t[m][-1] + 0.03)
-    fig.tight_layout()
-    fig.savefig(FIG / "fig_forecast_example.png", dpi=200)
+    fig.tight_layout(pad=0.3)
+    fig.savefig(FIG / "fig_forecast_example.png")
     plt.close(fig)
 
 

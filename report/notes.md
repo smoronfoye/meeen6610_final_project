@@ -110,3 +110,10 @@ Ip NRMSE (plasma phase / all windows), 100 test shots per protocol:
   → state as caveat when comparing to published numbers.
 - Draft compiles to 5 pages (IEEEtran conference). Day 6: restyle older figures (pareto, closed-loop
   example, online estimation) to the report style, use the 6th page, proofread every number.
+
+## Day 6: figure restyle and draft completion
+- Shared style module src/ipctrl/plotstyle.py (IEEE widths, fixed colours: PID orange, fixed grey,
+  adaptive blue; ARX orange, A+B blue, persistence grey).
+- scripts/11_report_sim_figures.py regenerates fig_data_example, fig_online_resistance, fig_pareto,
+  fig_closed_loop_example in report style (re-uses scripts 07/08 code and the chosen gains).
+- Paper is 6 pages with 9 figures and 4 tables; numbers proofread against results/*.csv.
